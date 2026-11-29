@@ -13,7 +13,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-neighborhood-problem-sweep-94cf7f9f
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: A short proof of Seymour's second neighborhood conjecture by Bourneuf, Charbit, Coulomb, and Thomassé. https:// arxiv.org/abs/2611.32872
+      url: https://mathstodon.xyz/@sioum/117696921548883543
+      kind: mastodon
+      quote: A short proof of Seymour's second neighborhood conjecture
+    authors:
+      - Sang-il Oum
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "second neighborhood conjecture". Classifier rationale: The title explicitly states that the paper provides a proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q60792926
     source: wikidata

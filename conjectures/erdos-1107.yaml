@@ -38,7 +38,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-11-17
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1107-sweep-cda0967d
+    asserted_on: 2026-11-29
+    type: partial
+    scope: r = 5,6 (verified up to 10^6 and 5·10^6 respectively)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "erdosproblems PR #567: Link Erdős problem 1107 to OEIS A401477 and A401478"
+      url: https://github.com/teorth/erdosproblems/pull/567
+      kind: github
+      quote: I recomputed both sets ... No further terms appear up to the search limits.
+    authors:
+      - stochastic-parrot-ftw
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem 1107". Classifier rationale: The PR provides computational evidence for specific r values but does not claim a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1107.lean
     source: google-deepmind/formal-conjectures
