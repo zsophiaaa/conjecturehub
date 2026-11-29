@@ -24,6 +24,21 @@ claims:
       url: https://en.wikipedia.org/wiki/Property_P_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: property-p-conjecture-sweep-554b8695
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8654: fix(ErdosProblems/12): mark the reciprocal-sum problem as solved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8654
+      kind: github
+      quote: Will Howe, Grant Huffman, Jensen Kohlmeyer, and Liam Kruer proved a uniform bound on the reciprocal sum for sets with Property P.
+    authors:
+      - eightman999
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Property P". Classifier rationale: The document states a proof that resolves the reciprocal‑sum problem for sets with Property P, marking the conjecture as solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7250222
     source: wikidata

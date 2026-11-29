@@ -29,6 +29,22 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/473
       kind: dataset
+  - id: erdos-473-sweep-79e2173c
+    asserted_on: 2026-11-29
+    type: proved
+    scope: finite variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8449: feat(ErdosProblems/473): mark the finite variant as solved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8449
+      kind: github
+      quote: mark the finite variant as solved. For every integer $n \ge 2$, the numbers $1,\ldots,n$ can be arranged so that each consecutive pair sums to a prime.
+    authors:
+      - vaedprasad
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 473". Classifier rationale: The PR claims a formal Lean proof resolves the finite version of Erdős problem 473. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
