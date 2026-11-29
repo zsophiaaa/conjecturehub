@@ -11,7 +11,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: monstrous-moonshine-sweep-c77961aa
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "29 novembre 1959: # CeJourLà naissance de Richard Borcherds,mathématicien britannique médaillé Fields (1998), dont les travaux portent notamment sur la théorie des groupes. Il a cr"
+      url: https://mathstodon.xyz/@paysmaths/117698203315067735
+      kind: mastodon
+      quote: prouvé la conjecture du monstrous moonshine
+    authors:
+      - Paysages Mathématiques
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "monstrous moonshine". Classifier rationale: The post states that Borcherds proved the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q392440
     source: wikidata

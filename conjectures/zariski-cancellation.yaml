@@ -42,7 +42,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: zariski-cancellation-sweep-94ba5746
+    asserted_on: 2026-11-29
+    type: partial
+    scope: dimension 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8603: feat(Arxiv/2208.14736): link Palomar formal proof of zariski_cancellation_problem.variants.dim_two"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8603
+      kind: github
+      quote: k[x, y] is cancellative over any field k of arbitrary characteristic; this establishes only the dimension-2 variant `dim_two`
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Zariski Cancellation". Classifier rationale: The document reports a formal proof of the conjecture in the two‑dimensional case only. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean
     source: google-deepmind/formal-conjectures
