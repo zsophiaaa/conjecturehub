@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-643-sweep-b5fb47c6
+    asserted_on: 2026-11-29
+    type: proved
+    scope: part (ii) (rank ≥ 4)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures: Erdős #643: mark part (ii) solved and link the Palomar formalization (#8197) Refs #848. This marks Erdős #643(ii) as solved and links its Lean proof to [Palomar v1](https://palomar-registry.org/entry."
+      url: https://github.com/google-deepmind/formal-conjectures/commit/1e3d9954deddb44ca240fce530924e30b4c67a21
+      kind: github
+      quote: "This marks Erdős #643(ii) as solved and links its Lean proof to ..."
+    authors:
+      - icekylinx
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős #643". Classifier rationale: The commit explicitly states that part (ii) of the conjecture has been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
