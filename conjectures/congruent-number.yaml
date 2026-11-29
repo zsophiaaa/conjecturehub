@@ -48,7 +48,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: congruent-number-sweep-3ac3b9c5
+    asserted_on: 2026-11-29
+    type: partial
+    scope: primes p ≡ 3 mod 8 (and their square multiples)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8511: feat(Wikipedia/CongruentNumber): add Genocchi's theorem and link a formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8511
+      kind: github
+      quote: if $p$ is a prime with $p \equiv 3 \pmod{8}$, then $p$ (and every $p k^2$) is not a congruent number.
+    authors:
+      - EulersMules
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Congruent Number". Classifier rationale: The PR provides a formal proof of a known non‑congruence condition, which is a partial result toward the Congruent Number conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: congruent-number-sweep-0d55643d
+    asserted_on: 2026-11-29
+    type: partial
+    scope: the case n = 10 (and 10k^2)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8505: feat(Wikipedia/CongruentNumber): add not_congruentNumber_10 and link a formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8505
+      kind: github
+      quote: 10 (and every $10k^2$) is not a congruent number.
+    authors:
+      - EulersMules
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Congruent Number". Classifier rationale: The PR claims a formal proof that 10 is not a congruent number, settling this specific case. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CongruentNumber.lean
     source: google-deepmind/formal-conjectures

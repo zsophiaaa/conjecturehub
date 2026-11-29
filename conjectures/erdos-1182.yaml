@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-03-07
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1182-sweep-cd0dfe9d
+    asserted_on: 2026-11-29
+    type: partial
+    scope: first part (part i)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1182): mark the first part as solved and link formal proofs (#8530) Mark the first part of Erdős Problem 1182 as solved, with `f(n) = Θ(n^{3/2} (log n)^{1/2})`, and link Lean proofs"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/c336b06e1e68a065979ee2b88c84e10e66c93fcb
+      kind: github
+      quote: Mark the first part of Erdős Problem 1182 as solved, with `f(n) = Θ(n^{3/2} (log n)^{1/2})`
+    authors:
+      - Liesegang
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1182". Classifier rationale: The commit explicitly states that part i of the problem is now marked as solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

@@ -17,7 +17,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-111-sweep-2ab110ca
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/111): mark erdos_conjecture as solved and link Palomar proof (#8462) `Erdos111.erdos_111.variants.erdos_conjecture` states Paul Erdős's 1981 conjecture ([Er81], Erdős Problem 111) t"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/38599a0bb5008e6e2aa6327ec8de27a3e95cb0b4
+      kind: github
+      quote: mark erdos_conjecture as solved
+    authors:
+      - tanclary
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 111". Classifier rationale: The commit states the conjecture is solved and links a registered Palomar proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

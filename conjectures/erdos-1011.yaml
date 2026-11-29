@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-09-10
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1011-sweep-a381acd6
+    asserted_on: 2026-11-29
+    type: partial
+    scope: n ≥ 47
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8463: feat(ErdosProblems/1011): record the five-colour threshold for n ≥ 47"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8463
+      kind: github
+      quote: The new theorem `erdos_1011.variants.five_ge_47` states that for every $n\ge47$, the least edge count forcing a triangle in an $n$-vertex graph of chromatic number at least five is \lfloor(n-6)^2/4\rfloor+6.
+    authors:
+      - prabhavag
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős #1011". Classifier rationale: The document announces a theorem extending known results for n≥47, while noting the general conjecture remains open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

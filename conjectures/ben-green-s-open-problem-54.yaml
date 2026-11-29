@@ -32,7 +32,37 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: ben-green-s-open-problem-54-sweep-af08aec6
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures PR #8613: Link formal proof of Green54.green_54"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8613
+      kind: github
+      quote: Links the verified Lean 4 formal proof of `Green54.green_54` (Ben Green's Open Problem 54 ...)
+    authors:
+      - yooeonwoo
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Ben Green's Open Problem 54\". Classifier rationale: The document announces a verified formal proof, indicating the conjecture has been proved. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: ben-green-s-open-problem-54-sweep-9ba62a2e
+    asserted_on: 2026-11-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-29
+    source:
+      title: "formal-conjectures: Link formal proof of Green54.green_54 (#8613) Links the verified Lean 4 formal proof of `Green54.green_54` (Ben Green's Open Problem 54 / Talagrand's convexity conjecture, Hua–Song–Tudose 2026) via it"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/9ae22d3bc317115a1bdc16972e304fc00e98813c
+      kind: github
+      quote: Links the verified Lean 4 formal proof of `Green54.green_54` (Ben Green's Open Problem 54 / Talagrand's convexity conjecture, Hua–Song–Tudose 2026)
+    authors:
+      - yooeonwoo
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Ben Green's Open Problem 54\". Classifier rationale: The document announces a verified formal proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/GreensOpenProblems/54.lean
     source: google-deepmind/formal-conjectures
