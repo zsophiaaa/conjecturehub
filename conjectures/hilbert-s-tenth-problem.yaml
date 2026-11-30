@@ -10,7 +10,37 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hilbert-s-tenth-problem-sweep-fc77c7e4
+    asserted_on: 2026-11-30
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: On Hilbert's tenth problem over the integers with few unknowns
+      url: https://arxiv.org/abs/2609.01594
+      kind: arxiv
+      quote: Hilbert's Tenth Problem over the integers was solved negatively by Matiyasevich in 1970.
+    authors:
+      - Zhi-Wei Sun
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Hilbert's tenth problem\". Classifier rationale: The document reports the existing negative solution rather than presenting a new resolution. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: hilbert-s-tenth-problem-sweep-72605f80
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: 38 unknowns for Hilbert's tenth problem over the rationals
+      url: https://arxiv.org/abs/2610.20691
+      kind: arxiv
+      quote: Hilbert's Tenth Problem over the field $\mathbb Q$ of rational numbers was solved negatively by OpenAI
+    authors:
+      - Zhi-Wei Sun
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Hilbert's tenth problem\". Classifier rationale: The paper asserts a negative solution (unsolvability) for Hilbert's tenth problem over the rationals. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q986147
     source: wikidata

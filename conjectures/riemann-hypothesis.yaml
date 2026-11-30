@@ -14,7 +14,31 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-ab8ae339
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: '"Not Used Elsewhere" Is Not "Unused" in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index, Based on Eduinformatics'
+      url: https://arxiv.org/abs/2611.37167
+      kind: arxiv
+      quote: On 20 November 2026 a Lean 4 proof of the Riemann Hypothesis of about 175,000 files was released
+    authors:
+      - Kunihiko Takamatsu (Institute of Science Tokyo
+      - Japan)
+      - Katsuhiko Murakami (The University of Tokyo
+      - Japan)
+      - Sayaka Matsumoto (Institute of Science Tokyo
+      - Japan)
+      - Tomohiro Akiyama (Research Institute for Humanity
+      - Nature
+      - Japan)
+      - Shimpei Matsumoto (Hiroshima Institute of Technology
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper claims a formal proof of the Riemann Hypothesis has been produced. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

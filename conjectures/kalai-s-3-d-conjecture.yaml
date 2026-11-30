@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: kalai-s-3-d-conjecture-sweep-9edf7455
+    asserted_on: 2026-11-30
+    type: partial
+    scope: central sections of a Hanner polytope
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "New progress on Kalai's \\(3^d\\) conjecture: true for all central sections of a Hanner polytope. https:// zenodo.org/records/24647765 Interesting to see that the general case seems "
+      url: https://mathstodon.xyz/@MWinter/117705119195957755
+      kind: mastodon
+      quote: true for all central sections of a Hanner polytope.
+    authors:
+      - Martin Winter
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Kalai's 3^d conjecture\". Classifier rationale: The document claims the conjecture holds for that specific class, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q17077841
     source: wikidata

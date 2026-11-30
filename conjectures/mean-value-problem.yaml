@@ -48,7 +48,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mean-value-problem-sweep-bb013ad8
+    asserted_on: 2026-11-30
+    type: partial
+    scope: cases where p(X+z)-p(z) has only real roots or all nonzero roots have equal norm
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "formal-conjectures PR #8724: feat(Wikipedia/MeanValueProblem): link Palomar formal proof for Tischler real and equal-norm theorems"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8724
+      kind: github
+      quote: "`MeanValueProblem.mean_value_problem_of_real_roots` (when $p(X + z) - p(z)$ has only real roots)"
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Mean value problem". Classifier rationale: The PR links formal proofs for two specific cases of the Mean Value Problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/MeanValueProblem.lean
     source: google-deepmind/formal-conjectures

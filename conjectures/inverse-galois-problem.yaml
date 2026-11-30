@@ -55,7 +55,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: inverse-galois-problem-sweep-016981df
+    asserted_on: 2026-11-30
+    type: partial
+    scope: finite abelian and cyclic groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "formal-conjectures PR #8735: feat(Wikipedia/InverseGalois): link Palomar formal proof for abelian and cyclic groups"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8735
+      kind: github
+      quote: every finite abelian group is realizable as a Galois group over \(\mathbb{Q}\) ... every finite cyclic group is realizable as a Galois group over \(\mathbb{Q}\)
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Inverse Galois problem". Classifier rationale: The document reports formal proofs for the abelian and cyclic cases, which are partial results toward the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/InverseGalois.lean
     source: google-deepmind/formal-conjectures

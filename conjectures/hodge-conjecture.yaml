@@ -11,7 +11,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hodge-conjecture-sweep-3ed08b42
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "BREAKING: Zohran Mamdani has released a proof of the HODGE CONJECTURE done entirely by hand and has promised the people of New York an additional $1 Million towards gender care for"
+      url: https://mathstodon.xyz/@juli/117704734062292566
+      kind: mastodon
+      quote: Zohran Mamdani has released a proof of the HODGE CONJECTURE
+    authors:
+      - Juli O'Connor
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Hodge conjecture". Classifier rationale: The post claims a proof of the Hodge conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1143138
     source: wikidata

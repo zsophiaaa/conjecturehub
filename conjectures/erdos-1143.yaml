@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-01-23
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1143-sweep-7f336626
+    asserted_on: 2026-11-30
+    type: partial
+    scope: the lower bound
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "formal-conjectures PR #8739: Formalize Erdős Problem 1143 on distinct prime multiples"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8739
+      kind: github
+      quote: The lower bound has a Lean proof.
+    authors:
+      - raidwaleed
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1143". Classifier rationale: The PR reports a proof of the lower bound but does not claim a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

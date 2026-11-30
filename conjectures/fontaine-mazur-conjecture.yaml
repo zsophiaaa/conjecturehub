@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: fontaine-mazur-conjecture-sweep-3c92df42
+    asserted_on: 2026-11-30
+    type: partial
+    scope: cases of possibly non-parallel weights
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: Fontaine operators and Vinberg semigroups
+      url: https://arxiv.org/abs/2611.35340
+      kind: arxiv
+      quote: extend our previous results ... on the Langlands-Clozel-Fontaine-Mazur conjecture to the cases of possibly non-parallel weights.
+    authors:
+      - Yuanyang Jiang
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Fontaine–Mazur conjecture". Classifier rationale: The paper claims to extend prior results on the conjecture to new weight cases, indicating partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5465120
     source: wikidata

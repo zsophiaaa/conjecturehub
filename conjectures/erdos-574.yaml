@@ -28,6 +28,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/574
       kind: dataset
+  - id: erdos-574-sweep-e394408c
+    asserted_on: 2026-11-29
+    type: partial
+    scope: k = 3 case, n = 1..42
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "erdosproblems PR #568: Link Erdős problem 574 to OEIS A402895"
+      url: https://github.com/teorth/erdosproblems/pull/568
+      kind: github
+      quote: "Problem 574 explicitly considers `ex(n; {C_{2k-1}, C_{2k}})`. A402895 records its k = 3 case: the maximum number of edges in a simple graph on n vertices containing neither a cycle of length 5 nor a cycle of length 6."
+    authors:
+      - manman4
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem 574". Classifier rationale: The PR supplies exact extremal values for a specific case, which is partial progress rather than a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
