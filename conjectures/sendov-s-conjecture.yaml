@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: sendov-s-conjecture-sweep-fee9a526
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: An Elementary Proof of Sendov's Conjecture via the Polar--Origin Inequalities
+      url: https://arxiv.org/abs/2611.37234
+      kind: arxiv
+      quote: We give a short elementary proof of Sendov's conjecture, establishing the strict inequality at every interior zero.
+    authors:
+      - Jorge A. Borrego-Morell
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Sendov's conjecture\". Classifier rationale: The abstract explicitly claims a proof of the full conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Sendov.lean
     source: google-deepmind/formal-conjectures

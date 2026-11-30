@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: baum-connes-conjecture-sweep-de82f50f
+    asserted_on: 2026-11-30
+    type: partial
+    scope: lacunary hyperbolic groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: Controlled analytic properties and the Baum-Connes conjecture
+      url: https://arxiv.org/abs/2611.36244
+      kind: arxiv
+      quote: We deduce the injectivity of Baum-Connes assembly map for every lacunary hyperbolic group, with all separable coefficients.
+    authors:
+      - Vadim Alekseev
+      - Martin Finn-Sell
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Baum–Connes conjecture". Classifier rationale: The paper claims injectivity for all lacunary hyperbolic groups and full conjecture for a subclass, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2993305
     source: wikidata
