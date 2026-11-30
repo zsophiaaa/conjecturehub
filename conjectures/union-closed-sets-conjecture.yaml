@@ -73,7 +73,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: union-closed-sets-conjecture-sweep-3faa821d
+    asserted_on: 2026-11-29
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "formal-conjectures PR #8683: feat(OptimizationConstants/6a): prove c6a_lower_bound_improved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8683
+      kind: github
+      quote: Proves `Constant6a.c6a_lower_bound_improved` ... for Frankl's union-closed sets conjecture (Tao's Optimization Constant 6a), improving on Liu's bound ... yielding p ≥ 6201/16201.
+    authors:
+      - wiseguy325
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Union-closed sets conjecture". Classifier rationale: The document announces an improved bound toward the conjecture, not a complete proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/UnionClosed.lean
     source: google-deepmind/formal-conjectures

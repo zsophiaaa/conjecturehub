@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: generalized-riemann-hypothesis-sweep-33457de0
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: Axiom Math has pushed the ideas in Levent Alpöge's proof of the Generalized Riemann Hypothesis further. https://www. alphaxiv.org/abs/2611.extended -riemann-hypothesis-dedekind-zet
+      url: https://mathstodon.xyz/@johndcook/117702737056664661
+      kind: mastodon
+      quote: Axiom Math has pushed the ideas in Levent Alpöge's proof of the Generalized Riemann Hypothesis further.
+    authors:
+      - John D. Cook
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Generalized Riemann hypothesis". Classifier rationale: The post asserts that a proof of the conjecture exists and has been extended. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q685140
     source: wikidata

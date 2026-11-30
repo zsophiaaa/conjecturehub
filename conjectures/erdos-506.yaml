@@ -27,6 +27,21 @@ claims:
       title: erdosproblems.com records this problem as "decidable"
       url: https://www.erdosproblems.com/506
       kind: dataset
+  - id: erdos-506-sweep-582a6249
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-11-30
+    source:
+      title: "erdosproblems PR #573: Problem 506: correct f(4) = 3 and record f(4..13) with exact witness configurations"
+      url: https://github.com/teorth/erdosproblems/pull/573
+      kind: github
+      quote: records f(4), ..., f(13) = 3, 5, 8, 11, 17, 25, 33, 41, 51, 61 and the formula 1 + C(n-1,2) - floor((n-1)/2) for n >= 9
+    authors:
+      - xiao98
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 506". Classifier rationale: The PR asserts exact values and a general formula, effectively solving the problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
