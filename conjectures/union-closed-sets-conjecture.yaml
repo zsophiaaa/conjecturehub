@@ -73,7 +73,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: union-closed-sets-conjecture-sweep-4d791304
+    asserted_on: 2026-11-30
+    type: partial
+    scope: establishes a 0.38234 constant bound (less than 1/2)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: "formal-conjectures: feat(UnionClosed): link formal proof for `union_closed.variants.yu` (#8643) Links a verified Lean 4 formal proof of `UnionClosed.union_closed.variants.yu` (Yu 2023, $0.38234$ constant bound for the un"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6203e09e1cdbe9e77d30377434857f4b41276620
+      kind: github
+      quote: Yu 2023, $0.38234$ constant bound for the union-closed sets conjecture
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Union-closed sets conjecture". Classifier rationale: The document reports a formal proof of a partial bound, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/UnionClosed.lean
     source: google-deepmind/formal-conjectures

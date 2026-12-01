@@ -27,6 +27,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/1048
       kind: dataset
+  - id: erdos-1048-sweep-d19988d1
+    asserted_on: 2026-12-01
+    type: proved
+    scope: variant diam_ge_two_is_best
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: "formal-conjectures PR #8840: feat(ErdosProblems/1048): prove diam_ge_two_is_best"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8840
+      kind: github
+      quote: Proves `erdos_1048.variants.diam_ge_two_is_best` in Erdős Problem 1048
+    authors:
+      - brandonyee-cs
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1048". Classifier rationale: The PR explicitly claims to prove the specified variant of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

@@ -12,7 +12,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: exponential-time-hypothesis-sweep-b3d162c9
+    asserted_on: 2026-11-30
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: 'Satisfiability hypothesis, the old but new replacement for the exponential time hypothesis: In "ETH is Dead, Long Live SH" ( https:// arxiv.org/abs/2611.02650 ), Erik Demaine and h'
+      url: https://mathstodon.xyz/@11011110/117707998283749541
+      kind: mastodon
+      quote: the old but disproved exponential time hypothesis
+    authors:
+      - "0xDE"
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "exponential time hypothesis". Classifier rationale: The document explicitly says ETH has been disproved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5421532
     source: wikidata

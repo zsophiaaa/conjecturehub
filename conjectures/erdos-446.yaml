@@ -31,6 +31,36 @@ claims:
       url: https://www.erdosproblems.com/446
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-446-sweep-6bf35d63
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): formalise Erdős problem 446 (#6429) Adds `FormalConjectures/ErdosProblems/446.lean` (Erdős Problem 446), which is not yet in the repository. - `erdos_446` records the full resolut"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/77fb06af3eb469516ed713f80bc559ffa86dbd49
+      kind: github
+      quote: "records the full resolution: Ford's growth rate `delta =Θ[atTop] growth446`, the lower bound `delta =O[atTop] deltaR r` for every fixed `r ≥ 1`, and `¬ (deltaR 1 =o[atTop] delta)`."
+    authors:
+      - hbakkaoui-hash
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 446". Classifier rationale: The commit states that a formal proof resolves Erdős Problem 446. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-446-sweep-9ef57c2b
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: "erdosproblems PR #582: Record the Lean proof link for Erdős problem 446"
+      url: https://github.com/teorth/erdosproblems/pull/582
+      kind: github
+      quote: Formal Conjectures links a Lean proof of the main theorem `erdos_446`, covering both questions in problem 446.
+    authors:
+      - Robby955
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 446". Classifier rationale: The PR states that a Lean proof of the problem has been linked, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
