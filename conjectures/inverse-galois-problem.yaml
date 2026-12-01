@@ -55,7 +55,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: inverse-galois-problem-sweep-2ebff3cc
+    asserted_on: 2026-11-30
+    type: partial
+    scope: abelian and cyclic groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: "formal-conjectures: feat(Wikipedia/InverseGalois): link Palomar formal proof for abelian and cyclic groups (#8735) Links the Palomar-registered Lean 4 formal proof for two solved cases of the Inverse Galois Problem over "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/4a487c04d8b2dbb2e1d0eb624e73809915a0c05c
+      kind: github
+      quote: Links the Palomar-registered Lean 4 formal proof for two solved cases of the Inverse Galois Problem over \(\mathbb{Q}\) ... `InverseGalois.inverse_galois_problem.variants.abelian` (every finite abelian group is realizable as a Galois group over \(\mathbb{Q}\))
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Inverse Galois problem". Classifier rationale: The commit reports formal proofs for the abelian and cyclic cases, which are partial results on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/InverseGalois.lean
     source: google-deepmind/formal-conjectures

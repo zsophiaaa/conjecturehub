@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: hadwiger-conjecture-sweep-665d8db4
+    asserted_on: 2026-11-30
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-01
+    source:
+      title: Hadwiger conjecture (graph theory)
+      url: https://en.wikipedia.org/wiki/Hadwiger_conjecture_(graph_theory)
+      kind: wikipedia
+      quote: Place disproof claim more prominently, since OpenAI's proofs have a credible track record.
+    authors:
+      - Magyar25
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Hadwiger conjecture". Classifier rationale: The edit summary states that a disproof claim for the conjecture should be highlighted. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1128435
     source: wikidata
