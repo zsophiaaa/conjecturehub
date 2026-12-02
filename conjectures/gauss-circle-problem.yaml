@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: gauss-circle-problem-sweep-b26fa83d
+    asserted_on: 2026-12-01
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: Small cap decoupling, exponential sums and lattice points
+      url: https://arxiv.org/abs/2611.41762
+      kind: arxiv
+      quote: we improve the exponent in the bounds for the remainder terms to $293/940=0.3117\ldots$
+    authors:
+      - Xiangyu Wang
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Gauss circle problem". Classifier rationale: The abstract explicitly claims a new bound for the Gauss circle problem remainder term. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/GaussCircleProblem.lean
     source: google-deepmind/formal-conjectures

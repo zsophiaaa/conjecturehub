@@ -38,7 +38,20 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: cerny-conjecture-sweep-e0940419
+    asserted_on: 2026-12-01
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "Show HN: A playful introduction to automata and the Černý conjecture"
+      url: https://empath-nirvana.github.io/intro-to-cerny/
+      kind: hackernews
+      quote: the paper result is verified both in Lean and by the mathematician that posed the original problem in 2008
+    notes: 'Filed automatically by the Hacker News sweep. Matched on "Černý Conjecture". Classifier rationale: The author states the result (a proof) has been verified, implying a claimed proof of the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CernyConjecture.lean
     source: google-deepmind/formal-conjectures

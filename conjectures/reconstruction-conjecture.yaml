@@ -14,7 +14,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: reconstruction-conjecture-sweep-ea1a8c44
+    asserted_on: 2026-12-01
+    type: partial
+    scope: tree graphs
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "formal-conjectures: feat(Wikipedia/ReconstructionConjecture): link formal proof for Kelly's tree reconstruction theorem (#8664) Links the verified Palomar Registry formalization [PALOMAR-2026-11-29-000053](https://paloma"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e0e418c6287cdcc1afa34c1b7db9ad96ede322cc
+      kind: github
+      quote: link formal proof for Kelly's tree reconstruction theorem ... for `ReconstructionConjecture.reconstruction_conjecture.variants.tree`
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "reconstruction conjecture". Classifier rationale: The document reports a formal proof of the reconstruction conjecture restricted to trees, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7302789
     source: wikidata

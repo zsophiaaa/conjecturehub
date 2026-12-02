@@ -10,7 +10,26 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: mirror-symmetry-conjecture-sweep-cce0538f
+    asserted_on: 2026-12-01
+    type: partial
+    scope: several cases
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "Computational Tools for Families of Elliptic Surfaces: N\\'eron-Severi and Mirror Symmetry"
+      url: https://arxiv.org/abs/2611.41585
+      kind: arxiv
+      quote: explicitly verify a mirror symmetry conjecture, due to Giovenzana and Thompson, in several cases
+    authors:
+      - Charles F. Doran
+      - James M. Jones
+      - Eric Pichon-Pharabod
+      - Alan Thompson
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "mirror symmetry conjecture". Classifier rationale: The paper reports verification of the conjecture only in some instances, not a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q97366912
     source: wikidata

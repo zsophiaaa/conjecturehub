@@ -14,7 +14,61 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-8a1030e6
+    asserted_on: 2026-12-01
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: On a complete written proof of the Riemann Hypothesis
+      url: https://arxiv.org/abs/2611.38136
+      kind: arxiv
+      quote: we show that every nontrivial zero of $\zeta(s)$ has real part 1/2.
+    authors:
+      - Baiying Liu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper claims to provide a complete written proof of the Riemann Hypothesis. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-3206f01f
+    asserted_on: 2026-12-01
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026"
+      url: https://arxiv.org/abs/2611.38553
+      kind: arxiv
+      quote: On 20 November 2026 a proof of the Riemann Hypothesis was released as seventeen million lines of Lean, written by Levent Alp"oge ...
+    authors:
+      - Hiroki Fukui
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The abstract claims a complete proof of RH has been released and certified correct. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-3a3f2e2d
+    asserted_on: 2026-12-01
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics
+      url: https://arxiv.org/abs/2611.38669
+      kind: arxiv
+      quote: A Lean 4 proof of the Riemann Hypothesis was released on 20 November 2026
+    authors:
+      - Kunihiko Takamatsu (Institute of Science Tokyo
+      - Japan)
+      - Katsuhiko Murakami (The University of Tokyo
+      - Japan)
+      - Sayaka Matsumoto (Institute of Science Tokyo
+      - Japan)
+      - Tomohiro Akiyama (Research Institute for Humanity
+      - Nature
+      - Japan)
+      - Shimpei Matsumoto (Hiroshima Institute of Technology
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The abstract explicitly states that a formal proof of RH has been released, implying a claimed resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

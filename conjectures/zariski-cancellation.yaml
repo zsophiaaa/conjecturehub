@@ -42,7 +42,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: zariski-cancellation-sweep-ec0ebba4
+    asserted_on: 2026-12-01
+    type: disproved
+    scope: dimensions >= 4
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: Counterexamples to Zariski Cancellation in characteristic zero in every dimension at least four
+      url: https://arxiv.org/abs/2611.38340
+      kind: arxiv
+      quote: we obtain, for every m ≥ 1 and every field k of characteristic zero, an integral affine hypersurface X_m of dimension m+3 with X_m×A^1≅A^{m+4} and X_m∉≅A^{m+3}
+    authors:
+      - Michael Chitayat
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Zariski Cancellation". Classifier rationale: The paper asserts explicit counterexamples to Zariski cancellation in characteristic zero for all dimensions ≥4, thereby disproving the conjecture in that range. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean
     source: google-deepmind/formal-conjectures

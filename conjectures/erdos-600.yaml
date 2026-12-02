@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-600-sweep-2bcb7cc9
+    asserted_on: 2026-12-01
+    type: partial
+    scope: r = 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "erdosproblems PR #629: Link Erdős problem 600 to OEIS A400028"
+      url: https://github.com/teorth/erdosproblems/pull/629
+      kind: github
+      quote: For n = 0..11 ... all eleven values were proved optimal and agree with A400028.
+    authors:
+      - alpalbayrak91-boop
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 600". Classifier rationale: The PR provides exact optimal values for the r=2 case, indicating partial progress on Erdős problem 600. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
