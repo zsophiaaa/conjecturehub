@@ -15,7 +15,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-620-sweep-5daead5b
+    asserted_on: 2026-12-01
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/620): add Erdős Problem 620 (#7831) Adds Erdős Problem 620. - `erdos_620` is a Θ value question tagged `research open`. It is stated as Θ because Morris, Sahasrabudhe and Verstraëte"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/b95b16ced8e2afdb809f0f4ce26f54d78ed680e5
+      kind: github
+      quote: "`erdos_620` is a Θ value question tagged `research open`."
+    authors:
+      - alexandramgreen
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 620". Classifier rationale: The commit states the problem is still open, indicating only partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

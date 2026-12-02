@@ -12,7 +12,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: kakeya-needle-problem-sweep-a5f3af9f
+    asserted_on: 2026-12-01
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: A Kakeya estimate for sticky sets using a planebrush
+      url: https://arxiv.org/abs/2611.41538
+      kind: arxiv
+      quote: Because local smoothing implies the Kakeya conjecture, that manuscript resolves the Kakeya conjecture in full.
+    authors:
+      - Neeraja Kulkarni
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Kakeya conjecture". Classifier rationale: The abstract reports that another manuscript has already resolved the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q3406254
     source: wikidata

@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: weinstein-conjecture-sweep-28734ac3
+    asserted_on: 2026-12-01
+    type: partial
+    scope: compact isolated invariant set is an embedded torus
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: Local 3D Weinstein Conjecture
+      url: https://arxiv.org/abs/2611.39584
+      kind: arxiv
+      quote: Our main result establishes this in the case where the compact isolated invariant set is an embedded torus.
+    authors:
+      - Umberto Leone Hryniewicz
+      - Patrice Le Calvez
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Weinstein conjecture". Classifier rationale: The paper proves the local 3D Weinstein conjecture for the specific case of an embedded torus, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q966711
     source: wikidata

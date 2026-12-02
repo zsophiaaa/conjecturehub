@@ -64,6 +64,22 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/387.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: erdos-387-sweep-fc97a69e
+    asserted_on: 2026-12-01
+    type: partial
+    scope: k ≥ exp((log n)^{2/3+ε}) up to n/2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "formal-conjectures PR #8900: Erdős Problem 387: add the large-k result of Bui–Naprienko–Pratt–Zaharescu"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8900
+      kind: github
+      quote: for every ε > 0 and all n sufficiently large ... if exp((log n)^{2/3+ε}) ≤ k ≤ n/2, then \binom{n}{k} has a divisor in (n - n/(log n)^{1/4}, n].
+    authors:
+      - raidwaleed
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 387". Classifier rationale: The PR records a theorem proving the conjecture for large k, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/387.lean
     source: google-deepmind/formal-conjectures

@@ -26,7 +26,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-339137-sweep-7278351d
+    asserted_on: 2026-12-01
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-02
+    source:
+      title: "formal-conjectures: feat(Mathoverflow/339137): link a formal proof of the probabilistic reformulation (#8712) This PR links a formal proof of `mathoverflow_339137_probabilistic`. The statement is the equivalence between "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/1913e25d12249dfc94ae0724268e3f51987386a8
+      kind: github
+      quote: The statement is the equivalence between `mathoverflow_339137` and its probabilistic reformulation, Green's Open Problem 28, proved via probability generating functions.
+    authors:
+      - koolkao
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Mathoverflow 339137". Classifier rationale: The document announces a formal proof of an equivalence (reformulation), not a proof or disproof of the conjecture itself. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/339137.lean
     source: google-deepmind/formal-conjectures
