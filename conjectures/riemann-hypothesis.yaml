@@ -14,7 +14,67 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-71434428
+    asserted_on: 2026-12-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: On the Generalized Riemann Hypothesis for Totally Real and CM Fields
+      url: https://arxiv.org/abs/2612.00545
+      kind: arxiv
+      quote: We prove the Riemann hypothesis for the Dedekind zeta function of every totally real or CM field.
+    authors:
+      - Baiying Liu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The abstract explicitly claims a proof of RH for Dedekind zeta of all totally real fields, which includes the classical Riemann zeta. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-62b081fb
+    asserted_on: 2026-12-02
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "Leading Digits of Primes: Closed Forms to All Orders, Divergence and the Riemann Hypothesis"
+      url: https://arxiv.org/abs/2612.00674
+      kind: arxiv
+      quote: the digit proportions stay within O(N^{-1/2+\varepsilon}) ... of the expansion's logarithmic-integral model at every real cutoff if and only if the Riemann hypothesis holds
+    authors:
+      - James M. Hyman
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper proves a partial converse linking a digit‑distribution property to RH, but does not claim a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-4ae75e43
+    asserted_on: 2026-12-02
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: 'Recombining earlier mathematics in an AI-assisted proof: The Alp\"oge-Claude Lean proof of the Riemann hypothesis'
+      url: https://arxiv.org/abs/2612.00887
+      kind: arxiv
+      quote: The proof covers the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet $L$-functions.
+    authors:
+      - Leonidas Askianakis
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper claims a proof of RH but notes it remains conditional, indicating only partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-4e8ed6aa
+    asserted_on: 2026-12-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: Generalized Riemann hypothesis
+      url: https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis
+      kind: wikipedia
+      quote: /* Summary of proof */
+    authors:
+      - ~2026-63193-99
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Riemann hypothesis". Classifier rationale: The edit summary explicitly mentions a proof, indicating a claimed resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

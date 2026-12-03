@@ -27,6 +27,22 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/182
       kind: dataset
+  - id: erdos-182-sweep-64252cda
+    asserted_on: 2026-12-02
+    type: partial
+    scope: k = 3
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "erdosproblems PR #698: Link Erdős problem 182 to OEIS A403075"
+      url: https://github.com/teorth/erdosproblems/pull/698
+      kind: github
+      quote: A403075 gives exactly this maximum for simple graphs when k = 3.
+    authors:
+      - manman4
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem 182". Classifier rationale: The PR claims the OEIS entry provides the exact extremal number for the case k=3, indicating a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

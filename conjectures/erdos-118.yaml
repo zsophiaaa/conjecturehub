@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/118
       kind: dataset
+  - id: erdos-118-sweep-d1f87c40
+    asserted_on: 2026-12-01
+    type: counterexample
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/118): link formal proof for `erdos_118` and `erdos_118.variants.larson` (#8662) Adds `@[formal_proof]` links to the Palomar-registered Lean 4 formalization of Larson's (2000) counte"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/9f01c2cfa3e83a9656b17e436ae246ed594225ec
+      kind: github
+      quote: "resolving Erdős Problem 118: ... counterexample \\omega^{\\omega^2} \\to (\\omega^{\\omega^2}, 3)^2 and \\omega^{\\omega^2} \\not\\to (\\omega^{\\omega^2}, 5)^2"
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 118". Classifier rationale: The commit states that a formalized counterexample resolves Erdős Problem 118. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

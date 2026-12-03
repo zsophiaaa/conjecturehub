@@ -24,6 +24,24 @@ claims:
       url: https://en.wikipedia.org/wiki/Property_P_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: property-p-conjecture-sweep-7b5733c8
+    asserted_on: 2026-12-02
+    type: partial
+    scope: Kummer surfaces Kum(E×E) with E non‑CM and non‑trivial 2‑torsion (and the CM curve y^2=x^3-x for all p)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: On the $p$-adic density of rational points on split Kummer surfaces
+      url: https://arxiv.org/abs/2612.02165
+      kind: arxiv
+      quote: we show that Kum(E×E) has this property, providing the first examples of K3 surfaces for which it holds unconditionally.
+    authors:
+      - Alexandros Konstantinou
+      - Giorgio Navone
+      - Harry Spencer
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Property P". Classifier rationale: The paper proves the conjecture for a specific class of K3 surfaces, which constitutes partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7250222
     source: wikidata

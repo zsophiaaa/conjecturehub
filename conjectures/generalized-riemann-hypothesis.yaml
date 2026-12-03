@@ -11,7 +11,53 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: generalized-riemann-hypothesis-sweep-71434428
+    asserted_on: 2026-12-02
+    type: partial
+    scope: Dedekind zeta functions of totally real and CM fields
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: On the Generalized Riemann Hypothesis for Totally Real and CM Fields
+      url: https://arxiv.org/abs/2612.00545
+      kind: arxiv
+      quote: We prove the Riemann hypothesis for the Dedekind zeta function of every totally real or CM field.
+    authors:
+      - Baiying Liu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Generalized Riemann hypothesis". Classifier rationale: The paper claims a proof of GRH for a specific class of L-functions, not the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: generalized-riemann-hypothesis-sweep-4ae75e43
+    asserted_on: 2026-12-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: 'Recombining earlier mathematics in an AI-assisted proof: The Alp\"oge-Claude Lean proof of the Riemann hypothesis'
+      url: https://arxiv.org/abs/2612.00887
+      kind: arxiv
+      quote: The proof covers the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet $L$-functions.
+    authors:
+      - Leonidas Askianakis
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Generalized Riemann hypothesis". Classifier rationale: The abstract explicitly states that the proof addresses (covers) the generalized Riemann hypothesis. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: generalized-riemann-hypothesis-sweep-4e8ed6aa
+    asserted_on: 2026-12-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: Generalized Riemann hypothesis
+      url: https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis
+      kind: wikipedia
+      quote: /* Summary of proof */
+    authors:
+      - ~2026-63193-99
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Generalized Riemann hypothesis". Classifier rationale: The edit summary states a proof, indicating a claim that the conjecture has been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q685140
     source: wikidata

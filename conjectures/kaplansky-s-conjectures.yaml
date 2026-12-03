@@ -56,7 +56,24 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: kaplansky-s-conjectures-sweep-67324068
+    asserted_on: 2026-12-02
+    type: counterexample
+    scope: fields of positive characteristic
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "Exotic torsion-free hyperbolic groups from a new model of random groups I: Kaplansky's conjectures, non-soficity and non-residual finiteness"
+      url: https://arxiv.org/abs/2612.02155
+      kind: arxiv
+      quote: torsion-free hyperbolic groups whose group algebras over fields of positive characteristic have zero divisors
+    authors:
+      - Winston Lee
+      - Alexei Miasnikov
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Kaplansky's Conjectures\". Classifier rationale: The paper claims to construct torsion‑free groups whose algebras have zero divisors, contradicting Kaplansky's zero‑divisor conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Kaplansky.lean
     source: google-deepmind/formal-conjectures

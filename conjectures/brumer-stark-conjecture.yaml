@@ -10,7 +10,43 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: brumer-stark-conjecture-sweep-c56b857e
+    asserted_on: 2026-12-02
+    type: proved
+    scope: over \mathbf{Z}
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: The Brumer--Stark Conjecture over Z
+      url: https://arxiv.org/abs/2310.16399
+      kind: arxiv
+      quote: In this paper we give a complete proof of the Brumer-Stark conjecture over $\mathbf{Z}$.
+    authors:
+      - Samit Dasgupta
+      - Mahesh Kakde
+      - Jesse Silliman
+      - Jiuya Wang
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Brumer–Stark conjecture". Classifier rationale: The abstract explicitly claims a complete proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: brumer-stark-conjecture-sweep-2164dba2
+    asserted_on: 2026-12-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: On The Equivariant Tamagawa Number Conjecture
+      url: https://arxiv.org/abs/2312.09849
+      kind: arxiv
+      quote: our previous result giving a strong form of the Brumer-Stark conjecture
+    authors:
+      - Samit Dasgupta
+      - Mahesh Kakde
+      - Jesse Silliman
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Brumer–Stark conjecture". Classifier rationale: The authors state they have a previous result that gives a strong form of the Brumer‑Stark conjecture, implying they claim to have proved it. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q17005633
     source: wikidata

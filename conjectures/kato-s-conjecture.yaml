@@ -22,6 +22,25 @@ claims:
       url: https://en.wikipedia.org/wiki/Kato's_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: kato-s-conjecture-sweep-cd8e5bb3
+    asserted_on: 2026-12-02
+    type: partial
+    scope: minus part for totally real fields
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: Dirichlet $L$-series at $s=0$ and the scarcity of Euler systems
+      url: https://arxiv.org/abs/2111.14689
+      kind: arxiv
+      quote: a proof of the `minus part' of Kato's conjecture in the case $k$ is totally real
+    authors:
+      - Dominik Bullach
+      - David Burns
+      - Alexandre Daoud
+      - Soogil Seo
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Kato's conjecture\". Classifier rationale: The abstract explicitly states a proof of a restricted case of Kato's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q6377720
     source: wikidata

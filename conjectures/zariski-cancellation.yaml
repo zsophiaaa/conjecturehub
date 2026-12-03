@@ -42,7 +42,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: zariski-cancellation-sweep-c2720370
+    asserted_on: 2026-12-01
+    type: partial
+    scope: dimension 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "formal-conjectures: feat(Arxiv/2208.14736): link Palomar formal proof of zariski_cancellation_problem.variants.dim_two (#8603) Links the Palomar-registered Lean 4 formal proof of `Arxiv.«2208.14736».zariski_cancellation_"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6061d791b594b207318441163c43b34d2eae9573
+      kind: github
+      quote: this establishes only the dimension-2 variant `dim_two`
+    authors:
+      - yooeonwoo
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Zariski Cancellation". Classifier rationale: Document reports a formal proof of the dimension‑2 case of the Zariski Cancellation Problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean
     source: google-deepmind/formal-conjectures
