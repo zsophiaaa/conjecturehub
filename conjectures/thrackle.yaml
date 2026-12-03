@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: thrackle-sweep-897fa60a
+    asserted_on: 2026-12-02
+    type: partial
+    scope: graphs with at most 16 vertices
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: "Conway's thrackle conjecture: an upper bound of $5n/4$"
+      url: https://arxiv.org/abs/2612.01414
+      kind: arxiv
+      quote: We prove, with computer assistance, that this holds for all graphs with at most $16$ vertices
+    authors:
+      - Ivan Filkovic
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Thrackle". Classifier rationale: The paper verifies the conjecture only for small graphs and gives a weaker general bound, not a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5166684
     source: wikidata

@@ -11,7 +11,24 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hodge-conjecture-sweep-ff0c6035
+    asserted_on: 2026-12-02
+    type: partial
+    scope: hyper‑Kähler varieties of generalized Kummer type with odd n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-03
+    source:
+      title: On the Hodge conjecture for hyper-K\"ahler varieties of $\mathrm{Kum}^n$-type of $n$ odd case
+      url: https://arxiv.org/abs/2612.01140
+      kind: arxiv
+      quote: we prove the Hodge conjecture for the remaining cases.
+    authors:
+      - Xueqing Wen
+      - Yaoxiong Wen
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hodge conjecture". Classifier rationale: The paper claims a new proof for the Hodge conjecture in a specific subclass, not the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1143138
     source: wikidata
