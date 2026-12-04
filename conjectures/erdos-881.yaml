@@ -34,7 +34,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-881-sweep-5426d2e5
+    asserted_on: 2026-12-04
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures PR #9223: feat(ErdosProblems/881): mark as disproved with a formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9223
+      kind: github
+      quote: "The answer to Erdős Problem 881 is no: there is a minimal asymptotic basis A of order 17 such that A \\ B is not an asymptotic basis of order 18 for any infinite B ⊆ A."
+    authors:
+      - max-otc
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 881". Classifier rationale: The document reports a formal proof providing a counterexample, thereby disproving the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/881.lean
     source: google-deepmind/formal-conjectures

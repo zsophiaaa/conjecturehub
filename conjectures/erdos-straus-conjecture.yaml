@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: erdos-straus-conjecture-sweep-5e5883b4
+    asserted_on: 2026-12-04
+    type: proved
+    scope: even n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures PR #9227: Erdős 242: prove the even case (solved variant)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9227
+      kind: github
+      quote: "Adds `erdos_242.variants.even`: the even case of the Erdős–Straus conjecture, tagged ... with a short constructive proof (x = k, y = k+1, z = k(k+1) for n = 2k)."
+    authors:
+      - person-w
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős–Straus conjecture". Classifier rationale: The pull request asserts a proof of the conjecture for all even integers. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1349651
     source: wikidata

@@ -26,6 +26,22 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Reviewed 2026-08-03: Sullivan's literal 1971 p-completion statement was false and had to be restated before it could be proved. Miller's theorem (Annals, 1984) settles the standard form; the non-trivial-action version followed from Dwyer–Miller–Neisendorfer, Carlsson and Lannes. See https://en.wikipedia.org/wiki/Sullivan_conjecture.
+  - id: sullivan-conjecture-sweep-ff63ce5e
+    asserted_on: 2026-12-04
+    type: partial
+    scope: complex dimensions 5–9 under the stated total degree conditions
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: The smooth classification of complete intersections in low dimensions
+      url: https://arxiv.org/abs/2612.04398
+      kind: arxiv
+      quote: We prove the Sullivan conjecture for smooth complex complete intersections in complex dimensions $5$ and $6$, and in complex dimensions $7$, $8$ and $9$ when the total degree is odd.
+    authors:
+      - Wen Shen
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Sullivan conjecture". Classifier rationale: The abstract explicitly states a proof of the conjecture for those specific dimensions and degree conditions, not for the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q17089125
     source: wikidata

@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in computer science" on English Wikipedia.
-claims: []
+claims:
+  - id: aanderaa-karp-rosenberg-conjecture-sweep-101ea280
+    asserted_on: 2026-12-04
+    type: partial
+    scope: lower bound Ω(n^{7/5}) for randomized query complexity
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: An $\Omega(n^{7/5})$ Randomized Query Lower Bound for Monotone Graph Properties
+      url: https://arxiv.org/abs/2612.06110
+      kind: arxiv
+      quote: we prove that $R(f)=\Omega(n^{7/5})$
+    authors:
+      - Xiaoming Sun
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Aanderaa–Karp–Rosenberg conjecture". Classifier rationale: The paper provides a weaker lower bound, which is partial progress on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q4661558
     source: wikidata
