@@ -50,7 +50,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: oppermann-s-conjecture-sweep-c2d60107
+    asserted_on: 2026-12-03
+    type: partial
+    scope: verified up to a large computational bound (by Sorenson and Webster)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: Primes between consecutive real powers under the Riemann hypothesis
+      url: https://arxiv.org/abs/2612.04283
+      kind: arxiv
+      quote: the verification of Oppermann's conjecture by Sorenson and Webster
+    authors:
+      - Balakrishnan Varadarajan
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Oppermann's Conjecture\". Classifier rationale: The paper cites a computational verification of Oppermann's conjecture, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Oppermann.lean
     source: google-deepmind/formal-conjectures

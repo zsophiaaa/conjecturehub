@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: littlewood-conjecture-sweep-7923032d
+    asserted_on: 2026-12-03
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: A Proof of the Inverse and Strong Littlewood Conjectures
+      url: https://arxiv.org/abs/2612.03970
+      kind: arxiv
+      quote: We prove the strong and inverse Littlewood conjectures as stated by Green.
+    authors:
+      - Abdulaziz E. Alsalem
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Littlewood conjecture". Classifier rationale: The abstract explicitly claims a proof of the (strong and inverse) Littlewood conjectures. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q6653177
     source: wikidata

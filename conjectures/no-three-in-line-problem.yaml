@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: no-three-in-line-problem-sweep-10c09ebe
+    asserted_on: 2026-12-03
+    type: partial
+    scope: infinitely many n = 4p+1 with p ≡ 1 (mod 840)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: A super-polylogarithmic excess in the no-three-in-line problem
+      url: https://arxiv.org/abs/2612.02903
+      kind: arxiv
+      quote: for infinitely many primes $p\equiv1\pmod{840}$ we prove that $F_{\mathrm{ht}}(4p+1) \ge 6p+2+\exp(\log p/(114\log\log p))$.
+    authors:
+      - Dmitry Kamenetsky
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "No-three-in-line problem". Classifier rationale: The paper proves a new lower bound, representing partial progress on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q6580594
     source: wikidata

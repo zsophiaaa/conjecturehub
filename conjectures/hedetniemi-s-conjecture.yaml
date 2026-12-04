@@ -22,6 +22,22 @@ claims:
       url: https://en.wikipedia.org/wiki/Hedetniemi's_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: hedetniemi-s-conjecture-sweep-0e55f316
+    asserted_on: 2026-12-03
+    type: counterexample
+    scope: Borel graphs
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: A four-color counterexample to Hedetniemi's conjecture for Borel graphs
+      url: https://arxiv.org/abs/2612.03444
+      kind: arxiv
+      quote: We construct two Borel graphs of Borel chromatic numbers $\aleph_0$ and four whose product has Borel chromatic number three.
+    authors:
+      - Jialiang He
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Hedetniemi's conjecture\". Classifier rationale: The paper claims a counterexample to Hedetniemi's conjecture for Borel graphs. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q17022106
     source: wikidata

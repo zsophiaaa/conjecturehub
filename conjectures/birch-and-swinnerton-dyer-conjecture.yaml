@@ -11,7 +11,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: birch-and-swinnerton-dyer-conjecture-sweep-3e0e0709
+    asserted_on: 2026-12-03
+    type: proved
+    scope: Selmer corank ≤ 1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: Hasse principles from BSD for small Selmer corank
+      url: https://arxiv.org/abs/2612.02859
+      kind: arxiv
+      quote: after the proof by OpenAI of the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q of Selmer corank at most 1
+    authors:
+      - Jean-Louis Colliot-Thélène
+      - Alexei N. Skorobogatov
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Birch and Swinnerton-Dyer conjecture". Classifier rationale: The abstract states that BSD has been proved for elliptic curves over Q with Selmer corank ≤ 1. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q527863
     source: wikidata

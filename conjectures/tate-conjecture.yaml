@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: tate-conjecture-sweep-7f303fb9
+    asserted_on: 2026-12-03
+    type: partial
+    scope: smooth projective varieties over finite fields that are geometrically separably rationally connected fibrations over a curve (1‑cycles)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: Integral Tate conjecture for one-cycles and local-global principle for rationally connected varieties
+      url: https://arxiv.org/abs/2612.03876
+      kind: arxiv
+      quote: We prove the integral Tate conjecture for $1$-cycles on smooth projective varieties over finite fields that is geometrically a separably rationally connected (SRC) fibrations over a curve
+    authors:
+      - Zhiyu Tian
+      - Zheng Xu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Tate conjecture". Classifier rationale: The paper claims a proof of the integral Tate conjecture for 1‑cycles under the stated geometric conditions, which is a partial resolution of the general conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7687975
     source: wikidata
