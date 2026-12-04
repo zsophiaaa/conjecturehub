@@ -48,7 +48,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: congruent-number-sweep-a19399c5
+    asserted_on: 2026-12-04
+    type: partial
+    scope: numbers satisfying Iskra's non‑congruence criterion (primes ≡ 3 mod 8 with specified Jacobi symbols)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures PR #9175: feat(Wikipedia/CongruentNumber): add Iskra's theorem on non-congruent numbers and link formal proofs"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9175
+      kind: github
+      quote: add Iskra's theorem on non-congruent numbers
+    authors:
+      - EulersMules
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Congruent Number". Classifier rationale: The PR introduces a theorem giving sufficient conditions for a number to be non‑congruent, which is partial progress on the Congruent Number conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CongruentNumber.lean
     source: google-deepmind/formal-conjectures

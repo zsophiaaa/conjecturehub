@@ -69,7 +69,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-501-sweep-88ce9b96
+    asserted_on: 2026-12-03
+    type: counterexample
+    scope: assuming CH
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/501): link Palomar formal proofs of `hechler_CH` and `gladysz_size2` (#8770) Adds `formal_proof` links for `Erdos501.erdos_501.variants.hechler_CH` and `Erdos501.erdos_501.variants."
+      url: https://github.com/google-deepmind/formal-conjectures/commit/fbfb66b1438e58e4579cb20b2baa39ced1f9fe50
+      kind: github
+      quote: Adds `formal_proof` links for `Erdos501.erdos_501.variants.hechler_CH`
+    authors:
+      - barislabs
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 501". Classifier rationale: The commit provides a formal proof of the Hechler CH variant, which is a counterexample assuming the continuum hypothesis. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/501.lean
     source: google-deepmind/formal-conjectures

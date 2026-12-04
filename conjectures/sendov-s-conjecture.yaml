@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: sendov-s-conjecture-sweep-62a6f527
+    asserted_on: 2026-12-04
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures PR #9058: feat(Wikipedia/Sendov): add optimization constant 69a"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9058
+      kind: github
+      quote: the upper bound is ... the Lean-verified proof of Sendov's conjecture.
+    authors:
+      - hamster-codemaker
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Sendov's conjecture\". Classifier rationale: The document states that Sendov's conjecture has been proved and formalized in Lean. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Sendov.lean
     source: google-deepmind/formal-conjectures

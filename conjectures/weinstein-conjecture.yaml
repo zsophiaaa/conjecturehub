@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: weinstein-conjecture-sweep-62df702a
+    asserted_on: 2026-12-04
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "Topological 5d $\\mathcal{N} = 2$ Gauge Theory with Surface Operators: From a Surface Unknot Detector, to ECH = HM = HF, and $A_\\infty$-n-categories of Knots and Branes"
+      url: https://arxiv.org/abs/2612.04754
+      kind: arxiv
+      quote: we would be able to furnish ... a physical proof of the Weinstein conjecture established by Taubes [12] that any closed, oriented, contact three-manifold possesses at least one periodic Reeb orbit
+    authors:
+      - Arif Er
+      - Meng-Chwan Tan
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Weinstein conjecture". Classifier rationale: The abstract explicitly claims to provide a physical proof of the Weinstein conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q966711
     source: wikidata
