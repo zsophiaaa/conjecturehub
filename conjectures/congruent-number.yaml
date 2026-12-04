@@ -48,7 +48,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: congruent-number-sweep-6b77e741
+    asserted_on: 2026-12-03
+    type: partial
+    scope: numbers 2pq (and 2pq·k^2) with primes p≡1 mod 8, q≡5 mod 8 and (q/p)=‑1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: "formal-conjectures PR #9174: feat(Wikipedia/CongruentNumber): add not_congruentNumber_two_pq_one_five and link a formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9174
+      kind: github
+      quote: if $p \equiv 1 \pmod 8$ and $q \equiv 5 \pmod 8$ are primes with $(\frac{q}{p}) = -1$, then $2pq$ (and every $2pq k^2$) is not a congruent number.
+    authors:
+      - EulersMules
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Congruent Number". Classifier rationale: The PR claims a new formal proof that a specific infinite family of numbers are not congruent, which is a partial result on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CongruentNumber.lean
     source: google-deepmind/formal-conjectures

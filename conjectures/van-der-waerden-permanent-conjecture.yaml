@@ -12,7 +12,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: van-der-waerden-permanent-conjecture-sweep-63f19c12
+    asserted_on: 2026-12-03
+    type: partial
+    scope: matrices of bounded rank
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-04
+    source:
+      title: Vector Packing and Sharp Bounds for Matrices of Bounded Rank
+      url: https://arxiv.org/abs/2612.02539
+      kind: arxiv
+      quote: We also obtain sharp rank-dependent bounds for ... the permanent of the entrywise modulus, extending the known nonnegative-matrix bounds to real and complex matrices.
+    authors:
+      - Yair Lavi
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "permanent". Classifier rationale: The paper presents new rank‑dependent permanent bounds, which constitute partial progress on the van der Waerden Permanent Conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q16636852
     source: wikidata
