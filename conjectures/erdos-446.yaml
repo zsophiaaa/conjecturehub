@@ -31,6 +31,51 @@ claims:
       url: https://www.erdosproblems.com/446
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-446-sweep-9ef57c2b
+    asserted_on: 2026-12-05
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "erdosproblems PR #582: Record the Lean proof link for Erdős problem 446"
+      url: https://github.com/teorth/erdosproblems/pull/582
+      kind: github
+      quote: Formal Conjectures links a Lean proof of the main theorem `erdos_446`, covering both questions in problem 446.
+    authors:
+      - Robby955
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 446". Classifier rationale: The document states that a Lean formal proof of Erdős problem 446 has been linked, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-446-sweep-67d1140f
+    asserted_on: 2026-12-05
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "erdosproblems: Merge pull request #582 from Robby955/record-erdos-446-lean Record the Lean proof link for Erdős problem 446"
+      url: https://github.com/teorth/erdosproblems/commit/21402c1a362e14e178609183a5b6c8f55f8ecf86
+      kind: github
+      quote: Record the Lean proof link for Erdős problem 446
+    authors:
+      - teorth
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem 446". Classifier rationale: The commit states that a Lean proof link for the problem has been recorded, indicating a proof exists. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-446-sweep-2be43017
+    asserted_on: 2026-11-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "erdosproblems: Record the Lean proof link for Erdős problem 446"
+      url: https://github.com/teorth/erdosproblems/commit/379aa7ce2af0dbe540c71e3eeb192bde5192bc3b
+      kind: github
+      quote: Record the Lean proof link for Erdős problem 446
+    authors:
+      - Robby955
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem 446". Classifier rationale: The commit indicates a Lean proof link has been recorded, implying the problem has been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-01-23
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1162-sweep-fcf2f3b1
+    asserted_on: 2026-12-05
+    type: partial
+    scope: lower bound for x ≥ 1/4 and x = 0 (upper bound for 0 < x < 1/4 remains open)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "formal-conjectures PR #9285: feat(ErdosProblems/1162): state the lower tail of the subgroup order"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9285
+      kind: github
+      quote: the lower bound, and with it the case $x \ge 1/4$, follows from [RoTr25] ... the matching upper bound for $0 < x < 1/4$ is open.
+    authors:
+      - max-otc
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1162". Classifier rationale: The PR states that part of the conjecture (the lower bound) is proved while the complementary upper bound is still open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

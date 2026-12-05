@@ -29,6 +29,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/205
       kind: dataset
+  - id: erdos-205-sweep-618a4215
+    asserted_on: 2026-12-05
+    type: disproved
+    scope: parts i, ii, iii
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "formal-conjectures PR #8980: feat(ErdosProblems/205): link Lean proofs of `parts.i`, `parts.ii`, and `parts.iii`"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8980
+      kind: github
+      quote: disproving representability as $2^k + m$ with $\Omega(m) 0$ is divisible by an $L$-th prime power ($\Omega(m) \ge L > \log\log n$), refuting all three formulations.
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 205". Classifier rationale: The PR states that Lean proofs refute all three parts of Erdős Problem 205. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
