@@ -50,7 +50,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: casas-alvero-conjecture-sweep-4ecccb22
+    asserted_on: 2026-12-05
+    type: partial
+    scope: degrees p^k and 2p^k
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "formal-conjectures PR #8802: feat(Paper/CasasAlvero): link Lean proofs of `prime_power` and `double_prime_power`"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8802
+      kind: github
+      quote: "Graf von Bothmer–Labs–Schicho–van de Woestijne 2006: the Casas–Alvero conjecture holds for degrees $p^k$ and $2p^k$"
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Casas-Alvero Conjecture". Classifier rationale: The PR links formal proofs establishing the conjecture for those specific degree families. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Paper/CasasAlvero.lean
     source: google-deepmind/formal-conjectures

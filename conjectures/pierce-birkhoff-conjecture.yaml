@@ -41,7 +41,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: pierce-birkhoff-conjecture-sweep-cb3fc832
+    asserted_on: 2026-12-05
+    type: partial
+    scope: dimension 1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "formal-conjectures PR #8827: feat(Wikipedia/PierceBirkhoff): link Lean proof of `pierce_birkhoff_conjecture_dim_one`"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8827
+      kind: github
+      quote: link Lean proof of `pierce_birkhoff_conjecture_dim_one` (the 1D Pierce–Birkhoff theorem).
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Pierce–Birkhoff conjecture". Classifier rationale: The document reports a formal proof of the conjecture in the one‑dimensional case, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/PierceBirkhoff.lean
     source: google-deepmind/formal-conjectures
