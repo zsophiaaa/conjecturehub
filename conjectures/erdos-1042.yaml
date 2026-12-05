@@ -27,6 +27,22 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/1042
       kind: dataset
+  - id: erdos-1042-sweep-569186a1
+    asserted_on: 2026-12-05
+    type: partial
+    scope: parts.i, chebyshev_segment, connected_le_quarter
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-05
+    source:
+      title: "formal-conjectures PR #9271: feat(ErdosProblems/1042): link Palomar proofs for parts.i, chebyshev_segment, and connected_le_quarter"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9271
+      kind: github
+      quote: Links my registered Palomar proof covering three solved statements on Erdos Problem 1042 (parts.i, chebyshev_segment, connected_le_quarter).
+    authors:
+      - wiseguy325
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdos Problem 1042". Classifier rationale: The pull request asserts that three specific parts of Erdős Problem 1042 have been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
