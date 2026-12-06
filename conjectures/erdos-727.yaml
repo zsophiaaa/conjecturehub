@@ -50,7 +50,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-727-sweep-a9dfcaf9
+    asserted_on: 2026-12-05
+    type: proved
+    scope: variants k_1 and k_1_2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9256: Link Lean 4 formal proofs for Erdős Problem #727 (k_1 and k_1_2)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9256
+      kind: github
+      quote: "Link Lean 4 formal proofs for Erdős Problem #727 (k_1 and k_1_2)."
+    authors:
+      - acikgozibrahim032-hub
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #727". Classifier rationale: The PR states that formal proofs exist for the specified variants, indicating they have been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/727.lean
     source: google-deepmind/formal-conjectures

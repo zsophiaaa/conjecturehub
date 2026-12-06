@@ -38,7 +38,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-19f87645
+    asserted_on: 2026-12-05
+    type: partial
+    scope: n = 8, 9
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9303: feat(Wikipedia/LonelyRunnerConjecture): eight and nine runners, four- and five-speed spectra"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9303
+      kind: github
+      quote: "Eight runners: M. Rosenfeld, *The lonely runner conjecture holds for eight runners*, arXiv:2509.14111 (2025)."
+    authors:
+      - ElVec1o
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document cites papers that claim proofs of the conjecture for the cases of eight and nine runners. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-acd10031
+    asserted_on: 2026-12-05
+    type: partial
+    scope: n ≤ 18
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #8676: feat(Wikipedia/LonelyRunnerConjecture): solved k <= 17 and general-n variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8676
+      kind: github
+      quote: solved k <= 17 and general-n variants ... up to 18 runners
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document reports a computer‑assisted proof for the conjecture up to 18 runners, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

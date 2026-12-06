@@ -27,6 +27,22 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Reviewed 2026-08-03: True for n <= 3 and open for every dimension from 4 to 63, so the answer is dimension-dependent and partly unknown. Kahn–Kalai 1993 gave the first counterexample at n = 1325; Jenrich–Brouwer 2014 brought the threshold to 64. See https://en.wikipedia.org/wiki/Borsuk's_conjecture.
+  - id: borsuk-s-conjecture-sweep-def34af4
+    asserted_on: 2026-12-05
+    type: counterexample
+    scope: dimension 9
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: Borsuk’s Conjecture Fails in Dimension Nine https:// functor.network/user/3333/entr y/2109
+      url: https://mathstodon.xyz/@dingc/117734948465711791
+      kind: mastodon
+      quote: Borsuk’s Conjecture Fails in Dimension Nine
+    authors:
+      - Functor Network
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Borsuk's conjecture\". Classifier rationale: The document's title asserts that Borsuk’s Conjecture is false in dimension nine, implying a counterexample for that case. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q894242
     source: wikidata
