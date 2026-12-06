@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "not provable"
       url: https://www.erdosproblems.com/736
       kind: dataset
+  - id: erdos-736-sweep-56840299
+    asserted_on: 2026-12-05
+    type: independence
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9318: feat(ErdosProblems): formalise Erdős Problem 736"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9318
+      kind: github
+      quote: Tagged `research open, question`, following the precedent of 739 and 740, which have the same "not provable" status on the site.
+    authors:
+      - brandonyee-cs
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Erdős Problem 736\". Classifier rationale: The PR notes the problem is open and has a 'not provable' status, indicating an independence claim. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
