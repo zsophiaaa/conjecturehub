@@ -52,7 +52,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: invariant-subspace-problem-sweep-c52007d4
+    asserted_on: 2026-12-06
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9344: feat(Wikipedia/InvariantSubspaceProblem): link formal disproof of Invariant_subspace_problem"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9344
+      kind: github
+      quote: "link formal disproof of the Hilbert-space Invariant Subspace Problem (`InvariantSubspaceProblem.Invariant_subspace_problem`), constructing a bounded linear contraction on `lp (fun _ : ℕ => ℂ) 2` with no nontrivial closed invariant subspace."
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Invariant Subspace Problem". Classifier rationale: The document announces a formal disproof of the invariant subspace problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
     source: google-deepmind/formal-conjectures

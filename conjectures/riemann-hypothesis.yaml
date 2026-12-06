@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-f2dcd43d
+    asserted_on: 2026-12-06
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9374: fix(ErdosProblems/950): correct `debruijn_erdos_turan` attribution and split the moments"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9374
+      kind: github
+      quote: the combined statement ... treats the Riemann hypothesis as proved [Al26].
+    authors:
+      - XIOQIGE
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Riemann hypothesis". Classifier rationale: The document states that the Riemann hypothesis is considered proved in the cited reference Al26. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

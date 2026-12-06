@@ -29,6 +29,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/490
       kind: dataset
+  - id: erdos-490-sweep-75ac652d
+    asserted_on: 2026-12-06
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-06
+    source:
+      title: "formal-conjectures PR #9375: Mark Erdős Problem 490 limit variant as solved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9375
+      kind: github
+      quote: Mark Erdős Problem 490 limit variant as solved ... recording an unconditional Lean 4 proof of the limit existence question
+    authors:
+      - shubhamphal
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 490". Classifier rationale: The pull request states that the limit existence question for Erdős Problem 490 has been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
