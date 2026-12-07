@@ -16,7 +16,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-706-sweep-e6c440d8
+    asserted_on: 2026-12-07
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9342: feat(ErdosProblems/706): link formal disproof of Erdos706.erdos_706"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9342
+      kind: github
+      quote: link formal disproof of Erdos706.erdos_706, refuting the polynomial upper bound $L(r) \le r^{O(1)}$ on the chromatic number of finite planar distance graphs with $r$ forbidden positive distances.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 706". Classifier rationale: The document announces a formal disproof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
