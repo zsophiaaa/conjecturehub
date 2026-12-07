@@ -29,6 +29,21 @@ claims:
       url: https://www.erdosproblems.com/759
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-759-sweep-c7739db1
+    asserted_on: 2026-12-07
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9360: feat(ErdosProblems/759): add Erdős Problem 759 and orientable graph genus"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9360
+      kind: github
+      quote: states the Gimbel–Thomassen result $z(S_n) \asymp \sqrt{n}/\log n$ as `research solved`.
+    authors:
+      - ohhyeongeun
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 759". Classifier rationale: The pull request declares the conjecture solved by citing the Gimbel–Thomassen result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

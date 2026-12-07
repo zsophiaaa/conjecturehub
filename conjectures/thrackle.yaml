@@ -10,7 +10,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: thrackle-sweep-161ef732
+    asserted_on: 2026-12-07
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: Decagon pairs and an improved upper bound for thrackleable graphs
+      url: https://arxiv.org/abs/2612.06932
+      kind: arxiv
+      quote: We prove that a thrackleable graph with $n\ge6$ vertices has at most $\lfloor(87n-90)/70\rfloor$ edges.
+    authors:
+      - Xidan Song
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Thrackle". Classifier rationale: The paper provides a new upper bound for thrackleable graphs but does not claim a full proof or disproof of the Thrackle conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5166684
     source: wikidata
