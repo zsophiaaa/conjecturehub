@@ -56,7 +56,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: kothe-conjecture-sweep-a2419112
+    asserted_on: 2026-12-07
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9378: fix(Wikipedia/Koethe): mark the Köthe conjecture and its matrix forms disproved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9378
+      kind: github
+      quote: "fix(Wikipedia/Koethe): mark the Köthe conjecture and its matrix forms disproved."
+    authors:
+      - VictorLiwentao
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Köthe conjecture". Classifier rationale: The document states that the Köthe conjecture has been disproved by providing counterexamples. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Koethe.lean
     source: google-deepmind/formal-conjectures
