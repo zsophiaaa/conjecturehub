@@ -27,6 +27,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/664
       kind: dataset
+  - id: erdos-664-sweep-5fb5dd38
+    asserted_on: 2026-12-07
+    type: disproved
+    scope: block_design variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9336: feat(ErdosProblems/664): link formal disproof of erdos_664.variants.block_design"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9336
+      kind: github
+      quote: link formal disproof of erdos_664.variants.block_design ... establishing the negation already at $c = 1/4$
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 664". Classifier rationale: The document announces a formal Lean disproof of the block‑design variant of Erdős Problem 664. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

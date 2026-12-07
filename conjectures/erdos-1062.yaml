@@ -43,7 +43,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-09-28
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1062-sweep-1dce704a
+    asserted_on: 2026-12-07
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9346: feat(ErdosProblems/1062): link formal proof of Erdos1062.erdos_1062.parts.ii"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9346
+      kind: github
+      quote: proving that the limiting density \(\lim_{n \to \infty} f(n)/n\) of fork-free subsets of \{1, \ldots, n\} exists and is irrational.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1062". Classifier rationale: The pull request claims a formal proof that settles both existence and irrationality of the limiting density. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1062.lean
     source: google-deepmind/formal-conjectures

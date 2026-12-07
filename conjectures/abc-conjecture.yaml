@@ -43,7 +43,20 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: abc-conjecture-sweep-6386fc08
+    asserted_on: 2026-12-07
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: Leonardo de Moura (Lean language author) deserves the Fields Medal
+      url: https://news.ycombinator.com/item?id=50796465
+      kind: hackernews
+      quote: it has already happened with ABC Conjecture proof by Mochizuki
+    notes: 'Filed automatically by the Hacker News sweep. Matched on "*abc* conjecture". Classifier rationale: The document claims a proof of the ABC conjecture by Mochizuki has already occurred. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ABC.lean
     source: google-deepmind/formal-conjectures
