@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/909
       kind: dataset
+  - id: erdos-909-sweep-6f3e7ba5
+    asserted_on: 2026-12-06
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9319: feat(ErdosProblems): formalise Erdős Problem 909"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9319
+      kind: github
+      quote: Solved by Anderson and Keisler.
+    authors:
+      - brandonyee-cs
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 909". Classifier rationale: The PR states the conjecture has been solved by Anderson and Keisler. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

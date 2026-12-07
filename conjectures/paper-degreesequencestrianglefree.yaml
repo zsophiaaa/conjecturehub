@@ -50,6 +50,21 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: paper-degreesequencestrianglefree-sweep-c15fb779
+    asserted_on: 2026-12-07
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "formal-conjectures PR #9581: feat(Paper/DegreeSequencesTriangleFree): link verified Lean 4 proofs for theorem1 and theorem2"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9581
+      kind: github
+      quote: link verified Lean 4 proofs for theorem1 and theorem2
+    authors:
+      - synsis
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "theorem1". Classifier rationale: The PR announces that a verified Lean 4 proof of theorem1 has been linked, indicating a proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Paper/DegreeSequencesTriangleFree.lean
     source: google-deepmind/formal-conjectures

@@ -52,7 +52,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: invariant-subspace-problem-sweep-d286bc05
+    asserted_on: 2026-12-06
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "Fun: @ tao doing an experiment and trying to properly read/commentate the AI paper solving the long-standing invariant subspace problem for a (separable) inf. dim. Hilbert space ht"
+      url: https://mathstodon.xyz/@highergeometer/117741996381849576
+      kind: mastodon
+      quote: AI paper solving the long-standing invariant subspace problem
+    authors:
+      - theHigherGeometer
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Invariant Subspace Problem". Classifier rationale: The post states that an AI paper claims to have solved the invariant subspace problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/InvariantSubspaceProblem.lean
     source: google-deepmind/formal-conjectures

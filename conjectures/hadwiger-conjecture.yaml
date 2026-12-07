@@ -11,7 +11,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: hadwiger-conjecture-sweep-9c81d5c2
+    asserted_on: 2026-12-07
+    type: partial
+    scope: all t
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: Every $K_{t+1}$-minor-free graph is $200t$-colourable
+      url: https://arxiv.org/abs/2612.07294
+      kind: arxiv
+      quote: this paper proves that every graph with no $K_{t+1}$ minor is $200t$-colourable
+    authors:
+      - Luke Postle
+      - David R. Wood
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hadwiger conjecture". Classifier rationale: The document reports a linear bound on colourability, which is a partial result toward the Hadwiger conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1128435
     source: wikidata

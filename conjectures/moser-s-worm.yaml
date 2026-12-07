@@ -55,7 +55,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: moser-s-worm-sweep-a4da100c
+    asserted_on: 2026-12-07
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-07
+    source:
+      title: "Unit arcs with prescribed chord: a one-parameter refinement of Moser's worm problem"
+      url: https://arxiv.org/abs/2612.07404
+      kind: arxiv
+      quote: "Our main result is a two‑sided comparison inequality: H(t)/(1+t)^2 is non‑increasing and H(t)/(1‑t)^2 is non‑decreasing on [0,1)."
+    authors:
+      - Damiano Ognissanti
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Moser's Worm\". Classifier rationale: The paper provides new bounds and inequalities related to Moser's worm problem but does not claim a full solution. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/MoserWorm.lean
     source: google-deepmind/formal-conjectures
