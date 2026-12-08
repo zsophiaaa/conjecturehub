@@ -10,7 +10,39 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: rota-s-basis-conjecture-sweep-eb0460fa
+    asserted_on: 2026-12-08
+    type: proved
+    scope: dimension p over fields of characteristic p
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Rota's basis conjecture in dimension and characteristic $p$
+      url: https://arxiv.org/abs/2612.11136
+      kind: arxiv
+      quote: We prove Rota's basis conjecture in dimension $p$ over every field of characteristic $p$.
+    authors:
+      - Eren Ercan
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The abstract explicitly states a proof of the conjecture for that specific case. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: rota-s-basis-conjecture-sweep-74775f98
+    asserted_on: 2026-12-08
+    type: partial
+    scope: almost every even rank
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Linear saturation for Rota's basis conjecture in every rank, and two copies in almost every even rank
+      url: https://arxiv.org/abs/2612.11180
+      kind: arxiv
+      quote: In characteristic zero, multiplicity two suffices, again online, in almost every even rank and in every rank from $p-2$ to $p+4$ around each odd prime $p$.
+    authors:
+      - Eren Ercan
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The paper provides partial progress for many ranks but does not claim a full proof of Rota's basis conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7370200
     source: wikidata

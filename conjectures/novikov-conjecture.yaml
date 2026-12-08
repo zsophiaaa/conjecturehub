@@ -24,6 +24,23 @@ claims:
     authors:
       - Liang Guo
     notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Novikov conjecture". Classifier rationale: The paper proves the equivariant coarse Novikov conjecture under a specific geometric hypothesis, which is a partial result for the Novikov conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: novikov-conjecture-sweep-fe685f28
+    asserted_on: 2026-12-08
+    type: partial
+    scope: for the groups constructed by OpenAI as counterexamples to the reduced Baum–Connes assembly map
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Perspectives concerning the conjectures of Bost, Baum--Connes, Farrell--Jones, and Novikov, and the Stable Gromov--Lawson--Rosenberg Conjecture
+      url: https://arxiv.org/abs/2612.09636
+      kind: arxiv
+      quote: Consequently, they satisfy the Novikov Conjecture
+    authors:
+      - Wolfgang Lueck
+      - Thomas Schick
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Novikov conjecture". Classifier rationale: The paper claims the conjecture holds for a specific class of groups, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7064908
     source: wikidata

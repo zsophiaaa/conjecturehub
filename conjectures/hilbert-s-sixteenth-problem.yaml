@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: hilbert-s-sixteenth-problem-sweep-e809c5a6
+    asserted_on: 2026-12-08
+    type: partial
+    scope: planar piecewise linear systems with a straight switching line
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: A Sharp Bound of Crossing Limit Cycle for Planar piecewise linear Systems with a Straight Switching Line
+      url: https://arxiv.org/abs/2610.39490
+      kind: arxiv
+      quote: Determining the maximum number of crossing limit cycles in planar discontinuous piecewise linear systems separated by a straight line ... is a natural piecewise-linear counterpart of Hilbert's sixteenth problem
+    authors:
+      - Zijie Xu
+      - Jiang Yu
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Hilbert's sixteenth problem\". Classifier rationale: The paper proves a sharp bound for a specific subclass, representing partial progress on Hilbert's sixteenth problem. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q2509489
     source: wikidata

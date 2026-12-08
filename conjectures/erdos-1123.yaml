@@ -27,6 +27,21 @@ claims:
       title: erdosproblems.com records this problem as "independent"
       url: https://www.erdosproblems.com/1123
       kind: dataset
+  - id: erdos-1123-sweep-9d413932
+    asserted_on: 2026-12-08
+    type: independence
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: "formal-conjectures PR #9321: feat(ErdosProblems): formalise Erdős Problem 1123"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9321
+      kind: github
+      quote: the docstring says the statement is independent of ZFC (Just–Krawczyk under CH; Farah under OCA + MA).
+    authors:
+      - brandonyee-cs
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1123". Classifier rationale: The PR asserts the conjecture is independent of ZFC. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

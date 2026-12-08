@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: farrell-jones-conjecture-sweep-fe685f28
+    asserted_on: 2026-12-08
+    type: partial
+    scope: for the groups constructed by OpenAI and Yu
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Perspectives concerning the conjectures of Bost, Baum--Connes, Farrell--Jones, and Novikov, and the Stable Gromov--Lawson--Rosenberg Conjecture
+      url: https://arxiv.org/abs/2612.09636
+      kind: arxiv
+      quote: We show that the groups constructed by OpenAI and Yu as counterexamples to the surjectivity of the reduced Baum--Connes assembly map satisfy the Full Farrell--Jones Conjecture
+    authors:
+      - Wolfgang Lueck
+      - Thomas Schick
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Farrell–Jones conjecture". Classifier rationale: The paper proves the conjecture for specific groups, which is partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5436273
     source: wikidata

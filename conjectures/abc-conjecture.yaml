@@ -43,7 +43,20 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: abc-conjecture-sweep-24560884
+    asserted_on: 2026-12-08
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified"
+      url: https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026
+      kind: hackernews
+      quote: Alpöge claims Claude helped prove the abc conjecture
+    notes: 'Filed automatically by the Hacker News sweep. Matched on "*abc* conjecture". Classifier rationale: The article reports a claimed proof of the abc conjecture, not a verified resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ABC.lean
     source: google-deepmind/formal-conjectures

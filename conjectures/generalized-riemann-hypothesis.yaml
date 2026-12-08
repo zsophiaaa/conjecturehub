@@ -11,7 +11,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: generalized-riemann-hypothesis-sweep-031773da
+    asserted_on: 2026-12-08
+    type: partial
+    scope: near Re(s)=1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Large sieves for $\mathrm{GL}_n$ and applications
+      url: https://arxiv.org/abs/2508.14888
+      kind: arxiv
+      quote: significant improvements to zero density estimates for families of automorphic and Rankin--Selberg $L$-functions, counting violations to the generalized Riemann hypothesis near $\mathrm{Re}(s)=1$
+    authors:
+      - Alexandru Pascadi
+      - Jesse Thorner
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Generalized Riemann hypothesis". Classifier rationale: The paper reports improved zero‑density results that partially address GRH but does not claim a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q685140
     source: wikidata

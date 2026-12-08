@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: baum-connes-conjecture-sweep-fe685f28
+    asserted_on: 2026-12-08
+    type: counterexample
+    scope: reduced Baum–Connes conjecture without coefficients
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-08
+    source:
+      title: Perspectives concerning the conjectures of Bost, Baum--Connes, Farrell--Jones, and Novikov, and the Stable Gromov--Lawson--Rosenberg Conjecture
+      url: https://arxiv.org/abs/2612.09636
+      kind: arxiv
+      quote: In September 2026, OpenAI announced counterexamples to the reduced Baum--Connes Conjecture without coefficients.
+    authors:
+      - Wolfgang Lueck
+      - Thomas Schick
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Baum–Connes conjecture". Classifier rationale: The abstract explicitly claims existence of counterexamples to the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2993305
     source: wikidata
