@@ -38,7 +38,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-04-04
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1199-sweep-170c8dce
+    asserted_on: 2026-12-09
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures PR #9781: feat(ErdosProblems/1199): link formal proof of erdos_1199"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9781
+      kind: github
+      quote: Update `Erdos1199.erdos_1199` ... from `research open` to `research solved`
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1199". Classifier rationale: The document announces a formal Lean proof that resolves the conjecture positively. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1199.lean
     source: google-deepmind/formal-conjectures

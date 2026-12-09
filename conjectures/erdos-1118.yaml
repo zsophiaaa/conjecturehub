@@ -28,6 +28,22 @@ claims:
       url: https://www.erdosproblems.com/1118
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-1118-sweep-7527923b
+    asserted_on: 2026-12-09
+    type: proved
+    scope: parts i and ii
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1118): add Erdős Problem 1118 (#7686) Adds Erdős Problem 1118: let $f$ be a non-constant entire function such that $E(c)=\\{z:\\lvert f(z)\\rvert>c\\}$ has finite measure for some $c$. "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/06ce635ae74062fe5a07831eb9407d9310af6179
+      kind: github
+      quote: "Solved: `erdos_1118.parts.i`, Hayman's conjecture ... and `erdos_1118.parts.ii` (`question`, answer no, Gol'dberg)."
+    authors:
+      - veljjanoski
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1118". Classifier rationale: The commit explicitly claims that parts i and ii of Erdős Problem 1118 have been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

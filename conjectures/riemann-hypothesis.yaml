@@ -14,7 +14,25 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-60451c31
+    asserted_on: 2026-12-09
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "Compression is all you need: Modeling Mathematics"
+      url: https://arxiv.org/abs/2603.20396
+      kind: arxiv
+      quote: Alp"oge's Lean proof of the Riemann Hypothesis (and in two shorter rewrites of it).
+    authors:
+      - Vitaly Aksenov
+      - Eve Bodnia
+      - Michael H. Freedman
+      - Michael Mulligan
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The document claims a Lean formal proof of the Riemann Hypothesis exists. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata
