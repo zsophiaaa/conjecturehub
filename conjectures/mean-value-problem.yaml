@@ -48,7 +48,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mean-value-problem-sweep-ffa70525
+    asserted_on: 2026-12-09
+    type: partial
+    scope: real roots case; equal-norm case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures: feat(Wikipedia/MeanValueProblem): link Palomar formal proof for Tischler real and equal-norm theorems (#8724) Links the Palomar-registered Lean 4 formal proof for two solved theorems of Tischler (1989"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e95714c5049ae6027598d8541c5060cdb9e9b524
+      kind: github
+      quote: "`MeanValueProblem.mean_value_problem_of_real_roots` (when $p(X + z) - p(z)$ has only real roots)"
+    authors:
+      - yooeonwoo
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Mean value problem\". Classifier rationale: The document reports formal proofs of two special cases of Smale's Mean Value Problem. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/MeanValueProblem.lean
     source: google-deepmind/formal-conjectures

@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-19f87645
+    asserted_on: 2026-12-09
+    type: partial
+    scope: cases n=8 and n=9, and four- and five-speed spectra
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures PR #9303: feat(Wikipedia/LonelyRunnerConjecture): eight and nine runners, four- and five-speed spectra"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9303
+      kind: github
+      quote: "Adds four solved-variant statements ... `lonely_runner_conjecture.variants.eight_runners` : `deltaGap 7 ≥ 1 / 8`"
+    authors:
+      - ElVec1o
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The PR reports that specific cases of the lonely runner conjecture (eight and nine runners, and certain speed spectra) have been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

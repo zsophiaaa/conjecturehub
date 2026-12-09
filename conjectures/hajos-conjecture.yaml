@@ -13,7 +13,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hajos-conjecture-sweep-f7d06f16
+    asserted_on: 2026-12-09
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures: feat(Wikipedia/HajosConjecture): link formal proofs for Hajós disproof, Catlin, and Dirac (k <= 4) (#8658) Adds `@[formal_proof]` links to all three Palomar-registered Lean 4 formalizations in `Formal"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/efaaacf4a93341378c05f0b533d1b60d9e40c020
+      kind: github
+      quote: "`HajosConjecture.hajos_conjecture` (disproof of Hajós's conjecture)"
+    authors:
+      - yooeonwoo
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Hajós' conjecture\". Classifier rationale: The commit explicitly links a formal proof labeled as a disproof of Hajós's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q27889470
     source: wikidata

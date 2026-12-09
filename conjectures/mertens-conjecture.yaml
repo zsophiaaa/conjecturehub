@@ -25,6 +25,21 @@ claims:
       url: https://en.wikipedia.org/wiki/Mertens_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: mertens-conjecture-sweep-73dda6b3
+    asserted_on: 2026-12-09
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures PR #9716: feat(Paper/RiemannHypothesisEquivalents): add Littlewood's criterion and the disproof of the Mertens conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9716
+      kind: github
+      quote: add Littlewood's criterion and the disproof of the Mertens conjecture
+    authors:
+      - StevenHrovat
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Mertens conjecture". Classifier rationale: The pull request explicitly states that the Mertens conjecture has been disproved, citing the known 1985 result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2600201
     source: wikidata

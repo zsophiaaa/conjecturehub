@@ -11,7 +11,24 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hodge-conjecture-sweep-99399651
+    asserted_on: 2026-12-09
+    type: partial
+    scope: smooth projective rationally connected varieties
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: The integral Hodge conjecture for one-cycles on rationally connected varieties
+      url: https://arxiv.org/abs/2612.11775
+      kind: arxiv
+      quote: We prove the integral Hodge conjecture for one-cycles on smooth projective rationally connected complex varieties in every dimension,including torsion classes.
+    authors:
+      - Wenchuan Hu
+      - Peihan Wu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hodge conjecture". Classifier rationale: The paper claims a proof for the integral Hodge conjecture restricted to rationally connected varieties, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1143138
     source: wikidata

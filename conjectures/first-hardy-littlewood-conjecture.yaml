@@ -54,7 +54,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: first-hardy-littlewood-conjecture-sweep-9134e7b0
+    asserted_on: 2026-12-09
+    type: partial
+    scope: upper bound via Selberg sieve
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-09
+    source:
+      title: "formal-conjectures PR #9392: feat(Wikipedia/HardyLittlewood): wire Selberg quadratic sieve into short-interval prime counts and add solved sieve bounds"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9392
+      kind: github
+      quote: "`selberg_prime_constellation_upper_bound` ...: Selberg's (1947) upper-bound sieve counterpart to `first_hardy_littlewood_conjecture`."
+    authors:
+      - Viking78Bot
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "First Hardy–Littlewood conjecture". Classifier rationale: The PR reports an upper‑bound sieve result related to the conjecture, which is partial progress, not a full proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/HardyLittlewood.lean
     source: google-deepmind/formal-conjectures
