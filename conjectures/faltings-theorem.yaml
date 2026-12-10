@@ -15,7 +15,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: faltings-theorem-sweep-095455de
+    asserted_on: 2026-12-10
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: Pink and mixed Hybrid Conjecture for $\mathcal{A}_g$
+      url: https://arxiv.org/abs/2612.15064
+      kind: arxiv
+      quote: This also implies ... the Mordell Conjecture.
+    authors:
+      - Rodolphe Richard
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Mordell conjecture\". Classifier rationale: The abstract states that their results imply the Mordell Conjecture, i.e., Faltings' theorem. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q240950
     source: wikidata

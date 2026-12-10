@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: sendov-s-conjecture-sweep-87d0ecac
+    asserted_on: 2026-12-09
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures PR #9961: Vendor Tao's Sendov proof; prove sendov_conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9961
+      kind: github
+      quote: Vendor Terence Tao's proof of Sendov's conjecture from [teorth/sendov] ... the three `sorry`s ... are gone (zero `sorry` in `Sendov/` and in this file).
+    authors:
+      - ChaloupeMusic
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Sendov's conjecture\". Classifier rationale: The PR claims to include Tao's proof, replacing placeholders with actual proofs, thus asserting the conjecture is proved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Sendov.lean
     source: google-deepmind/formal-conjectures

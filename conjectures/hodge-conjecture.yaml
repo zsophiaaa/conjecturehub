@@ -11,7 +11,24 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hodge-conjecture-sweep-3f8399d0
+    asserted_on: 2026-12-10
+    type: partial
+    scope: powers of hyper‑Kähler varieties of generalized Kummer type, dimension not divisible by 4
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: On the Hodge conjecture for hyper-K\"ahler varieties of generalized Kummer type of dimension not divisible by 4
+      url: https://arxiv.org/abs/2612.14964
+      kind: arxiv
+      quote: we present here a short proof of the Hodge conjecture for powers of hyper‑K"ahler varieties of generalized Kummer type of dimension not divisible by 4.
+    authors:
+      - Salvatore Floccari
+      - Lie Fu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hodge conjecture". Classifier rationale: The document claims a proof for a specific subclass, which is partial progress on the Hodge conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1143138
     source: wikidata
