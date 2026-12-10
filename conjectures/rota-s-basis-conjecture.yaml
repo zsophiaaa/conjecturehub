@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: rota-s-basis-conjecture-sweep-4501ae84
+    asserted_on: 2026-12-10
+    type: partial
+    scope: for uniformly random spanning trees
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: Rota's basis conjecture for random trees
+      url: https://arxiv.org/abs/2612.13854
+      kind: arxiv
+      quote: We show that the conclusion of Rota's basis conjecture holds with high probability for trees chosen independently and uniformly at random.
+    authors:
+      - Marcus Kühn
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The paper proves the conjecture only in a probabilistic setting, not for all instances. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7370200
     source: wikidata

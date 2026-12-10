@@ -29,6 +29,36 @@ claims:
       title: erdosproblems.com records this problem as "independent"
       url: https://www.erdosproblems.com/1127
       kind: dataset
+  - id: erdos-1127-sweep-7ea24ce2
+    asserted_on: 2026-12-10
+    type: independence
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures PR #4221: Add Erdős Problem 1127 (ℝⁿ as countably many distinct-distance sets)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/4221
+      kind: github
+      quote: "The answer is **independent of ZFC**: - Under CH it is true ... - Under ¬CH it fails"
+    authors:
+      - henrykmichalewski
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1127". Classifier rationale: The document explicitly claims the conjecture is independent of ZFC, true under CH and false under ¬CH. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-1127-sweep-95845e3f
+    asserted_on: 2026-12-10
+    type: independence
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures: Add Erdős Problem 1127 (ℝⁿ as countably many distinct-distance sets) (#4221) Formalizes [Erdős Problem 1127](https://www.erdosproblems.com/1127): can $\\mathbb{R}^n$ be decomposed into countably many s"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/91754b7e69416f065911171638a6f4a193c1a8df
+      kind: github
+      quote: "The answer is **independent of ZFC**: - Under CH it is true ... - Under ¬CH it fails"
+    authors:
+      - henrykmichalewski
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1127". Classifier rationale: The document explicitly claims the conjecture is independent of ZFC. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

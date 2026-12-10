@@ -50,7 +50,39 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-727-sweep-a9dfcaf9
+    asserted_on: 2026-12-10
+    type: proved
+    scope: specific cases k = 1 and k = 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures PR #9256: Link Lean 4 formal proofs for Erdős Problem #727 (k_1 and k_1_2)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9256
+      kind: github
+      quote: Links standalone, CI-verified Lean 4 (v4.33.1) formal proofs for both research-solved variants in FormalConjectures/ErdosProblems/727.lean
+    authors:
+      - acikgozibrahim032-hub
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #727". Classifier rationale: The PR states that formal Lean proofs exist for the listed variants, indicating those cases are proved. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-727-sweep-d2aabd42
+    asserted_on: 2026-12-10
+    type: proved
+    scope: variants k_1 and k_1_2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures: Link Lean 4 formal proofs for Erdős Problem #727 (k_1 and k_1_2) (#9256) Links standalone, CI-verified Lean 4 (v4.33.1) formal proofs for both research-solved variants in FormalConjectures/ErdosProble"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/f748a8081f8647e9c72aa5b6f798028c6ac521ff
+      kind: github
+      quote: Links standalone, CI-verified Lean 4 (v4.33.1) formal proofs for both research-solved variants in FormalConjectures/ErdosProblems/727.lean (erdos_727.variants.k_1 and erdos_727.variants.k_1_2)
+    authors:
+      - acikgozibrahim032-hub
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem #727". Classifier rationale: The document states that formal proofs exist for the solved variants of Erdős Problem 727. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/727.lean
     source: google-deepmind/formal-conjectures
