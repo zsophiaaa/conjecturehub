@@ -36,7 +36,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: hadamard-s-conjecture-sweep-b9191f20
+    asserted_on: 2026-12-09
+    type: partial
+    scope: n = 668
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures PR #4900: feat(Wikipedia/Hadamard): link order-668 proof via Palomar"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/4900
+      kind: github
+      quote: Marks the order-668 case of Hadamard's conjecture as solved
+    authors:
+      - Paul-Lez
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Hadamard's conjecture\". Classifier rationale: The document reports a proof for the specific order‑668 case. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: hadamard-s-conjecture-sweep-ea478676
+    asserted_on: 2026-12-09
+    type: proved
+    scope: n = 668
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-10
+    source:
+      title: "formal-conjectures: feat(Wikipedia/Hadamard): link order-668 proof via Palomar (#4900) Marks the order-668 case of Hadamard's conjecture as solved and records its external Lean 4 proof with a `formal_proof` link to [Palo"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/3db6a9d56c8efe1491cf98ca26c05c78b41e98d8
+      kind: github
+      quote: Marks the order-668 case of Hadamard's conjecture as solved
+    authors:
+      - Paul-Lez
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Hadamard's conjecture\". Classifier rationale: The commit states that the order‑668 case has been proved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Hadamard.lean
     source: google-deepmind/formal-conjectures
