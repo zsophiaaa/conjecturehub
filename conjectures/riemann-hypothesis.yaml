@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-f44c2026
+    asserted_on: 2026-12-10
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures: feat(Paper/RiemannHypothesisEquivalents): link Lean proofs of five RH criteria (#8459) Adds formal_proof links to the five criteria in this file. **The Riemann hypothesis is not proved: these are the "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e45e0484418a66ec3bf9a9abcf36a5aa40fd7268
+      kind: github
+      quote: '"The Riemann hypothesis is not proved: these are the equivalences `RiemannHypothesis ↔ …`, both directions, with no hypothesis."'
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Riemann hypothesis". Classifier rationale: The commit explicitly says RH is not proved and links formal equivalences, constituting a reformulation of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

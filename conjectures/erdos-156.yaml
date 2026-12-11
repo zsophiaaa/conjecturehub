@@ -44,7 +44,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-156-sweep-585c7152
+    asserted_on: 2026-12-10
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures PR #9341: feat(ErdosProblems/156): link formal proof of Erdos156.erdos_156"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9341
+      kind: github
+      quote: showing the existence of a maximal Sidon set in \{1, \ldots, N\} of size $O(N^{1/3})$.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 156". Classifier rationale: The PR announces a formal Lean proof that resolves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-156-sweep-44c5ac5b
+    asserted_on: 2026-12-10
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/156): link formal proof of Erdos156.erdos_156 (#9341) Links a standalone Lean 4 (`v4.35.0-rc2`) formal proof of Erdős Problem 156 (`Erdos156.erdos_156`), showing the existence of a "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/613a46c328de785efcd6ca9d50ad4265362386b9
+      kind: github
+      quote: showing the existence of a maximal Sidon set in \{1, \ldots, N\} of size $O(N^{1/3})$.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 156". Classifier rationale: The commit announces a formal Lean proof establishing the conjectured bound. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/156.lean
     source: google-deepmind/formal-conjectures

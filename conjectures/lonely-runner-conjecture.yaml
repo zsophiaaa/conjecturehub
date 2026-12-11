@@ -38,7 +38,38 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-4c36b9b4
+    asserted_on: 2026-12-11
+    type: partial
+    scope: Tao 2017 variant (logarithmic improvement over 1/(2n))
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures PR #10151: feat(Wikipedia/LonelyRunnerConjecture): link Palomar proof for tao_2017"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10151
+      kind: github
+      quote: "link Palomar proof for tao_2017 ... unconditional Lean 4 proof of `LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017` (Tao 2017, Theorem 1.3 — logarithmic improvement over `1/(2n)`) "
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document announces a proof of a weaker variant, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-3083e843
+    asserted_on: 2026-12-10
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures: feat(Wikipedia/LonelyRunnerConjecture): solved k 1/n$ for all $n \\ge 3$ and $1 \\le r \\le n-1$; proved unconditionally in Lean 4). - `lonely_runner_conjecture.variants.two_entry_modifications` ($|s \\ca"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/715726ec535bc3b131b75cb4c6095f5da4e5e196
+      kind: github
+      quote: solved k 1/n$ for all $n \ge 3$ and $1 \le r \le n-1$; proved unconditionally in Lean 4
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Lonely runner conjecture". Classifier rationale: The commit message claims an unconditional proof of the conjecture for all n≥3, which covers the full statement. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures
