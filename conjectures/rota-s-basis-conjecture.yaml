@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: rota-s-basis-conjecture-sweep-801a8859
+    asserted_on: 2026-12-10
+    type: partial
+    scope: regular matroids, characteristic p, multiplicity k ≥ ⌈n/2⌉
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: Rota's basis conjecture
+      url: https://en.wikipedia.org/wiki/Rota's_basis_conjecture
+      kind: wikipedia
+      quote: Add 2026 preprint results (regular matroids, characteristic p, multiplicity k ≥ ⌈n/2⌉).
+    authors:
+      - ~2026-64239-83
+    notes: "Filed automatically by the Wikipedia edits sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The edit announces new preprint results that settle only certain cases, indicating partial progress. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7370200
     source: wikidata

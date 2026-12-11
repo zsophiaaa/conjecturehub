@@ -31,7 +31,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-3e4cbdfd
+    asserted_on: 2026-12-10
+    type: partial
+    scope: the (11,11,5) residual case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures: feat(Wikipedia/BealConjecture): add the solved (11,11,5) residual-case variant linked to Palomar (#9680) Adds `BealConjecture.beal_conjecture.variants.eleven_eleven_five_residual` (`research solved`),"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/c4b670b48036ce8259531be1ab6c09b40e033a4d
+      kind: github
+      quote: add the solved (11,11,5) residual-case variant linked to Palomar
+    authors:
+      - Thormatt
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Beal conjecture\". Classifier rationale: The commit claims that a specific residual case of Beal's conjecture has been solved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures

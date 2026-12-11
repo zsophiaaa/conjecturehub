@@ -27,6 +27,38 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/664
       kind: dataset
+  - id: erdos-664-sweep-5fb5dd38
+    asserted_on: 2026-12-10
+    type: disproved
+    scope: pairwise-balanced block-design variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures PR #9336: feat(ErdosProblems/664): link formal disproof of erdos_664.variants.block_design"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9336
+      kind: github
+      quote: link formal disproof of erdos_664.variants.block_design ... establishing the negation already at $c = 1/4$
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 664". Classifier rationale: The document reports a formal Lean disproof of the block‑design variant of Erdős Problem 664. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-664-sweep-e20d7f13
+    asserted_on: 2026-12-10
+    type: disproved
+    scope: pairwise-balanced block-design variant (c = 1/4)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-11
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/664): link formal disproof of erdos_664.variants.block_design (#9336) Links a standalone Lean 4 (`v4.35.0-rc2`) disproof of the pairwise-balanced block-design variant of Erdős Probl"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/7441e68a675cd0ca96ef50b04d55ae163ce8c2bc
+      kind: github
+      quote: Links a standalone Lean 4 ... disproof of the pairwise-balanced block-design variant of Erdős Problem 664 ..., establishing the negation already at $c = 1/4$
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 664". Classifier rationale: The document explicitly states a formal disproof of a variant of Erdős Problem 664. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
