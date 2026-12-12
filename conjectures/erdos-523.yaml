@@ -29,6 +29,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/523
       kind: dataset
+  - id: erdos-523-sweep-6f48b8b6
+    asserted_on: 2026-12-12
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures PR #7074: feat(ErdosProblems/523): add solved statement with verified Lean proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/7074
+      kind: github
+      quote: add solved statement with verified Lean proof ... This contributes a known result and its verified formal proof link.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 523". Classifier rationale: The document reports that the conjecture is solved by a known result with a formal proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
