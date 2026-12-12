@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-01-23
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1173-sweep-b44cc706
+    asserted_on: 2026-12-11
+    type: counterexample
+    scope: assuming GCH
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: Erdős 1173: solved, negative answer under GCH (#9295) ## Summary Marks `Erdos1173.erdos_1173` in `FormalConjectures/ErdosProblems/1173.lean` as `@[category research solved]`, negates the statement, an"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/31a40e1f52630abef9736f6c9864cee049e680b7
+      kind: github
+      quote: "Erdős 1173: solved, negative answer under GCH"
+    authors:
+      - alexbgomez
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1173". Classifier rationale: The document states the conjecture is solved with a negative answer assuming GCH. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

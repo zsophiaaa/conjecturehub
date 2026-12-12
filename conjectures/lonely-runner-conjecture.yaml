@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-f6e8f267
+    asserted_on: 2026-12-11
+    type: partial
+    scope: variant tao_2017 (logarithmic improvement over 1/(2n))
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: feat(Wikipedia/LonelyRunnerConjecture): link Palomar proof for tao_2017 (#10151) Links our Palomar-registered, unconditional Lean 4 proof of `LonelyRunnerConjecture.lonely_runner_conjecture.variants.t"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/db25529edfa9c43165484aa76252d0aaf2cfeadd
+      kind: github
+      quote: Links our Palomar-registered, unconditional Lean 4 proof of `LonelyRunnerConjecture.lonely_runner_conjecture.variants.tao_2017`
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document reports a proof of a weaker variant, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

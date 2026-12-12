@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: section-conjecture-sweep-ef99f620
+    asserted_on: 2026-12-11
+    type: partial
+    scope: over Q
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: A $\mathrm{GL}_2$-characterization of the birational section conjecture over $\mathbb{Q}$
+      url: https://arxiv.org/abs/2612.15698
+      kind: arxiv
+      quote: we construct a GL_2(Q_ℓ)-valued representation ... such that a birational section s is geometric if and only if the pullback along s is either residually reducible or irreducible with finite conductor.
+    authors:
+      - Benjamin Steklov
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "section conjecture". Classifier rationale: The paper gives a new characterization related to the birational section conjecture but does not claim a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7444680
     source: wikidata

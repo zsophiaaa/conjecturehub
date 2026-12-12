@@ -26,6 +26,23 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Reviewed 2026-08-03: Brown–Fisher–Hurtado, Annals 196 (2022) and Inventiones 221 (2020). The dimension bounds are sharp only for SL(n,R) and Sp(2n,R), not for non-split or exceptional groups, and classifying actions above these thresholds is broadly open. See https://annals.math.princeton.edu/2022/196-3/p01.
+  - id: zimmer-s-conjecture-sweep-98696560
+    asserted_on: 2026-12-11
+    type: proved
+    scope: higher-rank lattices, volume-preserving actions on closed manifolds with dimension bounds as predicted
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: Groups with Property (T) and the Zimmer program
+      url: https://arxiv.org/abs/2612.17293
+      kind: arxiv
+      quote: we resolve Zimmer's conjecture completely in this setting.
+    authors:
+      - Homin Lee
+      - Nicholas Miller
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Zimmer's conjecture\". Classifier rationale: The abstract explicitly states that the authors claim to have proved Zimmer's conjecture for the described class of groups and actions. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q58087817
     source: wikidata

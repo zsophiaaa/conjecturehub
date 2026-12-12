@@ -27,6 +27,22 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Reviewed 2026-08-03: True for n <= 3 and open for every dimension from 4 to 63, so the answer is dimension-dependent and partly unknown. Kahn–Kalai 1993 gave the first counterexample at n = 1325; Jenrich–Brouwer 2014 brought the threshold to 64. See https://en.wikipedia.org/wiki/Borsuk's_conjecture.
+  - id: borsuk-s-conjecture-sweep-9a51d8f7
+    asserted_on: 2026-12-11
+    type: partial
+    scope: dimension 8
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: feat(Wikipedia/BorsukConjecture): add 8D 86-part bound and link Palomar proof (PALOMAR-2026-12-10-000012) (#10153) Adds `Borsuk.borsuk_conjecture.eight.eighty_six_parts` (showing that every bounded su"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/670358b4327692aef7aa86de37f3e531631aeb62
+      kind: github
+      quote: showing that every bounded subset of \mathbb{R}^8 with at least two points can be covered by $86$ sets of strictly smaller diameter
+    authors:
+      - tomato414941
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Borsuk's conjecture\". Classifier rationale: The document reports a new 86‑part bound for dimension 8, which is a partial result toward Borsuk's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q894242
     source: wikidata

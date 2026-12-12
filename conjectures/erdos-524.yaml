@@ -17,7 +17,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-524-sweep-658b1c15
+    asserted_on: 2026-12-11
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures PR #9925: feat(ErdosProblems/524): state Erdős Problem 524 and link Palomar formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9925
+      kind: github
+      quote: "feat(ErdosProblems/524): state Erdős Problem 524 and link Palomar formal proof."
+    authors:
+      - saasom
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 524". Classifier rationale: The PR explicitly links a Palomar-registered Lean 4 proof, claiming the conjecture has been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

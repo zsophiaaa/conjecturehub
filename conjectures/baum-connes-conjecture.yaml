@@ -10,7 +10,26 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: baum-connes-conjecture-sweep-9a8ab67b
+    asserted_on: 2026-12-11
+    type: counterexample
+    scope: with coefficients
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: The $\tau$-Baum--Connes conjecture for group extensions
+      url: https://arxiv.org/abs/2612.16846
+      kind: arxiv
+      quote: we construct four families of examples in which the τ‑Baum--Connes conjecture holds for a fixed coefficient algebra while the Baum--Connes conjecture fails with the same coefficient algebra.
+    authors:
+      - Hang Wang
+      - Yanru Wang
+      - Jianguo Zhang
+      - Dapeng Zhou
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Baum–Connes conjecture". Classifier rationale: The paper asserts explicit counterexamples to the Baum–Connes conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2993305
     source: wikidata

@@ -39,7 +39,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: bateman-horn-conjecture-sweep-b36832dd
+    asserted_on: 2026-12-11
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "A Method for Estimating the Number of Arithmetic Objects with Prescribed Accuracy: From the Multidimensional Bateman Horn Conjecture to Manin"
+      url: https://arxiv.org/abs/2604.25969
+      kind: arxiv
+      quote: a certified algorithm was constructed for computing the singular series of the multidimensional Bateman Horn conjecture with guaranteed accuracy
+    authors:
+      - Victor Volfson
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Bateman-Horn Conjecture". Classifier rationale: The paper introduces a computational method but does not claim a proof or disproof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BatemanHornConjecture.lean
     source: google-deepmind/formal-conjectures

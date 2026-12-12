@@ -27,6 +27,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/666
       kind: dataset
+  - id: erdos-666-sweep-fff116bb
+    asserted_on: 2026-12-11
+    type: partial
+    scope: upper_bound variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/666): add C6 upper-bound variant and link Palomar proof (PALOMAR-2026-12-03-000065) (#10132) Adds `Erdos666.erdos_666.variants.upper_bound` (showing that every sufficiently large $Q"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/4e4e24a7980c9dc4d94f5e47073a529426a7d922
+      kind: github
+      quote: add C6 upper-bound variant and link Palomar proof (PALOMAR-2026-12-03-000065)
+    authors:
+      - tomato414941
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 666". Classifier rationale: The document reports a proof of an upper‑bound variant of Erdős Problem 666, not a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
