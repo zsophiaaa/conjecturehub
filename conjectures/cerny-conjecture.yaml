@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: cerny-conjecture-sweep-17af5430
+    asserted_on: 2026-12-12
+    type: partial
+    scope: upper bound
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: feat(Wikipedia/OhbaConjecture, CernyConjecture): link Palomar proof for Ohba's conjecture and Shitov's bound (#10215) Links the Palomar-verified unconditional proofs (**`PALOMAR-2026-12-11-000042`**, "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/5607a08e50700638432ff91eb20e41d0881d8630
+      kind: github
+      quote: "`CernyConjecture.shitov_upper_bound` (Shitov 2019 upper bound for synchronizing words of DFAs)"
+    authors:
+      - ChironTheCentaur
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Synchronizing word\". Classifier rationale: The document links to Shitov's 2019 upper bound, which is a partial result, not a full proof. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CernyConjecture.lean
     source: google-deepmind/formal-conjectures

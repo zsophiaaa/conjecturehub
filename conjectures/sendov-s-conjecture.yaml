@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: sendov-s-conjecture-sweep-3dd99f24
+    asserted_on: 2026-12-12
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: "formal-conjectures: chore(Wikipedia/Sendov): link the Palomar entry for Sendov's conjecture and its two variants (#10228) Adds Palomar entry [PALOMAR-2026-08-13-000001](https://palomar-registry.org/entry.html?id=PALOMAR-"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/82e5ba35ce2007034fecb4bb523254d179b99c28
+      kind: github
+      quote: adds Palomar entry ... as an extra `formal_proof` link on `Sendov.sendov_conjecture`
+    authors:
+      - barislabs
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Sendov's conjecture\". Classifier rationale: The commit states that a formal proof link for Sendov's conjecture has been added, implying the conjecture is claimed to be proved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Sendov.lean
     source: google-deepmind/formal-conjectures
