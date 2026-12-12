@@ -43,7 +43,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: abc-conjecture-sweep-785e1620
+    asserted_on: 2026-12-11
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-12
+    source:
+      title: The \(abc\) conjecture over $\mathbb{Q}$ and orders in $\mathbb{Q}(\sqrt[3]{2})$
+      url: https://arxiv.org/abs/2612.15853
+      kind: arxiv
+      quote: we show that the \(abc\) conjecture over $\mathbb{Q}$ is equivalent to its restriction to triples $(x^3,y^2,z^2)$ arising from primitive positive solutions of $x^3+y^2=z^2$ with $x$ even.
+    authors:
+      - Xavier Roulleau
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "*abc* conjecture". Classifier rationale: The paper claims an equivalence reformulating the abc conjecture, not a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ABC.lean
     source: google-deepmind/formal-conjectures
