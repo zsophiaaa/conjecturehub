@@ -43,7 +43,37 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: abc-conjecture-sweep-46f7c468
+    asserted_on: 2026-12-12
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: 'OpenAI is also claiming to have proof of the abc conjecture! And they say all these results emerge from a new theory of "arithmetic tensor geometry": https:// github.com/openai/mat'
+      url: https://mathstodon.xyz/@johncarlosbaez/117775814134202521
+      kind: mastodon
+      quote: OpenAI is also claiming to have proof of the abc conjecture!
+    authors:
+      - John Carlos Baez
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "*abc* conjecture". Classifier rationale: The post states that OpenAI claims to have a proof of the abc conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: abc-conjecture-sweep-24db6754
+    asserted_on: 2026-12-13
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: Abc conjecture
+      url: https://en.wikipedia.org/wiki/Abc_conjecture
+      kind: wikipedia
+      quote: OpenAI claimed proof
+    authors:
+      - IlkkaP
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "*abc* conjecture". Classifier rationale: The edit summary states that there is a claimed proof, indicating a status claim about the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ABC.lean
     source: google-deepmind/formal-conjectures

@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: rota-s-basis-conjecture-sweep-5fde6d2e
+    asserted_on: 2026-12-12
+    type: partial
+    scope: variants.rank_le_three, variants.prime_sub_one, variants.halfway
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: "formal-conjectures: feat(Wikipedia/RotaBasisConjecture): add Rota's basis conjecture (#7924) Closes #1817. Adds Rota's basis conjecture in `FormalConjectures/Wikipedia/RotaBasisConjecture.lean`, stated with Mathlib's `Ma"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/3ad9d23fd681595d842e56411ebfa0d95c9fa35f
+      kind: github
+      quote: "Solved: `variants.rank_le_three` (Chan 1995), `variants.prime_sub_one` (dimension `p - 1` over a field of characteristic zero, Glynn 2010) and `variants.halfway` (at least $(1/2 - \\varepsilon)n$ disjoint transversal bases for large $n$, Bucić, Kwan, Pokrovskiy and Sudakov)."
+    authors:
+      - Nas01010101
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The commit lists several variants of Rota's basis conjecture that have been solved, indicating partial progress. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7370200
     source: wikidata
