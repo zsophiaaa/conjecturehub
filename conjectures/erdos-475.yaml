@@ -28,6 +28,22 @@ claims:
       title: erdosproblems.com records this problem as "decidable"
       url: https://www.erdosproblems.com/475
       kind: dataset
+  - id: erdos-475-sweep-a5594945
+    asserted_on: 2026-12-12
+    type: partial
+    scope: sets of at most three nonzero elements and primes below eight
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): add 475 finite checker and verified special cases (#7032) Adds Erdős Problem 475 with a finite checker for valid orderings and verified small cases. The main question retains `ans"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/2f313cb05af25fe66b01b2e665291b4dd89dd345
+      kind: github
+      quote: proves the conjecture for sets of at most three nonzero elements and primes below eight
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 475". Classifier rationale: The commit reports a proof for limited small cases, which is partial progress on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

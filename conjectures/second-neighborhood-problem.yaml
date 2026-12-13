@@ -13,7 +13,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-neighborhood-problem-sweep-072057e5
+    asserted_on: 2026-12-13
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: "formal-conjectures PR #10409: Seymour's second neighbourhood conjecture: add OpenAI reference (kept research open)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10409
+      kind: github
+      quote: OpenAI, *A proof of Seymour's second-neighborhood conjecture* (preprint, 23 Sep 2026, not yet refereed)
+    authors:
+      - markprizmic1-source
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "second neighborhood conjecture". Classifier rationale: The PR adds a reference to a preprint that claims to prove the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q60792926
     source: wikidata

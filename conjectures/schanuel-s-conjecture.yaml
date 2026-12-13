@@ -31,7 +31,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: schanuel-s-conjecture-sweep-91310c8e
+    asserted_on: 2026-12-12
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-13
+    source:
+      title: "Having barely picked my jaw up from the floor after the last AI maths drop, here we go again: OpenAI is now claiming a (Lean verified) proof of *gulp* Schanuel's Conjecture. This i"
+      url: https://mathstodon.xyz/@richardelwes/117775833472040876
+      kind: mastodon
+      quote: OpenAI is now claiming a (Lean verified) proof of *gulp* Schanuel's Conjecture.
+    authors:
+      - Richard Elwes
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Schanuel's Conjecture\". Classifier rationale: The document reports a claimed proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Schanuel.lean
     source: google-deepmind/formal-conjectures
