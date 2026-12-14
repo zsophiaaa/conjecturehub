@@ -29,6 +29,21 @@ claims:
       url: https://www.erdosproblems.com/1015
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-1015-sweep-f98880bd
+    asserted_on: 2026-12-13
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-14
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1015): covering a 2-coloured K_n by monochromatic copies of K_t (#8454) Adds [Erdős Problem 1015](https://www.erdosproblems.com/1015) (solved, Burr–Erdős–Spencer 1975). ```lean theo"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/f35ed296fa0afc69dbb1706cc6f8f0120698d24e
+      kind: github
+      quote: Adds [Erdős Problem 1015](https://www.erdosproblems.com/1015) (solved, Burr–Erdős–Spencer 1975).
+    authors:
+      - timlantin
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1015". Classifier rationale: The commit explicitly marks the problem as solved, citing Burr–Erdős–Spencer 1975. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
