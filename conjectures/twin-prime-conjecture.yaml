@@ -29,7 +29,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: twin-prime-conjecture-sweep-6564ca73
+    asserted_on: 2026-12-13
+    type: partial
+    scope: weaker variants (Chen's theorem, bounded gaps ≤246)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-14
+    source:
+      title: "formal-conjectures PR #10464: feat(Wikipedia/TwinPrimes): add Chen's theorem and the 246 bounded-gap theorem as solved variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10464
+      kind: github
+      quote: add Chen's theorem and the 246 bounded-gap theorem as solved variants.
+    authors:
+      - devsoniclk
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Twin prime conjecture". Classifier rationale: The document reports solved weaker variants but does not claim the full twin prime conjecture is proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/TwinPrimes.lean
     source: google-deepmind/formal-conjectures

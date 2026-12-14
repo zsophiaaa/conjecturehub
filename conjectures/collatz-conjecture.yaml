@@ -43,7 +43,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: collatz-conjecture-sweep-ce70f97f
+    asserted_on: 2026-12-13
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-14
+    source:
+      title: "https://www. academia.edu/183929286/COLLATZ _CONJECTURE_SOLVED_Geometric_Eternal_Recursive_Closure TEST THIS YOURSELF The Collatz Conjecture has resisted conventional mathematical "
+      url: https://mathstodon.xyz/@MASTERmichaelROSE/117779911501174535
+      kind: mastodon
+      quote: The resulting dual Möbius system demonstrates asymptotic convergence to Terminal Plenum Unity—one followed by infinitely many zeros—with an exactly invariant terminal state
+    authors:
+      - MICHAEL EDWARD ROSE • MASTER OF SCIENCES
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Collatz conjecture". Classifier rationale: The document asserts that its geometric construction provides a proof of the Collatz conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CollatzConjecture.lean
     source: google-deepmind/formal-conjectures

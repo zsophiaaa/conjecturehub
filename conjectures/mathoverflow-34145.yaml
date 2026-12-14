@@ -41,7 +41,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-34145-sweep-d887a9bf
+    asserted_on: 2026-12-13
+    type: partial
+    scope: specific n values (132, 500)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-14
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-13-000005 (`CombinatoricsCosetsAndDeterminantsI`, 31 theorems) (#10434) Links the registered Palomar Registry entry **`PALOMAR-2026-12-13-000005`** (https://palomar"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/2f040ce97763173acd1c9057de4584b724545bb9
+      kind: github
+      quote: for **31 `research solved` declarations across 20 files**.
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Mathoverflow 34145". Classifier rationale: The commit links solved Lean declarations for the conjecture, indicating partial resolution for particular n. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/34145.lean
     source: google-deepmind/formal-conjectures

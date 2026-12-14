@@ -13,7 +13,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: lovasz-conjecture-sweep-5ef13c0d
+    asserted_on: 2026-12-13
+    type: proved
+    scope: variant babai
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-14
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-12-000038 (`DensityRamseyQuantumAndCyclesI`, 29 theorems) (#10431) Links the registered Palomar Registry entry **`PALOMAR-2026-12-12-000038`** (https://palomar-regi"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/c0f6fdc879dd6ec0262d868877b2ce17591d22aa
+      kind: github
+      quote: for **29 `research solved` declarations across 13 files**.
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Lovász conjecture". Classifier rationale: The commit links a Palomar registry entry that marks a variant of the Lovász conjecture as a solved declaration. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q957938
     source: wikidata
