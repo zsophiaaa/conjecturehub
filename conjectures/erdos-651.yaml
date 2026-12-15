@@ -28,6 +28,22 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/651
       kind: dataset
+  - id: erdos-651-sweep-70be2f76
+    asserted_on: 2026-12-15
+    type: partial
+    scope: cases f_5(9) ≥ 13 and f_4(8) ≥ 13
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures PR #10559: feat(ErdosProblems/651): add f_5(9) and f_4(8) lower-bound variants and link Palomar proof (PALOMAR-2026-12-05-000096)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10559
+      kind: github
+      quote: "`erdos_651.variants.lower_bound_five_nine`: `∀ N ∈ cardSet 5 9, 13 ≤ N` (hence $f_5(9) \\ge 13$ ...) and `erdos_651.variants.lower_bound_four_eight`: `∀ N ∈ cardSet 4 8, 13 ≤ N` (hence $f_4(8) \\ge 13$ ...)."
+    authors:
+      - tomato414941
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 651". Classifier rationale: The PR reports formal Lean proofs establishing these specific lower‑bound cases. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

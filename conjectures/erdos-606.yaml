@@ -28,6 +28,22 @@ claims:
       url: https://www.erdosproblems.com/606
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-606-sweep-8014681b
+    asserted_on: 2026-12-14
+    type: proved
+    scope: sufficiently large n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/606): formalize the line-count classification (#7137) ## Summary Formalize [Erdos problem 606](https://www.erdosproblems.com/606), concerning the possible numbers of distinct lines "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/794f6237efc629e75470d415fb1af718cdc37549
+      kind: github
+      quote: Give the explicit Erdos-Salamon classification for sufficiently large `n`.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdos problem 606". Classifier rationale: The commit states it provides the explicit classification, implying a proof for large n. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

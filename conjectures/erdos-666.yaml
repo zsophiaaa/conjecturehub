@@ -27,6 +27,21 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/666
       kind: dataset
+  - id: erdos-666-sweep-c9240a19
+    asserted_on: 2026-12-15
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures PR #10560: feat(ErdosProblems/666): link Palomar proof and add Conder C6 and C10 bounds (PALOMAR-2026-12-13-000010)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10560
+      kind: github
+      quote: improving the 1/4 bound of Chung and Brouwer–Dejter–Thomassen and disproving `erdos_666`.
+    authors:
+      - tomato414941
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 666". Classifier rationale: The PR states that the new lower bound variant disproves Erdős Problem 666. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

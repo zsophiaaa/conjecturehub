@@ -20,7 +20,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-374-sweep-e3e310b2
+    asserted_on: 2026-12-14
+    type: partial
+    scope: k = 6
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): formalize problem 374 and factorial constructions (#6888) Formalize Erdős Problem 374 using distinct positive factorial arguments and the actual minimum representation cardinality"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/22a70303c310f52c85e5efa049e809bd9a34a02f
+      kind: github
+      quote: The representation at 527 proves existence of six factors only.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 374". Classifier rationale: The commit reports a specific construction that settles the case k=6, but notes the overall questions remain open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
