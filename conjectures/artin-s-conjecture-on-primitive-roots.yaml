@@ -77,7 +77,24 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: artin-s-conjecture-on-primitive-roots-sweep-310b0263
+    asserted_on: 2026-12-14
+    type: partial
+    scope: assuming GRH
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: Uniform bounds for the density in Artin's conjecture on primitive roots
+      url: https://arxiv.org/abs/2401.11589
+      kind: arxiv
+      quote: Under the Generalised Riemann Hypothesis, there is a density dens(α) ... The aim of this paper is to bound the ratio dens(α)/A(τ).
+    authors:
+      - Antonella Perucca
+      - Igor E. Shparlinski
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Artin's conjecture on primitive roots\". Classifier rationale: The paper provides conditional bounds on the Artin density, which is partial progress, not a full resolution. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ArtinPrimitiveRootsConjecture.lean
     source: google-deepmind/formal-conjectures
