@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/631
       kind: dataset
+  - id: erdos-631-sweep-632a8ee4
+    asserted_on: 2026-12-15
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures PR #10526: feat(ErdosProblems/631): planar graphs are 5-choosable"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10526
+      kind: github
+      quote: every planar graph has list chromatic number at most 5 (Thomassen 1994), and this is sharp (Voigt 1993, Gutner 1996).
+    authors:
+      - BenjaminLiuPenrose
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 631". Classifier rationale: The pull request notes the conjecture is already proved in existing literature. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

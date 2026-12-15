@@ -28,6 +28,38 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/496
       kind: dataset
+  - id: erdos-496-sweep-9fb0af1f
+    asserted_on: 2026-12-15
+    type: resolved_by_prior_literature
+    scope: positive coefficients
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures PR #7044: feat(ErdosProblems): add problem 496 with the positive coefficient hypothesis"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/7044
+      kind: github
+      quote: State the solved positive-coefficient question with `answer(True)` and cite Margulis [Ma89].
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 496". Classifier rationale: The document reports that the positive‑coefficient version of Erdős Problem 496 is solved by citing existing work. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-496-sweep-2895e571
+    asserted_on: 2026-12-14
+    type: proved
+    scope: positive coefficient hypothesis
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): add problem 496 with the positive coefficient hypothesis (#7044) Add Erdős problem 496 with the positive coefficient hypothesis required by the intended Oppenheim/Margulis result."
+      url: https://github.com/google-deepmind/formal-conjectures/commit/0b3f236e5a2c4f02e0759dcfd338bbdb151af4cf
+      kind: github
+      quote: State the solved positive‑coefficient question with `answer(True)` and cite Margulis [Ma89].
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős problem 496". Classifier rationale: The commit asserts the positive‑coefficient version of Erdős Problem 496 is solved, citing Margulis. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

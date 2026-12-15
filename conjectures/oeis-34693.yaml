@@ -45,7 +45,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: oeis-34693-sweep-6f267f8d
+    asserted_on: 2026-12-13
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures: feat(OEIS/34694): relate the least prime to the least multiplier (#10270) For positive n, the least prime congruent to 1 modulo n is n times the least multiplier in [A034693](https://oeis.org/A034693)"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/785a15e87cdb56962997992d14cc4d5b9bd719c9
+      kind: github
+      quote: prove that [A034694]'s quadratic bound is equivalent to `OeisA34693.exists_k` for each n > 1.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "exists_k". Classifier rationale: The document states an equivalence, reformulating the conjecture without resolving it. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/OEIS/34693.lean
     source: google-deepmind/formal-conjectures

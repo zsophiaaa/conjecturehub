@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-187-sweep-cc9c8842
+    asserted_on: 2026-12-14
+    type: partial
+    scope: constant lengths admissible and existence of admissible f tending to infinity
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): add Erdős Problem 187 (#6766) Adds `FormalConjectures/ErdosProblems/187.lean` for [Erdős Problem 187](https://www.erdosproblems.com/187). Closes #411. ## Contents - `IsAdmissible "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/985e94e2881dafc731030992928a56e52b9d9fec
+      kind: github
+      quote: "Solved, with proofs: every constant length is admissible (van der Waerden), and some admissible `f` tends to infinity (`exists_admissible_tendsto`)."
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 187". Classifier rationale: The commit reports partial results proving specific cases but leaves the overall problem open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

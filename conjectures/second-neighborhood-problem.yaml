@@ -13,7 +13,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-neighborhood-problem-sweep-defdb40c
+    asserted_on: 2026-12-13
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: Second neighborhood problem
+      url: https://en.wikipedia.org/wiki/Second_neighborhood_problem
+      kind: wikipedia
+      quote: '"purported solution"'
+    authors:
+      - A3nm
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "second neighborhood problem". Classifier rationale: The edit summary states a purported solution, indicating a claimed proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q60792926
     source: wikidata

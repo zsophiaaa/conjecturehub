@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: cerny-conjecture-sweep-ae926b47
+    asserted_on: 2026-12-15
+    type: partial
+    scope: cubic upper bound (sub 7/48 coefficient) for synchronizing word length
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-15
+    source:
+      title: "formal-conjectures PR #10513: feat(Wikipedia/CernyConjecture): add sub-7/48 and explicit cubic bounds and link Palomar proof (PALOMAR-2026-12-13-000040)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10513
+      kind: github
+      quote: Adds three solved cubic upper-bound variants for the Černý conjecture ...
+    authors:
+      - tomato414941
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Synchronizing word". Classifier rationale: The PR reports new cubic upper‑bound results, which are partial progress toward the quadratic bound of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CernyConjecture.lean
     source: google-deepmind/formal-conjectures
