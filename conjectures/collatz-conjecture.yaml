@@ -43,7 +43,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: collatz-conjecture-sweep-be8a5fa8
+    asserted_on: 2026-12-16
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "@ ColinTheMathmo I'm introducing mind bending revelations in the fields of physics and mathematics of the equations that are transequated that I put up if you were to look into tha"
+      url: https://mathstodon.xyz/@MASTERmichaelROSE/117795372945532928
+      kind: mastodon
+      quote: I had actually solved COLLATZ CONJECTURE as well
+    authors:
+      - MICHAEL EDWARD ROSE • MASTER OF SCIENCES
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Collatz conjecture". Classifier rationale: The post explicitly claims to have solved the Collatz conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CollatzConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -47,7 +47,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-936-sweep-1ccbaacf
+    asserted_on: 2026-12-16
+    type: partial
+    scope: assuming abc conjecture
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10594: feat(ErdosProblems/936): prove 2^n +/- 1 eventually not powerful assuming abc"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10594
+      kind: github
+      quote: assuming the *abc* conjecture, $2^n + 1$ is powerful for only finitely many $n$.
+    authors:
+      - synsis
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #936". Classifier rationale: The document claims a conditional proof of finiteness assuming the abc conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/936.lean
     source: google-deepmind/formal-conjectures

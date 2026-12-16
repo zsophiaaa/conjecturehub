@@ -13,7 +13,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: scholz-conjecture-sweep-2038f51e
+    asserted_on: 2026-12-16
+    type: partial
+    scope: binary-optimal exponents (ℓ(n)=λ(n)+ν(n)-1) and exponents with ν(n) ≤ 3
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10642: feat(Wikipedia/ScholzConjecture): add solved variants (binary-optimal, ν ≤ 3)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10642
+      kind: github
+      quote: the conjecture holds whenever the binary method is optimal for n...; the conjecture holds for every n whose binary expansion has at most three ones
+    authors:
+      - philippebustarret-dot
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Scholz conjecture". Classifier rationale: The PR records that these two special cases of the Scholz conjecture are proved, constituting partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q643614
     source: wikidata

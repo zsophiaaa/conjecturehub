@@ -47,7 +47,25 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: snake-in-the-box-sweep-f3a0ea87
+    asserted_on: 2026-12-15
+    type: partial
+    scope: for sufficiently large n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: A Constant-Density Gap for Snakes and Coils in the Hypercube
+      url: https://arxiv.org/abs/2612.22880
+      kind: arxiv
+      quote: We prove that \limsup_{n\to\infty}\max\{S_n,P_n\}/2^{n-1}\le 5472/5473<1.
+    authors:
+      - Kevin M. Byrnes
+      - Eric Harley
+      - Florin Spinu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Snake in the box". Classifier rationale: The paper provides an asymptotic density bound, a partial result toward the snake-in-the-box problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/SnakeInTheBox.lean
     source: google-deepmind/formal-conjectures
