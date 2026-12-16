@@ -83,6 +83,22 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1085.lean
       kind: dataset
     notes: "Imported from the upstream `research solved` category, which marks a variant rather than the problem. Scoped accordingly: this settles a special case and leaves the problem open. The statement is formalized; the proof has not been machine-checked by ConjectureHub."
+  - id: erdos-1085-sweep-9a69930f
+    asserted_on: 2026-12-16
+    type: resolved_by_prior_literature
+    scope: upper bound for d=2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10664: feat(ErdosProblems/1085): link Palomar formal proof PALOMAR-2026-12-16-000013 (upper_d2)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10664
+      kind: github
+      quote: Links the verified Lean 4 proof of the Spencer–Szemerédi–Trotter 2D unit-distance upper bound $f_2(n) = O(n^{4/3})$
+    authors:
+      - rbethencourt
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #1085". Classifier rationale: The document reports a formal verification of an already known upper bound, not a new resolution of the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1085.lean
     source: google-deepmind/formal-conjectures

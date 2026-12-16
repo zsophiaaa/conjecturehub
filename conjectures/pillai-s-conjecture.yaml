@@ -26,6 +26,22 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Retracted 2026-08-03 after review: False positive. Pillai's conjecture is unsolved: it follows from abc and is known only for C = 1 (Tijdeman 1976) and when one variable is fixed. The 'proved' status is an artefact of the record's source URL pointing at the Catalan's conjecture article — what Mihăilescu proved in 2002 is Catalan, the special case C = 1, not Pillai. See https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/PerfectPowers.pdf.
+  - id: pillai-s-conjecture-sweep-0c4600cb
+    asserted_on: 2026-12-16
+    type: proved
+    scope: assuming abc
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10595: feat(Wikipedia/Catalan): prove Pillai's conjecture assuming abc"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10595
+      kind: github
+      quote: prove Pillai's conjecture assuming abc
+    authors:
+      - synsis
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Pillai's conjecture\". Classifier rationale: The pull request claims a conditional proof of Pillai's conjecture assuming the abc conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q3023699
     source: wikidata

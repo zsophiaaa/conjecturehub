@@ -10,7 +10,25 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: baum-connes-conjecture-sweep-68049206
+    asserted_on: 2026-12-16
+    type: proved
+    scope: cocompact lattices in Lie groups (finite components, reductive identity component) and finite products of such groups or reductive algebraic groups over nonarchimedean local fields
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Decay rate and the Baum-Connes conjecture for high rank cocompact lattices
+      url: https://arxiv.org/abs/2612.24252
+      kind: arxiv
+      quote: We prove the Baum--Connes conjecture for cocompact lattices in Lie groups with finitely many connected components whose identity component is reductive.
+    authors:
+      - Qiaochu Ma
+      - Shivam Tiwari
+      - Guoliang Yu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Baum–Connes conjecture". Classifier rationale: The paper explicitly claims a proof of the conjecture for the stated class of groups. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2993305
     source: wikidata
