@@ -96,7 +96,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-349-sweep-1194a154
+    asserted_on: 2026-12-15
+    type: partial
+    scope: (t,α) = (1/2^k,2) are good; (t,α) = (3/2,2) is not good
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10640: feat(ErdosProblems/349): prove dyadic good pairs and (3/2, 2) not good"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10640
+      kind: github
+      quote: prove dyadic good pairs and (3/2, 2) not good
+    authors:
+      - Svyable
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 349". Classifier rationale: The PR states it proves specific cases of Erdős Problem 349, establishing goodness for dyadic pairs and non‑goodness for (3/2,2). Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/349.lean
     source: google-deepmind/formal-conjectures

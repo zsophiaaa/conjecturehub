@@ -31,7 +31,37 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-2ae7da28
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "So Andrew Beal posed the question: do there exist any triples of whole numbers (x,y,z) satisfying x^n + y^m = z^r for some n,m,r>2, where x,y,z are not all multiples of a single nu"
+      url: https://mathstodon.xyz/@richardelwes/117792685592097490
+      kind: mastodon
+      quote: "it declares it has a proof: if we trust its Lean verification, then Beal's conjecture is true, no such (x,y,z) will ever exist."
+    authors:
+      - Richard Elwes
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Beal's conjecture\". Classifier rationale: The post asserts that a proof of Beal's conjecture has been found. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: beal-conjecture-sweep-85396c52
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Today's staggering mathematical breakthrough is an AI generated proof of Beal's Conjecture, a broad generalisation of Fermat's Last Theorem. Let's dial things back to (so-called) P
+      url: https://mathstodon.xyz/@richardelwes/117792684797117620
+      kind: mastodon
+      quote: Today's staggering mathematical breakthrough is an AI generated proof of Beal's Conjecture
+    authors:
+      - Richard Elwes
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Beal's conjecture\". Classifier rationale: The document claims an AI‑generated proof of the full conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures

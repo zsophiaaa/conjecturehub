@@ -29,7 +29,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: gilbreath-s-conjecture-sweep-5cc2f85f
+    asserted_on: 2026-12-15
+    type: partial
+    scope: up to 10^{14}
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Verification of Gilbreath's conjecture up to 10$^{14}$
+      url: https://arxiv.org/abs/2510.06688
+      kind: arxiv
+      quote: A calculation was performed to verify Proth‑Gilbreath's conjecture for all prime numbers up to 10^{14}.
+    authors:
+      - Simon Plouffe
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Gilbreath's conjecture\". Classifier rationale: The paper reports a large‑scale verification but does not claim a full proof. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Gilbreath.lean
     source: google-deepmind/formal-conjectures

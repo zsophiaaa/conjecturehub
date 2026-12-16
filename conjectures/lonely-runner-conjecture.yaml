@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-a5c94bcf
+    asserted_on: 2026-12-15
+    type: partial
+    scope: for n distinct positive integer speeds up to (2+ε)n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Relections and lonely runners
+      url: https://arxiv.org/abs/2612.20846
+      kind: arxiv
+      quote: We prove the lonely runner conjecture for $n$ distinct positive integer speeds up to $(2+\epsilon)n$, whenever $n\ge n_0$.
+    authors:
+      - Fei Peng
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Lonely runner conjecture". Classifier rationale: The paper claims a partial result, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

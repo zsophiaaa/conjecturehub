@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: bass-quillen-conjecture-sweep-b4089d2c
+    asserted_on: 2026-12-15
+    type: proved
+    scope: for torsors under reductive groups with totally isotropic adjoint quotient over Noetherian rings that are flat and geometrically regular over Dedekind rings
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: The unramified Grothendieck--Serre conjecture
+      url: https://arxiv.org/abs/2609.20015
+      kind: arxiv
+      quote: we also establish the Bass--Quillen conjecture for torsors under reductive groups with totally isotropic adjoint quotient over Noetherian rings that are flat and geometrically regular over Dedekind rings.
+    authors:
+      - Fei Liu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Bass–Quillen conjecture". Classifier rationale: The abstract explicitly states a proof of the Bass–Quillen conjecture in the described setting. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q28455751
     source: wikidata

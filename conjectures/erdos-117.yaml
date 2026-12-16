@@ -15,7 +15,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-117-sweep-93e10b81
+    asserted_on: 2026-12-15
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/117): formalize Erdős Problem 117 (abelian subgroup covers) (#8289) Formalizes **Erdős Problem 117** (abelian subgroup covers of groups without large pairwise noncommuting subsets) "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/8e40629163e99a3f23f0a840aa5d5b9ba4351752
+      kind: github
+      quote: "formalizes the main research statements (`@[category research solved, AMS 20]`): `erdos_117`: Pyber's exponential lower and upper bounds (`[Py87]`), `erdos_117.variants.lecomte_exact`: Lecomte's exact formula ... for `n ≥ 9`"
+    authors:
+      - alpalbayrak91-boop
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 117". Classifier rationale: The document marks the conjecture as solved and cites existing literature as the source of the solution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

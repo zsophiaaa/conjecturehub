@@ -30,7 +30,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-212-sweep-c657e8ae
+    asserted_on: 2026-12-15
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: On Rational Distance Sets in Euclidean Space (Erdos Problem 212)
+      url: https://arxiv.org/abs/2612.20755
+      kind: arxiv
+      quote: In particular, there is no dense subset of $\mathbb{R}^2$ whose pairwise distances are all rational, answering a question of Ulam and Erd\H{o}s.
+    authors:
+      - Aryan Desai
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Erdos Problem 212". Classifier rationale: The paper claims to prove the non‑existence of a dense rational‑distance set in the plane. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/212.lean
     source: google-deepmind/formal-conjectures

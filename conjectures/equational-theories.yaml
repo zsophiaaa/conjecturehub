@@ -49,7 +49,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: equational-theories-sweep-0e7eb289
+    asserted_on: 2026-12-15
+    type: counterexample
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures: docs(Other): cite the finite models for Equational Theories Problem 8.1 (#10579) This updates the references for the **finite** question in `EquationalTheories_677_255.lean`. It links [lukasimons’ ord"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/ef170fd389bfb9cf155062ed692ca9db9547cec0
+      kind: github
+      quote: Lean ... accepted the proof of `E677.finite_countermodel`.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Equational Theories". Classifier rationale: The document announces a verified finite countermodel, disproving the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Other/EquationalTheories_677_255.lean
     source: google-deepmind/formal-conjectures

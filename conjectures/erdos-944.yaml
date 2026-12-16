@@ -66,7 +66,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-944-sweep-4f3abb37
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/944): link formal proof of Erdos944.erdos_944 (#9345) Links a standalone Lean 4 (`v4.35.0-rc2`) formal proof of Erdős Problem 944 (`Erdos944.erdos_944`), proving that for every $k \\"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/eb1b1500472e398ee7c1caa57fbc9522653c3041
+      kind: github
+      quote: proving that for every $k \ge 4$ and $r \ge 1$ there exists a $k$-vertex-critical graph whose every critical set of edges has size $> r$.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 944". Classifier rationale: The commit announces a standalone Lean formal proof that establishes the conjecture in full. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/944.lean
     source: google-deepmind/formal-conjectures
