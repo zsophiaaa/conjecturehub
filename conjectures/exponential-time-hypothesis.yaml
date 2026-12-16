@@ -12,7 +12,39 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: exponential-time-hypothesis-sweep-b25a42cd
+    asserted_on: 2026-12-15
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "Unpredictability in Fine-Grained Complexity: The Linear and Quasilinear Witness Hypotheses"
+      url: https://arxiv.org/abs/2612.19657
+      kind: arxiv
+      quote: "The Exponential Time Hypothesis (ETH) was recently refuted: 3SAT on $n$ variables can be solved in time $2^{o(n)}$."
+    authors:
+      - Divesh Aggarwal
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "exponential time hypothesis". Classifier rationale: The paper explicitly states that ETH has been refuted. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: exponential-time-hypothesis-sweep-a1b20480
+    asserted_on: 2026-12-15
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Subspace Recovery and Polynomial Inapproximability of Parameterized k-Clique
+      url: https://arxiv.org/abs/2612.22155
+      kind: arxiv
+      quote: hypotheses that have recently been refuted
+    authors:
+      - Yijia Chen
+      - Bundit Laekhanukit
+      - Yangluo Zheng
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "exponential time hypothesis". Classifier rationale: The abstract explicitly says ETH (and Gap‑ETH) have been refuted. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5421532
     source: wikidata

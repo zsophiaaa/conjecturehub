@@ -14,7 +14,38 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-68066591
+    asserted_on: 2026-12-15
+    type: proved
+    scope: Dedekind zeta functions
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions
+      url: https://arxiv.org/abs/2612.21460
+      kind: arxiv
+      quote: We propose an alternative proof of the extended Riemann hypothesis for Dedekind zeta functions
+    authors:
+      - Baiying Liu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper claims to prove a version of the Riemann hypothesis for Dedekind zeta functions. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: riemann-hypothesis-sweep-0573b646
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Deterministic polynomial-time primality testing with a single binomial congruence
+      url: https://arxiv.org/abs/2611.02280
+      kind: arxiv
+      quote: We use OpenAI's proof of the extended Riemann hypothesis for Dedekind zeta functions to bound the search for auxiliary primes.
+    authors:
+      - Joseph M. Shunia
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper claims a proof of the extended Riemann hypothesis, which implies the Riemann hypothesis. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

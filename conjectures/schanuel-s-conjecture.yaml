@@ -31,7 +31,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: schanuel-s-conjecture-sweep-2f0d60ad
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: Schanuel's conjecture
+      url: https://en.wikipedia.org/wiki/Schanuel's_conjecture
+      kind: wikipedia
+      quote: A claimed machine-generated proof of Schanuel's conjecture was published in 2026
+    authors:
+      - The Anome
+    notes: "Filed automatically by the Wikipedia edits sweep. Matched on \"Schanuel's Conjecture\". Classifier rationale: The edit summary states that a proof has been claimed, indicating a resolution claim. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Schanuel.lean
     source: google-deepmind/formal-conjectures

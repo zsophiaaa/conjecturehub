@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: virasoro-conjecture-sweep-e80d94ca
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants
+      url: https://arxiv.org/abs/2612.22837
+      kind: arxiv
+      quote: We present a proof of the Virasoro conjecture for Gromov-Witten invariants of smooth projective varieties in all genera.
+    authors:
+      - Xiaobo Liu
+      - Chongyu Wang
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Virasoro conjecture". Classifier rationale: The paper explicitly claims to have proved the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7933656
     source: wikidata

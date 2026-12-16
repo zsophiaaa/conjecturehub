@@ -32,6 +32,22 @@ claims:
       url: https://www.erdosproblems.com/650
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-650-sweep-be8ee8a0
+    asserted_on: 2026-12-15
+    type: partial
+    scope: reduces open-window matching to finitely many starts
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10636: feat(ErdosProblems/650): reduce open-window matching to finitely many starts"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10636
+      kind: github
+      quote: "`windowMatching_real_iff_lcm`: the LCM of the positive labels gives a finite test with no choice of period."
+    authors:
+      - Svyable
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős #650". Classifier rationale: The PR proves lemmas that partially resolve the conjecture by reducing it to a finite check. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

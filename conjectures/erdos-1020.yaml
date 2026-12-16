@@ -28,6 +28,22 @@ claims:
       title: erdosproblems.com records this problem as "falsifiable"
       url: https://www.erdosproblems.com/1020
       kind: dataset
+  - id: erdos-1020-sweep-393a9a83
+    asserted_on: 2026-12-16
+    type: partial
+    scope: lower bound constructions
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: "formal-conjectures PR #10639: feat(ErdosProblems/1020): prove the classical lower-bound constructions"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10639
+      kind: github
+      quote: Adds two proved `textbook` variants ... The conjectured upper bound / equality is not asserted; `erdos_1020` remains `research open` and unchanged.
+    authors:
+      - Svyable
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1020". Classifier rationale: The document proves lower‑bound results but states the conjecture remains open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

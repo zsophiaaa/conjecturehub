@@ -22,6 +22,25 @@ claims:
       url: https://en.wikipedia.org/wiki/Mizohata%E2%80%93Takeuchi_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: mizohata-takeuchi-conjecture-sweep-d6982a00
+    asserted_on: 2026-12-15
+    type: partial
+    scope: dimensions n ≥ 3
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-16
+    source:
+      title: A weighted formulation of refined decoupling and inequalities of Mizohata-Takeuchi-type for the moment curve
+      url: https://arxiv.org/abs/2510.04345
+      kind: arxiv
+      quote: This represents partial progress on the Mizohata-Takeuchi conjecture for curves in dimensions $n \geq 3$, improving upon the exponent $a=n-1$...
+    authors:
+      - Anthony Carbery
+      - Zane Kun Li
+      - Yixuan Pang
+      - Po-Lam Yung
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Mizohata–Takeuchi conjecture". Classifier rationale: The paper reports only partial progress, not a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q135915966
     source: wikidata
