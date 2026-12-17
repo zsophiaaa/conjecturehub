@@ -27,6 +27,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/908
       kind: dataset
+  - id: erdos-908-sweep-6f2d7f8a
+    asserted_on: 2026-12-17
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/908): Laczkovich decomposition of functions with measurable differences (#8452) Adds [Erdős Problem 908](https://www.erdosproblems.com/908) (solved, Laczkovich 1980). ```lean theore"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/ce1f141165637b8c7da89b64bf09a610e20720b9
+      kind: github
+      quote: Adds [Erdős Problem 908](https://www.erdosproblems.com/908) (solved, Laczkovich 1980).
+    authors:
+      - timlantin
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 908". Classifier rationale: The commit notes the problem was solved by Laczkovich in 1980. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

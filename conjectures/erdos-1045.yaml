@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-03-14
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1045-sweep-991274d9
+    asserted_on: 2026-12-17
+    type: partial
+    scope: even n \ge 4
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1045): add Erdős Problem 1045 (#8425) ## What changed Adds `FormalConjectures/ErdosProblems/1045.lean`: the maximum of $\\Delta = \\prod_{i \\ne j} \\lvert z_i - z_j\\rvert$ over $z_1, \\"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/d7b1172a938df013fcb897155647530647a337ec
+      kind: github
+      quote: "`even`: for even $n \\ge 4$, $n^n < M(n)$, so the regular polygon is not a maximiser (Cambie, Hu and Tang; see arXiv:2512.14251 and arXiv:2603.07088)"
+    authors:
+      - rotem4997
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1045". Classifier rationale: The commit records a proved result for even n while noting odd cases remain open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
