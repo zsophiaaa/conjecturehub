@@ -48,6 +48,21 @@ claims:
       title: erdosproblems.com records this problem as "falsifiable"
       url: https://www.erdosproblems.com/398
       kind: dataset
+  - id: erdos-398-sweep-1a9afed4
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "erdosproblems PR #758: Record Lean proof of Erdős problem #398"
+      url: https://github.com/teorth/erdosproblems/pull/758
+      kind: github
+      quote: "`theorem Erdos398.erdos_398 : {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5, 7}`"
+    authors:
+      - Tariolle
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem #398". Classifier rationale: The document announces an unconditional Lean proof that the only solutions are n = 4, 5, 7. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/398.lean
     source: google-deepmind/formal-conjectures

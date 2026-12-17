@@ -18,7 +18,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-09-04
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-935-sweep-7ba4faaa
+    asserted_on: 2026-12-17
+    type: partial
+    scope: parts (i) and (iii) assuming abc conjecture
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures PR #10671: feat(ErdosProblems/935): record that abc implies parts (i) and (iii)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10671
+      kind: github
+      quote: "`Erdős Problem 935, parts (i) and (iii), from the abc conjecture`"
+    authors:
+      - devsoniclk
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 935". Classifier rationale: The PR records a conditional proof of parts (i) and (iii) of Erdős 935 assuming the abc conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

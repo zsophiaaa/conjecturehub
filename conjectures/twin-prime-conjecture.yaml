@@ -29,7 +29,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: twin-prime-conjecture-sweep-89ff7d94
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: On the Proof of the Twin Prime Conjecture
+      url: https://arxiv.org/abs/2612.25640
+      kind: arxiv
+      quote: We establish a unified sieve-theoretic, spectral, and cohomological framework for the Twin Prime Conjecture ... and resolving both barriers across almost all shifts.
+    authors:
+      - Hamed Ebadi
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Twin prime conjecture". Classifier rationale: The abstract explicitly claims to prove the Twin Prime Conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/TwinPrimes.lean
     source: google-deepmind/formal-conjectures

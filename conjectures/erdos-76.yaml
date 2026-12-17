@@ -30,6 +30,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/76
       kind: dataset
+  - id: erdos-76-sweep-9dad7785
+    asserted_on: 2026-12-17
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "erdosproblems PR #765: Problem 76: record Lean 4 formalization"
+      url: https://github.com/teorth/erdosproblems/pull/765
+      kind: github
+      quote: establish both the sharp two-sided $(1/12 \pm \varepsilon) n^2$ bound ... and the exact extremal limit $f(n)/n^2 \to 1/12$
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #76". Classifier rationale: The PR formalizes existing proofs that settle the conjecture, not presenting a new solution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

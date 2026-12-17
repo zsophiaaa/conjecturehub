@@ -27,6 +27,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/1076
       kind: dataset
+  - id: erdos-1076-sweep-3b3ec571
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures PR #8455: feat(ErdosProblems/1076): locally sparse triple systems (Brown–Erdős–Sós)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/8455
+      kind: github
+      quote: Adds [Erdős Problem 1076](https://www.erdosproblems.com/1076) (solved).
+    authors:
+      - timlantin
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1076". Classifier rationale: The pull request explicitly labels the problem as solved and supplies a formal theorem proving its negation. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
