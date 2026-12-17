@@ -15,7 +15,52 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-132-sweep-e8060c20
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "erdosproblems PR #760: Record the Lean solution of Erdős problem 132 via Palomar"
+      url: https://github.com/teorth/erdosproblems/pull/760
+      kind: github
+      quote: register a Lean proof of both questions in problem 132
+    authors:
+      - shijc25
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 132". Classifier rationale: The document states that a Lean formal proof of the problem has been recorded. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-132-sweep-6df7046d
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "erdosproblems: Merge pull request #760 from shijc25/lean-erdos-132 Record the Lean solution of Erdős problem 132 via Palomar"
+      url: https://github.com/teorth/erdosproblems/commit/058991d1e1ce661d0b778554ff310b895486a914
+      kind: github
+      quote: Record the Lean solution of Erdős problem 132 via Palomar
+    authors:
+      - github-actions[bot]
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem 132". Classifier rationale: The commit announces that a Lean solution for the problem has been recorded, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-132-sweep-b07419da
+    asserted_on: 2026-12-16
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "erdosproblems: Record the Lean solution of Erdős problem 132 via Palomar"
+      url: https://github.com/teorth/erdosproblems/commit/62b7d643dccc8706e1c21a94b13cd7ac8cbae23a
+      kind: github
+      quote: Record the Lean solution of Erdős problem 132 via Palomar
+    authors:
+      - shijc25
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem 132". Classifier rationale: The commit explicitly says a Lean solution (proof) of the problem has been recorded. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

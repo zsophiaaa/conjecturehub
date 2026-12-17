@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-811-sweep-c86382b4
+    asserted_on: 2026-12-17
+    type: partial
+    scope: specific graphs such as K4 and K_q for q ≥ 10 with q ≡ 2,3 (mod 4)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/811): add Erdős Problem 811 (#8423) ## What changed Adds `FormalConjectures/ErdosProblems/811.lean`, the Erdős–Pyber–Tuza question on rainbow subgraphs in balanced colourings. - `Is"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/88b9259ee6c9a0d263566e6a30f3b75953ff794e
+      kind: github
+      quote: "`k4`: so K4 does not have the property. This answers negatively Erdős's suggestion that every graph might."
+    authors:
+      - rotem4997
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 811". Classifier rationale: The commit lists solved variants showing the property fails for certain graphs, which is partial progress on the open Erdős Problem 811. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
