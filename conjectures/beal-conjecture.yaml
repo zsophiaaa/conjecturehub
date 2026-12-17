@@ -31,7 +31,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-a0501d51
+    asserted_on: 2026-12-17
+    type: partial
+    scope: exponents x = y = 17, z = 5
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: feat(Wikipedia/BealConjecture): add the solved (17,17,5) variant linked to Palomar (#10606) Adds `BealConjecture.beal_conjecture.variants.seventeen_seventeen_five` (`research solved`), linked to Palom"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/b82068059201485513dab40429d151705e3ba299
+      kind: github
+      quote: add the solved (17,17,5) variant linked to Palomar
+    authors:
+      - Thormatt
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Beal conjecture\". Classifier rationale: The commit reports that the specific (17,17,5) case of Beal's conjecture has been solved while the general conjecture remains open. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -10,7 +10,37 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: big-line-big-clique-conjecture-sweep-e0c825fe
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures PR #10651: docs(GreensOpenProblems): cite Sarkar on cubic curves and visibility in Problems 69 and 70"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10651
+      kind: github
+      quote: '"The Big-Line-Big-Clique Conjecture is True, Corollary 1.2"'
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Big-line-big-clique conjecture". Classifier rationale: The PR cites a preprint that claims the conjecture is true. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: big-line-big-clique-conjecture-sweep-32348ff9
+    asserted_on: 2026-12-17
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: docs(GreensOpenProblems): cite Sarkar on cubic curves and visibility in Problems 69 and 70 (#10651) Add references for #1689 and #1690 to two December 2026 preprints by Sohail (Neel) Sarkar. - [Collin"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/c145f7fd7e1978373bfca8a14bbb5a3a2d53d5b0
+      kind: github
+      quote: '"The Big-Line-Big-Clique Conjecture is True, Corollary 1.2"'
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Big-line-big-clique conjecture". Classifier rationale: The document cites a preprint that claims a proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q116882024
     source: wikidata
