@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-256-sweep-26c09329
+    asserted_on: 2026-12-17
+    type: disproved
+    scope: the statement log f(n) ≫ n^c
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-17
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): add Erdős Problem 256 (#6811) ## Summary - Formalize [Erdős Problem 256](https://www.erdosproblems.com/256): `f n` is the largest constant such that the unit-circle max of `|∏ᵢ (1"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/ab419e4a597078ef28c7b333708731c1cb0d882e
+      kind: github
+      quote: The particular question `log f(n) ≫ n^c` is stated as `answer(False)`.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 256". Classifier rationale: The commit claims the specific growth question has been resolved negatively. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
