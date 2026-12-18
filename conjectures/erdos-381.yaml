@@ -30,6 +30,21 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/381
       kind: dataset
+  - id: erdos-381-sweep-a6f19150
+    asserted_on: 2026-12-17
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: "erdosproblems PR #769: Problem #381: record Lean 4 formalization"
+      url: https://github.com/teorth/erdosproblems/pull/769
+      kind: github
+      quote: resolving Erdős's 1944 question whether $Q(x) \gg_k (\log x)^k$ for all $k \ge 1$ in the negative (`erdos_381_neg`, `erdos_381_neg_monic`).
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #381". Classifier rationale: The PR states that the conjecture has been settled negatively, i.e., disproved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
