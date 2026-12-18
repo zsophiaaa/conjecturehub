@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: vojta-s-conjecture-sweep-9c10bed7
+    asserted_on: 2026-12-18
+    type: partial
+    scope: smooth blowups of abelian surfaces
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: A Classical Proof of Vojta's Conjecture for Blowups of Abelian Surfaces and Silverman's GCD Conjecture for Elliptic Divisibility Sequences
+      url: https://arxiv.org/abs/2612.27652
+      kind: arxiv
+      quote: We prove Vojta's conjecture for rational points on smooth blowups of abelian surfaces along zero-dimensional closed subschemes.
+    authors:
+      - Aaron Levin
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Vojta's conjecture\". Classifier rationale: The paper claims to prove the conjecture only for a restricted class of varieties, not the full statement. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7939859
     source: wikidata
