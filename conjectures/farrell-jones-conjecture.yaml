@@ -10,7 +10,25 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: farrell-jones-conjecture-sweep-92e352b1
+    asserted_on: 2026-12-18
+    type: partial
+    scope: for many hierarchically hyperbolic groups, including mapping class groups and extra large-type Artin groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: Asymptotically CAT(0) metrics, Z-structures, and the Farrell-Jones Conjecture
+      url: https://arxiv.org/abs/2504.17048
+      kind: arxiv
+      quote: As an application, we prove that many HHGs satisfy the Farrell--Jones Conjecture, giving a new proof for mapping class groups and establishing the conjecture for extra large-type Artin groups.
+    authors:
+      - Matthew Gentry Durham
+      - Yair Minsky
+      - Alessandro Sisto
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Farrell–Jones conjecture". Classifier rationale: The paper claims new proofs of the conjecture for specific classes of groups, not the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5436273
     source: wikidata

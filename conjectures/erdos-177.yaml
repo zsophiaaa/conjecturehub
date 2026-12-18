@@ -16,7 +16,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-177-sweep-34637e1c
+    asserted_on: 2026-12-18
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: "formal-conjectures PR #6756: feat(ErdosProblems): 177"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/6756
+      kind: github
+      quote: '"Adds Erdős Problem 177: ... the open problem, stated as the optimal growth rate of h(d)."'
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 177". Classifier rationale: The document notes the problem is open but lists partial results. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

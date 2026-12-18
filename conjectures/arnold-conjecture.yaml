@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: arnold-conjecture-sweep-a81c1401
+    asserted_on: 2026-12-18
+    type: proved
+    scope: Hamiltonian field theories on closed Riemann surfaces with flat target torus T^{2n}
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: The Arnold conjecture for Hamiltonian field theories on closed Riemann surfaces
+      url: https://arxiv.org/abs/2612.28774
+      kind: arxiv
+      quote: In this paper we prove a version of the Arnold conjecture for Hamiltonian field theories on an arbitrary closed Riemann surface \Sigma
+    authors:
+      - Luca Asselle
+      - Oliver Fabert
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Arnold conjecture". Classifier rationale: The abstract explicitly states a proof of a version of the Arnold conjecture in the described setting. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q115803233
     source: wikidata

@@ -28,7 +28,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: determinantal-conjecture-sweep-b28781db
+    asserted_on: 2026-12-18
+    type: proved
+    scope: real normal matrices of order four
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: A Proof of the Marcus-de Oliveira Conjecture for Real Normal Matrices of Order Four
+      url: https://arxiv.org/abs/2612.28466
+      kind: arxiv
+      quote: We prove the Marcus-de Oliveira determinantal conjecture for every pair of real normal matrices of order four.
+    authors:
+      - Valery Asiryan
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Determinantal conjecture". Classifier rationale: The abstract explicitly states a proof for the conjecture in the case of real normal matrices of size four. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/DeterminantalConjecture.lean
     source: google-deepmind/formal-conjectures

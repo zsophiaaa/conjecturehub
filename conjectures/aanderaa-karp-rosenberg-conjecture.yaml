@@ -10,7 +10,25 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in computer science" on English Wikipedia.
-claims: []
+claims:
+  - id: aanderaa-karp-rosenberg-conjecture-sweep-5e786ce7
+    asserted_on: 2026-12-18
+    type: counterexample
+    scope: infinite vertex sets (countably infinite graphs)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: Elusive properties of countably infinite graphs
+      url: https://arxiv.org/abs/2503.11798
+      kind: arxiv
+      quote: We give counterexamples to the infinite version of the Aanderaa-Karp-Rosenberg Conjecture even if the ''algorithm'' is required to terminate after infinitely many steps
+    authors:
+      - Márton Elekes
+      - Tamás Kátay
+      - Anett Kocsis
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Aanderaa–Karp–Rosenberg conjecture". Classifier rationale: The paper claims to provide counterexamples that show the conjecture fails for infinite (countably infinite) graphs. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q4661558
     source: wikidata

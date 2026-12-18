@@ -27,7 +27,44 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: gap-conjecture-sweep-5f2b6cfe
+    asserted_on: 2026-12-18
+    type: partial
+    scope: for small enough growth
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: A reduction of the (slightly weakened) gap conjecture
+      url: https://arxiv.org/abs/2612.27599
+      kind: arxiv
+      quote: we show that for small enough growth, proving that such groups are actually of polynomial growth is equivalent to proving that they are virtually indicable.
+    authors:
+      - Laurent Bartholdi
+      - Matthew Tointon
+      - Ariel Yadin
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Gap conjecture". Classifier rationale: The paper provides a reduction of the gap conjecture to a weaker form, which is partial progress rather than a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: gap-conjecture-sweep-a65adb9a
+    asserted_on: 2026-12-18
+    type: partial
+    scope: finitely generated groups acting faithfully on bounded-degree rooted trees; residually finite groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-18
+    source:
+      title: Diameter bounds for arbitrary finite groups and applications
+      url: https://arxiv.org/abs/2604.15303
+      kind: arxiv
+      quote: Grigorchuk's gap conjecture holds for any finitely generated group acting faithfully on a bounded-degree rooted tree.
+    authors:
+      - Sean Eberhard
+      - Elena Maini
+      - Luca Sabatini
+      - Gareth Tracey
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Gap conjecture". Classifier rationale: The paper claims the conjecture is true for specific classes of groups, not in full generality. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/GapConjecture.lean
     source: google-deepmind/formal-conjectures
