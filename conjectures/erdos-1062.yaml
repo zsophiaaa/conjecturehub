@@ -43,7 +43,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-09-28
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1062-sweep-1dce704a
+    asserted_on: 2026-12-18
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #9346: feat(ErdosProblems/1062): link formal proof of Erdos1062.erdos_1062.parts.ii"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9346
+      kind: github
+      quote: proving that the limiting density \(\lim_{n \to \infty} f(n)/n\) of fork‑free subsets of \{1, \ldots, n\} exists and is irrational.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1062". Classifier rationale: The document reports a formal proof establishing both existence and irrationality, thus resolving the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-1062-sweep-f0c35897
+    asserted_on: 2026-12-18
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1062): link formal proof of Erdos1062.erdos_1062.parts.ii (#9346) Links a standalone Lean 4 (`v4.35.0-rc2`) formal proof of Erdős Problem 1062 part (ii) (`Erdos1062.erdos_1062.parts"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/514d968d5882866da6377d9f263c3612b191cd4c
+      kind: github
+      quote: proving that the limiting density \(\lim_{n \to \infty} f(n)/n\) of fork-free subsets of \{1, \ldots, n\} exists and is irrational.
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1062". Classifier rationale: The commit announces a formal Lean proof establishing both existence and irrationality of the limiting density. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1062.lean
     source: google-deepmind/formal-conjectures
