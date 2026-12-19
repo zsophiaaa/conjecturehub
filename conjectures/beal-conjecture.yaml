@@ -31,7 +31,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-a9e29fbb
+    asserted_on: 2026-12-18
+    type: partial
+    scope: assuming the constant-bound form of the abc conjecture
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10795: feat(Wikipedia/BealOfABC): prove finiteness of Beal counterexamples from abc"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10795
+      kind: github
+      quote: Assuming the constant-bound form of the $abc$ conjecture ... only finitely many distinct coprime triples $(A^x, B^y, C^z)$ can satisfy Beal's equation $A^x + B^y = C^z$ ...
+    authors:
+      - ahrazzle
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Beal conjecture\". Classifier rationale: The document claims a conditional finiteness result, which is a partial progress toward Beal's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: beal-conjecture-sweep-43ddc1f2
+    asserted_on: 2026-12-19
+    type: partial
+    scope: exponents (p, p, q) for 21 listed pairs of primes
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10776: feat(Wikipedia/BealConjecture): add solved variants for 21 signatures (p, p, q) linked to Palomar"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10776
+      kind: github
+      quote: add solved variants for 21 signatures (p, p, q) linked to Palomar.
+    authors:
+      - Thormatt
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Beal conjecture". Classifier rationale: The PR claims specific cases of the Beal conjecture have been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures
