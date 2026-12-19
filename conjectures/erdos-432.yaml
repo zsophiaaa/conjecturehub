@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-432-sweep-38a86bc9
+    asserted_on: 2026-12-19
+    type: partial
+    scope: finite sets variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10802: Erdős 432: add solved variants for finite coprime sumsets"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10802
+      kind: github
+      quote: "This is **partial progress, not a solution**: the problem itself (`erdos_432`, the possible growth of `A+B` for infinite sets) stays `research open`."
+    authors:
+      - nulltakt
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 432". Classifier rationale: The document reports partial results for finite coprime sumsets but states the original conjecture remains open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

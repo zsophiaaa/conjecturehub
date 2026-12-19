@@ -47,7 +47,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-936-sweep-904f2759
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10797: feat(ErdosProblems/936): mark all four variants solved with a Palomar proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10797
+      kind: github
+      quote: Mark all four statements as solved and link to the versioned Palomar proof.
+    authors:
+      - hieu-lee
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 936". Classifier rationale: The PR states the four variants of Erdős Problem 936 have been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/936.lean
     source: google-deepmind/formal-conjectures

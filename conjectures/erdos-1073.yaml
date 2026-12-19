@@ -29,7 +29,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-10-05
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1073-sweep-b771355b
+    asserted_on: 2026-12-19
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10801: Erdős 1073: add solved variant with an X / log X upper bound"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10801
+      kind: github
+      quote: "This is **partial progress, not a solution**: the problem itself (`erdos_1073`, whether `A(x) ≤ x^{o(1)}`) stays `research open`."
+    authors:
+      - nulltakt
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1073". Classifier rationale: The document reports a weaker bound and explicitly says the original conjecture remains open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1073.lean
     source: google-deepmind/formal-conjectures

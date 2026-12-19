@@ -46,6 +46,21 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Other/SuffixPrefixAvoidance.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: suffix-prefix-avoidance-bound-sweep-a39bef0a
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10786: feat(Palomar): link PALOMAR-2026-12-18-000157 (`MacaulayDeanMahlerRowlandAndHarmonicPrimesI`, 9 theorems)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10786
+      kind: github
+      quote: "Links the registered Palomar Registry entry ... for 9 `research solved` declarations ... - `FormalConjectures/Other/SuffixPrefixAvoidance.lean`: `SuffixPrefixAvoidance.suffix_prefix_avoidance_bound`"
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Suffix-prefix avoidance bound". Classifier rationale: The PR states the conjecture is a solved declaration verified by a formal Lean proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Other/SuffixPrefixAvoidance.lean
     source: google-deepmind/formal-conjectures

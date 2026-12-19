@@ -48,6 +48,51 @@ claims:
       title: erdosproblems.com records this problem as "falsifiable"
       url: https://www.erdosproblems.com/398
       kind: dataset
+  - id: erdos-398-sweep-1a9afed4
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "erdosproblems PR #758: Record Lean proof of Erdős problem #398"
+      url: https://github.com/teorth/erdosproblems/pull/758
+      kind: github
+      quote: "`theorem Erdos398.erdos_398 : {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5, 7}`"
+    authors:
+      - Tariolle
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem #398". Classifier rationale: The document announces an unconditional Lean proof that the only solutions are n=4,5,7. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-398-sweep-6bd90606
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "erdosproblems: Merge pull request #758 from Tariolle/erdos-398-lean Record Lean proof of Erdős problem #398"
+      url: https://github.com/teorth/erdosproblems/commit/6f65a351214ed5a1ed64d9e386b43ba4b92a0abe
+      kind: github
+      quote: "Record Lean proof of Erdős problem #398"
+    authors:
+      - teorth
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem #398". Classifier rationale: The commit notes a Lean proof of the problem, implying a full proof has been recorded. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-398-sweep-d5d396cf
+    asserted_on: 2026-12-15
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "erdosproblems: Record Lean proof of Erdős problem #398"
+      url: https://github.com/teorth/erdosproblems/commit/00d007f762bbfa68a93d8027748620197eac6491
+      kind: github
+      quote: "Record Lean proof of Erdős problem #398"
+    authors:
+      - Tariolle
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős problem #398". Classifier rationale: The commit message states that a Lean proof of the problem has been recorded, indicating a claimed proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/398.lean
     source: google-deepmind/formal-conjectures
