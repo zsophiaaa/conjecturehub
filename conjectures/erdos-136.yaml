@@ -28,6 +28,22 @@ claims:
       url: https://www.erdosproblems.com/136
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-136-sweep-5018a831
+    asserted_on: 2026-12-19
+    type: proved
+    scope: n >= 4
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "erdosproblems PR #772: Link Erdős problem 136 to OEIS A403799"
+      url: https://github.com/teorth/erdosproblems/pull/772
+      kind: github
+      quote: For `n >= 4`, both give the minimum number of colors needed to color the edges of `K_n` so that every copy of `K_4` contains edges of at least five distinct colors.
+    authors:
+      - manman4
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem 136". Classifier rationale: The PR asserts that the OEIS entry supplies the exact minimum, implying the problem is solved for n ≥ 4. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

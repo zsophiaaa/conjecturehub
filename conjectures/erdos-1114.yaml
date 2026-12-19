@@ -28,6 +28,22 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/1114
       kind: dataset
+  - id: erdos-1114-sweep-4c3b036d
+    asserted_on: 2026-12-18
+    type: partial
+    scope: rolle variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1114): prove rolle (#7905) Proves `erdos_1114.variants.rolle` in Erdős Problem 1114. Let $f$ have degree $N + 1$ and the $N + 1$ roots $a + jd$ for $0 \\leq j \\leq N$, with $d > 0$. "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6750c1db5fc528f909de263d3be6d71747a133d6
+      kind: github
+      quote: Proves `erdos_1114.variants.rolle` in Erdős Problem 1114.
+    authors:
+      - veljjanoski
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1114". Classifier rationale: The commit asserts a proof of a specific variant, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

@@ -37,7 +37,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: fermat-catalan-conjecture-sweep-5062b230
+    asserted_on: 2026-12-18
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10794: feat(Wikipedia/FermatCatalanConjecture): deduce Fermat–Catalan from abc"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10794
+      kind: github
+      quote: The Fermat–Catalan conjecture follows directly from the constant-bound form of the $abc$ conjecture
+    authors:
+      - ahrazzle
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Fermat-Catalan conjecture". Classifier rationale: The document claims a reduction of Fermat‑Catalan to a variant of the abc conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/FermatCatalanConjecture.lean
     source: google-deepmind/formal-conjectures

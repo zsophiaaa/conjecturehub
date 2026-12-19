@@ -13,7 +13,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-neighborhood-problem-sweep-a39bef0a
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "formal-conjectures PR #10786: feat(Palomar): link PALOMAR-2026-12-18-000157 (`MacaulayDeanMahlerRowlandAndHarmonicPrimesI`, 9 theorems)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10786
+      kind: github
+      quote: Links the registered Palomar Registry entry ... for **9 `research solved` declarations ... `SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament`**
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "second neighborhood conjecture". Classifier rationale: The pull request states that a formal proof of the Seymour second neighborhood conjecture has been provided. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q60792926
     source: wikidata

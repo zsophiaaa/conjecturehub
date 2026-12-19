@@ -48,7 +48,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-509-sweep-1c29d32f
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-19
+    source:
+      title: "erdosproblems PR #766: Record Lean proof for Erdős problem #509"
+      url: https://github.com/teorth/erdosproblems/pull/766
+      kind: github
+      quote: The pinned Lean release proves the exact statement
+    authors:
+      - Leo66Gao
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 509". Classifier rationale: The document states that a Lean formalization provides a proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/509.lean
     source: google-deepmind/formal-conjectures
