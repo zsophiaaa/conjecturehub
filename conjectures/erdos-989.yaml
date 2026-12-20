@@ -28,6 +28,21 @@ claims:
       url: https://www.erdosproblems.com/989
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-989-sweep-ede25528
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "erdosproblems PR #773: Problem 989: record unconditional Lean 4 formalization (Beck 1987)"
+      url: https://github.com/teorth/erdosproblems/pull/773
+      kind: github
+      quote: "Records an unconditional ... formalization of Erdős Problem #989 ... proving all three statements ... together with the global-set quantifier strengthening"
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #989". Classifier rationale: The document states that the Lean formalization proves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
