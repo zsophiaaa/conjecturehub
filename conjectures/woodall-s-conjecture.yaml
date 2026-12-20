@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: woodall-s-conjecture-sweep-d8624d05
+    asserted_on: 2026-12-19
+    type: partial
+    scope: special cases such as k = 2, div_six, three_dijoins, etc.
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures: feat(Other/WoodallConjecture): add Woodall's conjecture on disjoint dijoins (#10657) Part of #3734. Adds [Woodall's conjecture](https://www.openproblemgarden.org/op/woodalls_conjecture) from the Open "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/738549022acb5eec82dd056bd0a4deb02ea8d4b8
+      kind: github
+      quote: "`woodall_conjecture` (`research open`)"
+    authors:
+      - ymontenegro
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Woodall's conjecture\". Classifier rationale: The document marks the main conjecture as open but lists several solved special cases. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q115806003
     source: wikidata

@@ -38,7 +38,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-05545089
+    asserted_on: 2026-12-19
+    type: partial
+    scope: n ≥ 1, 2n+3 prime, velocities in {1,…,2n+2} (and related prime‑parameter variants)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures PR #10840: feat(Wikipedia/LonelyRunnerConjecture): crossing-2n Palomar theorems and general-n variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10840
+      kind: github
+      quote: "`lonely_runner_conjecture.variants.crossing_two_n_add_two` ($n \\ge 1$, $2n + 3$ prime, velocities in \\{1, \\dots, 2n + 2\\}; formally proved in Lean 4 ...)"
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The PR reports formally proved results for specific prime‑parameter cases, which are partial progress on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-71656538
+    asserted_on: 2026-12-19
+    type: partial
+    scope: up to twenty runners (n ≤ 19)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures PR #10839: feat(Wikipedia/LonelyRunnerConjecture): up to twenty runners (n <= 19)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10839
+      kind: github
+      quote: The lonely runner conjecture holds for up to twenty runners (2026)
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document reports a computer‑assisted proof for the conjecture when the number of runners is at most 20. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-4081bdbe
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: Your body will be simultaneously scanned and replaced by nanomachines designed and formally verified to identify every iota of your Soul™. You can be as certain of your continued c
+      url: https://mathstodon.xyz/@caten/117817076577795399
+      kind: mastodon
+      quote: you can be as certain of your continued consciousness as you are of the recent proof of the Riemann Hypothesis.
+    authors:
+      - Charlotte Aten
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Riemann hypothesis". Classifier rationale: The text asserts that a recent proof of the Riemann Hypothesis exists. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

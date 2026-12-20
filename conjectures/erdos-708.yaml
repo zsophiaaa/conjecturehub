@@ -15,7 +15,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-708-sweep-0aee40c2
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "erdosproblems PR #778: Record Lean proof of Erdős problem 708"
+      url: https://github.com/teorth/erdosproblems/pull/778
+      kind: github
+      quote: records the hypothesis‑free Lean 4 (Mathlib) proof that $g(n) \le 2n$ for every $n \ge 1$.
+    authors:
+      - aliromman
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #708". Classifier rationale: The document announces a Lean formalization that proves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

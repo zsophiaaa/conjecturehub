@@ -15,7 +15,39 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-12-07
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1110-sweep-5ee4f1a0
+    asserted_on: 2026-12-19
+    type: proved
+    scope: part (i) (exact density statement for coprime bases p>q≥2, excluding (3,2))
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures PR #10615: Add the exact density statement for Erdős problem 1110"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10615
+      kind: github
+      quote: The `formal_proof` annotation on part (i) links to the Palomar registration for `ErdosLewin.densities`.
+    authors:
+      - ben-cresswell4-crypto
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 1110". Classifier rationale: The document reports a formal proof of part (i) of Erdős problem 1110. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-1110-sweep-669d1508
+    asserted_on: 2026-12-19
+    type: proved
+    scope: coprime bases p>q≥2, excluding (3,2) (part i)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures: Add the exact density statement for Erdős problem 1110 (#10615) Adds part (i) of [Erdős problem 1110](https://www.erdosproblems.com/1110), the natural density of the non-representable integers for cop"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e19e3b47dbc872e8920101137741fdf9240b1495
+      kind: github
+      quote: The `formal_proof` annotation on part (i) links to the Palomar registration for `ErdosLewin.densities`.
+    authors:
+      - ben-cresswell4-crypto
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős problem 1110". Classifier rationale: The document reports a formal proof of part (i) of Erdős problem 1110. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
