@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-69cc0723
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: OpenAI has released a purported proof of the Birch & Swinnerton-Dyer conjecture about elliptic curves, the third of the Clay Millennium Prize problems to have been (apparently) pro
+      url: https://mathstodon.xyz/@richardelwes/117818271570197355
+      kind: mastodon
+      quote: the third of the Clay Millennium Prize problems to have been (apparently) proved during 2026, after the Navier-Stokes problem and the Riemann Hypothesis.
+    authors:
+      - Richard Elwes
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Riemann hypothesis". Classifier rationale: The document states that the Riemann Hypothesis has already been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

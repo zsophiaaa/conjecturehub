@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-963-sweep-e314b61d
+    asserted_on: 2026-12-20
+    type: partial
+    scope: part (i)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures PR #10777: Add Lean-verified second-order estimates for Erdős problem 963"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10777
+      kind: github
+      quote: It also adds five Lean-verified variants covering the second-order estimates, the eventual and explicit-threshold lower bounds, and the all-size bound within three of the floor logarithm. Part (ii), the exact floor-log bound at every positive size, remains open.
+    authors:
+      - cozuya
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 963". Classifier rationale: The document reports new verified estimates for part (i) while noting part (ii) is still open, indicating partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
