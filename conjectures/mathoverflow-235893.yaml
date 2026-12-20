@@ -33,7 +33,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-235893-sweep-83afcee9
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-18-000155 (`MeynielGraphsRamseyConnectedBijectionsAndWOWIII`, 4 theorems) (#10784) Links the registered Palomar Registry entry **`PALOMAR-2026-12-18-000155`** (http"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6e348f74594b37447de28451d66dc9b6207deac5
+      kind: github
+      quote: Links the registered Palomar Registry entry ... for **4 `research solved` declarations across 4 files**.
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Mathoverflow 235893". Classifier rationale: The commit reports the conjecture is declared "research solved" via a formal Lean proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/235893.lean
     source: google-deepmind/formal-conjectures
