@@ -7,6 +7,9 @@ ids:
   wikidata: Q205966
   wikipedia: https://en.wikipedia.org/wiki/Riemann_hypothesis
   mathworld: https://mathworld.wolfram.com/RiemannHypothesis.html
+  external:
+    - label: VibeMathed
+      url: https://vibemathed.com/problem/riemann-hypothesis
 notability:
   wikipedia_language_editions: 57
   measured_on: 2026-08-03
@@ -32,3 +35,10 @@ provenance:
       - openness_basis
     license: CC-BY-SA-4.0
     retrieved: 2026-08-03
+  - url: https://vibemathed.com/api/dataset
+    source: vibemathed
+    fields:
+      - ids.external
+    license: CC-BY-4.0
+    retrieved: 2026-12-20
+    upstream_version: 2026-12-20T12:31:25.336Z
