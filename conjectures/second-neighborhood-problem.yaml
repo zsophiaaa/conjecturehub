@@ -13,7 +13,38 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-neighborhood-problem-sweep-0e23c078
+    asserted_on: 2026-12-19
+    type: partial
+    scope: variants.min_outdegree_le_six, variants.chen_shen_yuster
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-19-000096 (`GyarfasSumnerSeymourRamseyHypercubeAndSpiderII`, 6 theorems) (#10834) Links the registered Palomar Registry entry **`PALOMAR-2026-12-19-000096`** (https"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/2c37963a214e5f8a147ffe4d3f8aaa9e51593b88
+      kind: github
+      quote: Links the registered Palomar Registry entry ... for ... SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six, ... variants.chen_shen_yuster
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "second neighborhood conjecture". Classifier rationale: The commit reports Lean proofs for specific variants, indicating partial resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: second-neighborhood-problem-sweep-2dbc1f5c
+    asserted_on: 2026-12-19
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-20
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-18-000157 (`MacaulayDeanMahlerRowlandAndHarmonicPrimesI`, 9 theorems) (#10786) Links the registered Palomar Registry entry **`PALOMAR-2026-12-18-000157`** (https://"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/dfbd5406bab71371b00968cc509eaf156fa8a70e
+      kind: github
+      quote: Links the registered Palomar Registry entry ... for **9 `research solved` declarations ... `SeymourSecondNeighborhoodConjecture.seymour_second_neighborhood_conjecture.variants.tournament`**
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "second neighborhood conjecture". Classifier rationale: The commit reports a formal proof that resolves the Seymour second neighborhood conjecture variant. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q60792926
     source: wikidata
