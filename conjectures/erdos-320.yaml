@@ -33,6 +33,21 @@ claims:
       url: https://www.erdosproblems.com/320
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-320-sweep-dbec3742
+    asserted_on: 2026-12-21
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "erdosproblems PR #781: Problem 320: record Palomar-registered Lean 4 formalization"
+      url: https://github.com/teorth/erdosproblems/pull/781
+      kind: github
+      quote: "Statements proved (`Solution.lean`, ...): 1. `Erdos320.erdos_320`: `(fun N : ℕ ↦ log (S N)) =Θ[atTop] erdos_320.answer` ..."
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #320". Classifier rationale: The PR claims a Lean formalization that proves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
