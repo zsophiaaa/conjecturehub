@@ -18,7 +18,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-09-04
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-935-sweep-a243c3a9
+    asserted_on: 2026-12-21
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "erdosproblems PR #741: Link the Lean proofs of all three parts of Erdős problem 935"
+      url: https://github.com/teorth/erdosproblems/pull/741
+      kind: github
+      quote: Link the Lean proofs of all three parts of Erdős problem 935.
+    authors:
+      - steven-khimba
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 935". Classifier rationale: The document states that formal Lean proofs of all three parts have been provided, asserting a proof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

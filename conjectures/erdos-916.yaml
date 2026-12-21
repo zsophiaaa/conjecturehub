@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/916
       kind: dataset
+  - id: erdos-916-sweep-8b16aee3
+    asserted_on: 2026-12-21
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "erdosproblems PR #782: Problem 916: record Palomar-registered Lean 4 formalization"
+      url: https://github.com/teorth/erdosproblems/pull/782
+      kind: github
+      quote: Statement proved (Solution.lean, matching ... verbatim)
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #916". Classifier rationale: The PR announces a Lean formalization that includes a proof of Erdős Problem 916. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
