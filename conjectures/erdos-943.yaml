@@ -27,7 +27,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-943-sweep-6f7cbb8f
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "formal-conjectures PR #10978: feat(ErdosProblems/943): add a lower bound and two conditional rates for the exponent"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10978
+      kind: github
+      quote: "`erdos_943` is now proved. The upper-bound question is answered affirmatively, unconditionally and from Mathlib alone, by [PALOMAR-2026-12-18-000012] (R. van Rijn, registered 18 December 2026)"
+    authors:
+      - ahaytoumi97
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 943". Classifier rationale: The PR states that the conjecture has been proved by a cited registry entry. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/943.lean
     source: google-deepmind/formal-conjectures

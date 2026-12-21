@@ -13,7 +13,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hilbert-s-twelfth-problem-sweep-423f64ea
+    asserted_on: 2026-12-20
+    type: proved
+    scope: base contract (explicit-CFT package over arbitrary number field)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "formal-conjectures PR #10980: Formalize Hilbert's twelfth problem and the Stark conjectures"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10980
+      kind: github
+      quote: The base contract is tagged `research solved` (proved in my formalization at github.com/umpolungfish/absolute-shtuka-lean4).
+    authors:
+      - umpolungfish
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Hilbert's twelfth problem\". Classifier rationale: The pull request states that the base version of Hilbert's twelfth problem has been proved in a formalization. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q1093498
     source: wikidata

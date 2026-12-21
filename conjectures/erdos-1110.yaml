@@ -15,7 +15,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-12-07
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1110-sweep-a628827c
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "erdosproblems PR #739: Record the Lean solution to Erdős problem 1110"
+      url: https://github.com/teorth/erdosproblems/pull/739
+      kind: github
+      quote: Record the Lean solution to Erdős problem 1110.
+    authors:
+      - ben-cresswell4-crypto
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 1110". Classifier rationale: The PR states that a Lean formalisation of a proof for the problem has been recorded, indicating the conjecture is claimed to be solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

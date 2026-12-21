@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: birch-and-swinnerton-dyer-conjecture-sweep-0dc716f9
+    asserted_on: 2026-12-20
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: OpenAI presents a proof of the Birch and Swinnerton-Dyer conjecture, one of the seven $1 million Millennium Prize Problems announced in 2000. And no one can be bothered anymore. ht
+      url: https://mathstodon.xyz/@sprout/117820830313420212
+      kind: mastodon
+      quote: OpenAI presents a proof of the Birch and Swinnerton-Dyer conjecture, one of the seven $1 million Millennium Prize Problems announced in 2000.
+    authors:
+      - Marco Devillers
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Birch and Swinnerton-Dyer conjecture". Classifier rationale: The post explicitly claims that a proof of the conjecture has been presented. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q527863
     source: wikidata
