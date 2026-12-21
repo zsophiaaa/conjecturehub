@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: birch-and-swinnerton-dyer-conjecture-sweep-8f82d68c
+    asserted_on: 2026-12-21
+    type: partial
+    scope: weak version
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: Birch and Swinnerton-Dyer conjecture
+      url: https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture
+      kind: wikipedia
+      quote: '"weak version"'
+    authors:
+      - Dissident
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Birch and Swinnerton-Dyer conjecture". Classifier rationale: The edit summary states a proof of a weak version of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q527863
     source: wikidata

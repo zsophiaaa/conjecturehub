@@ -26,7 +26,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-339137-sweep-4d5d0092
+    asserted_on: 2026-12-20
+    type: partial
+    scope: coefficients lie in [0,1]
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "formal-conjectures PR #10986: feat(Mathoverflow/339137): coefficients of monic nonnegative factors of a 0-1 product lie in [0, 1]"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10986
+      kind: github
+      quote: Proves ... that for monic polynomials P, Q with nonnegative coefficients whose product R has coefficients in {0,1}, every coefficient of P and Q lies in [0,1].
+    authors:
+      - andrw-r
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Mathoverflow 339137". Classifier rationale: The PR proves a weaker bound (coefficients in [0,1]) rather than the full 0,1 claim, so it is partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/339137.lean
     source: google-deepmind/formal-conjectures
