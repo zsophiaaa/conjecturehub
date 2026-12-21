@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: rota-s-basis-conjecture-sweep-5924e13b
+    asserted_on: 2026-12-20
+    type: partial
+    scope: dimension p‑1 in characteristic zero for every prime p
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "formal-conjectures PR #10990: feat(Wikipedia/RotaBasisConjecture): link a proof of Glynn's case p − 1"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10990
+      kind: github
+      quote: "Glynn: Rota's basis conjecture holds in characteristic zero in dimension $p - 1$ for every prime $p$"
+    authors:
+      - GurdjieffTrader
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Rota's basis conjecture\". Classifier rationale: The PR links a Lean proof of Glynn's case, a specific instance of the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q7370200
     source: wikidata

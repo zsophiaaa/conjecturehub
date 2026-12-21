@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: erdos-straus-conjecture-sweep-b9150e18
+    asserted_on: 2026-12-21
+    type: partial
+    scope: reduction to odd primes
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-21
+    source:
+      title: "formal-conjectures PR #9703: Erdős #242: prove the reduction to odd primes"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9703
+      kind: github
+      quote: a checked Lean proof that the Erdős–Straus conjecture for all `n > 2` is equivalent to its restriction to primes `p > 2`
+    authors:
+      - ewelinalubas
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős–Straus conjecture". Classifier rationale: The document reports a new equivalence reduction, not a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1349651
     source: wikidata
