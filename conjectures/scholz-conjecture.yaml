@@ -13,7 +13,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: scholz-conjecture-sweep-5de11b1d
+    asserted_on: 2026-12-21
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #11091: feat(Wikipedia): mark the Scholz conjecture as disproved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11091
+      kind: github
+      quote: 'The Scholz conjecture on addition chains is false: a counterexample is given in Q. Gu, "A counterexample to the Scholz conjecture on addition chains", Hexagon 2612.02444.'
+    authors:
+      - FireflySentinel
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Scholz conjecture". Classifier rationale: The document states the conjecture is false and cites a counterexample paper. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q643614
     source: wikidata

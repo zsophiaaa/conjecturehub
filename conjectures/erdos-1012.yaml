@@ -28,6 +28,21 @@ claims:
       url: https://www.erdosproblems.com/1012
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-1012-sweep-14bc24fa
+    asserted_on: 2026-12-21
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "erdosproblems PR #783: Problem 1012: record Palomar-registered Lean 4 formalization"
+      url: https://github.com/teorth/erdosproblems/pull/783
+      kind: github
+      quote: "Statements proved (Solution.lean, ...): 2. `Erdos1012.erdos_1012`: all-`n ≥ 1` `(n - k)`-cycle threshold statement"
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #1012". Classifier rationale: The pull request states that the conjecture has been proved in the Lean formalization. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

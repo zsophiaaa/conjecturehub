@@ -28,6 +28,21 @@ claims:
       url: https://www.erdosproblems.com/989
       kind: dataset
     notes: Upstream records this as solved without specifying the direction.
+  - id: erdos-989-sweep-b2e0ae3e
+    asserted_on: 2026-12-21
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-19-000280 (Erdos989) (#10920) Links the registered Palomar Registry entry `PALOMAR-2026-12-19-000280` (`https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-1"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/996d9298d49ecf09b29bf7b9b9fb4f346f84bcd0
+      kind: github
+      quote: József Beck's 1987 disc-discrepancy lower and upper bounds [Be87] resolving Erdős Problem 989
+    authors:
+      - TWildberger
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Erdős Problem 989\". Classifier rationale: The document states that Beck's 1987 results already resolve the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
