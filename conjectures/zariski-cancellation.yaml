@@ -42,7 +42,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: zariski-cancellation-sweep-8a36d1bf
+    asserted_on: 2026-12-21
+    type: partial
+    scope: dimension = 1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures: feat(Palomar): link PALOMAR-2026-12-19-000291 (`DeligneGroupSchemesCancellationQuantumLoopsAndSemiringsVI`, 10 theorems) (#10894) Links the registered Palomar Registry entry **`PALOMAR-2026-12-19-0002"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/9bc1943d70eeae7714fc1ea29a38ac1eab9803b2
+      kind: github
+      quote: Linked declarations - ... `zariski_cancellation_problem.variants.dim_one`
+    authors:
+      - ChironTheCentaur
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Zariski Cancellation". Classifier rationale: The commit reports a research‑solved formal proof for the dim_one variant of Zariski Cancellation. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean
     source: google-deepmind/formal-conjectures

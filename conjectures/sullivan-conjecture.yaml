@@ -26,6 +26,21 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Reviewed 2026-08-03: Sullivan's literal 1971 p-completion statement was false and had to be restated before it could be proved. Miller's theorem (Annals, 1984) settles the standard form; the non-trivial-action version followed from Dwyer–Miller–Neisendorfer, Carlsson and Lannes. See https://en.wikipedia.org/wiki/Sullivan_conjecture.
+  - id: sullivan-conjecture-sweep-fc9ad247
+    asserted_on: 2026-12-22
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: I decided to play around with ChatGPT to see if it could help me understand or simplify an existing result. A spectacular breakthrough was made in recent years by Emmanuel Milman (
+      url: https://mathstodon.xyz/@Ianagol/117828158830868411
+      kind: mastodon
+      quote: This completely resolves Sullivan’s conjecture (Milman and Neeman had done the cases of up to 5 bubbles), giving a unified proof.
+    authors:
+      - Ianagol
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Sullivan conjecture". Classifier rationale: The document states that recent arXiv papers provide a proof that settles the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q17089125
     source: wikidata

@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: hilbert-smith-conjecture-sweep-48d3ab46
+    asserted_on: 2026-12-22
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #11139: chore(HilbertProblems/5): link the Palomar entry for `hilbert_smith_conjecture`"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11139
+      kind: github
+      quote: The category changes from `research open` to `research solved` and the docstring cites the entry.
+    authors:
+      - barislabs
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Hilbert–Smith conjecture". Classifier rationale: The PR asserts that a formal proof entry resolves the Hilbert–Smith conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5761258
     source: wikidata

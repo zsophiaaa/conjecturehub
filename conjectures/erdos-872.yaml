@@ -44,7 +44,22 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-872-sweep-f0175a71
+    asserted_on: 2026-12-21
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/872): link Palomar proof for part (i) and quantitative bounds (#10817) Marks Erdős Problem 872(i) `research solved` with the negative answer: the Prolonger-first minimax length is s"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e916320db8b78aec2622bd7dc90f510deff2be77
+      kind: github
+      quote: "Marks Erdős Problem 872(i) `research solved` with the negative answer: the Prolonger-first minimax length is sublinear."
+    authors:
+      - xa8zz
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 872". Classifier rationale: The document states the conjecture is resolved negatively, i.e., disproved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/872.lean
     source: google-deepmind/formal-conjectures
