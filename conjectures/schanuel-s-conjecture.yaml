@@ -31,7 +31,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: schanuel-s-conjecture-sweep-3b361727
+    asserted_on: 2026-12-22
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: Euclidean Tensor Geometry and Diversity Theory
+      url: https://arxiv.org/abs/2612.34058
+      kind: arxiv
+      quote: we show how several of the key concepts in this theory can be simply and elegantly reformulated using spectral diversities.
+    authors:
+      - David Bryant
+      - Paul Tupper
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Schanuel's Conjecture\". Classifier rationale: The document states a reformulation of concepts that include Schanuel's conjecture but does not claim a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Schanuel.lean
     source: google-deepmind/formal-conjectures

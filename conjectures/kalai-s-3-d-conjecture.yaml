@@ -10,7 +10,29 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: kalai-s-3-d-conjecture-sweep-a22b6f38
+    asserted_on: 2026-12-22
+    type: proved
+    scope: dimension five
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: A Short Certified Proof of Kalai's $3^d$ Conjecture in Dimension Five
+      url: https://arxiv.org/abs/2612.32282
+      kind: arxiv
+      quote: We present a short proof that every centrally symmetric polytope in five dimensions has at least $243$ faces, with minimum achieved precisely for Hanner polytopes.
+    authors:
+      - Jesús A. De Loera
+      - Ethan Fang
+      - Shengtao Guo
+      - Junwei Lu
+      - Santiago Morales
+      - Yuan Yao
+      - Hailun Zheng
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Kalai's 3^d conjecture\". Classifier rationale: The abstract explicitly states a proof for the d=5 case of Kalai's 3^d conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q17077841
     source: wikidata

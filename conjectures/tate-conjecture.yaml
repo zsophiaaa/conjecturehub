@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: tate-conjecture-sweep-9e14d3fb
+    asserted_on: 2026-12-22
+    type: partial
+    scope: important cases of the Tate conjecture
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: On the Hodge, Tate, and standard conjectures for abelian varieties
+      url: https://arxiv.org/abs/2612.32557
+      kind: arxiv
+      quote: We explain, following two recent releases by OpenAI, that it is now possible to prove important cases of the Tate conjecture, Grothendieck's standard conjectures, the Langlands‑Rapoport conjecture, and the rationality of Frobenius conjugacy classes.
+    authors:
+      - James S. Milne
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Tate conjecture". Classifier rationale: The abstract states that important cases of the Tate conjecture can now be proved, indicating a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7687975
     source: wikidata
