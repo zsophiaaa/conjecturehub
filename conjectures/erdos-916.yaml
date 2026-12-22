@@ -28,6 +28,21 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/916
       kind: dataset
+  - id: erdos-916-sweep-137f78e0
+    asserted_on: 2026-12-21
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #10908: feat(Palomar): link PALOMAR-2026-12-20-000034 (Erdos916.erdos_916)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10908
+      kind: github
+      quote: Carsten Thomassen's 1974 special $K_4$-subdivision theorem [Th74] resolving Erdős Problem 916
+    authors:
+      - TWildberger
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Erdős Problem 916\". Classifier rationale: The pull request explicitly says the problem is resolved by Thomassen's theorem. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
