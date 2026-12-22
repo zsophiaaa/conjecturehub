@@ -59,6 +59,21 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/697.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: erdos-697-sweep-a524dd2b
+    asserted_on: 2026-12-22
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #11208: Add Lean 4 formal_proof links for WOWII #107, Erdős #23 (n5_tight), and Erdős #697 (density_exists, delta_lt)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11208
+      kind: github
+      quote: "Add Lean 4 formal_proof links for ... Erdős #697 (density_exists, delta_lt)."
+    authors:
+      - ysf
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős #697". Classifier rationale: The pull request claims that formal Lean 4 proofs for the conjecture have been provided. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/697.lean
     source: google-deepmind/formal-conjectures

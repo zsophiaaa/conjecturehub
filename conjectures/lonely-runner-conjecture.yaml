@@ -38,7 +38,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-05545089
+    asserted_on: 2026-12-21
+    type: partial
+    scope: various special cases (e.g., n ≥ 1 with 2n+3 prime and bounded velocity sets)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #10840: feat(Wikipedia/LonelyRunnerConjecture): crossing-2n Palomar theorems and general-n variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10840
+      kind: github
+      quote: "`lonely_runner_conjecture.variants.crossing_two_n_add_two` ($n \\ge 1$, $2n + 3$ prime, velocities in \\{1, \\dots, 2n + 2\\}; formally proved in Lean 4 ...)"
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The PR reports formal proofs of several restricted variants of the Lonely Runner Conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-71656538
+    asserted_on: 2026-12-21
+    type: partial
+    scope: n ≤ 9 (up to ten runners)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: "formal-conjectures PR #10839: feat(Wikipedia/LonelyRunnerConjecture): up to ten runners (n <= 9)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10839
+      kind: github
+      quote: up to ten runners (n ≤ 9). ... proved in the literature by Trakulthongchai, *Electron. J. Combin.* 33 (2) (2026), P2.46; arXiv:2511.22427, 2025
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document claims a proof of the conjecture for the case n ≤ 9, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-c4d2dcc9
+    asserted_on: 2026-12-22
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: A machine-checked weighted M\"obius bound for the short-divisor Goldbach reduction
+      url: https://arxiv.org/abs/2612.32446
+      kind: arxiv
+      quote: we also use a port of an external Lean proof of the Riemann hypothesis.
+    authors:
+      - Shuyue Wei
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper states it relies on a formal Lean proof of RH, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata

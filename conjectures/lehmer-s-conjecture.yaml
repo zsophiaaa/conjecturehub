@@ -11,7 +11,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: lehmer-s-conjecture-sweep-10d639fe
+    asserted_on: 2026-12-22
+    type: partial
+    scope: extensions with bounded root discriminant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: Heights in algebraic extensions of bounded root discriminant
+      url: https://arxiv.org/abs/2612.33963
+      kind: arxiv
+      quote: a form of Lehmer's conjecture much stronger than the conjecture itself.
+    authors:
+      - Piyush Kumar Jha
+      - R. Thangadurai
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Lehmer's conjecture\". Classifier rationale: The paper proves a stronger version for a restricted class of extensions, not the full conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q6518929
     source: wikidata

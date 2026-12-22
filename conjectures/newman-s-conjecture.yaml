@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: newman-s-conjecture-sweep-b40e2215
+    asserted_on: 2026-12-22
+    type: partial
+    scope: M relatively prime to 6
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-22
+    source:
+      title: Newman's conjecture for the partition function modulo positive integers relatively prime to 6
+      url: https://arxiv.org/abs/2612.33236
+      kind: arxiv
+      quote: We prove this conjecture for all $M$ relatively prime to~$6$.
+    authors:
+      - Dohoon Choi
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Newman's conjecture\". Classifier rationale: The paper claims a proof of Newman's conjecture restricted to moduli coprime to 6. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q96395496
     source: wikidata
