@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-01-23
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1143-sweep-40e99349
+    asserted_on: 2026-12-23
+    type: partial
+    scope: lower bound (short blocks)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: Formalize Erdős Problem 1143 on distinct prime multiples (#8739) Adds a formalization of Erdős Problem 1143. The file defines the minimum number of distinct multiples in a block for a fixed prime set "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/15e2b9af958b36957947d996a665055324fd3e85
+      kind: github
+      quote: The lower bound has a Lean proof.
+    authors:
+      - raidwaleed
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1143". Classifier rationale: The commit reports a proven lower bound but does not claim a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
