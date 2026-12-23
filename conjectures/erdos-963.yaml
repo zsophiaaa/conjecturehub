@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-963-sweep-41f3446b
+    asserted_on: 2026-12-23
+    type: partial
+    scope: part (i) leading asymptotic f(n) ~ log₂ n
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: Add Lean-verified second-order estimates for Erdős problem 963 (#10777) Follow-up to #1040. This PR fills in the leading asymptotic for part (i), `f(n) ~ log₂ n`, which was already implied by earlier "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/71bf5961d35b0fa6865adcaecb06597cb315c26e
+      kind: github
+      quote: This PR fills in the leading asymptotic for part (i), `f(n) ~ log₂ n`, which was already implied by earlier work.
+    authors:
+      - cozuya
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős problem 963". Classifier rationale: The document reports that part (i) of the conjecture is now settled, while part (ii) remains open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
