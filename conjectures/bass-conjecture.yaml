@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: bass-conjecture-sweep-02e63bcb
+    asserted_on: 2026-12-23
+    type: partial
+    scope: small Davenport constant part
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: Bass' conjecture and the multiwise Davenport constants of split metacyclic groups
+      url: https://arxiv.org/abs/2612.37532
+      kind: arxiv
+      quote: settling the small Davenport constant part of a conjecture of Bass.
+    authors:
+      - Mattia Brescia
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Bass conjecture\". Classifier rationale: The abstract states the authors resolve the small Davenport constant portion of Bass's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q4867980
     source: wikidata

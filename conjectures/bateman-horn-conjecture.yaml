@@ -39,7 +39,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: bateman-horn-conjecture-sweep-0ab1aee6
+    asserted_on: 2026-12-23
+    type: partial
+    scope: upper bound of the predicted order for simultaneous prime values
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: An Exponential Sum Theory of the Bateman--Horn Conjecture
+      url: https://arxiv.org/abs/2612.37578
+      kind: arxiv
+      quote: For simultaneous prime values, the truncated sums yield an upper bound of the order predicted by Bateman--Horn.
+    authors:
+      - XinHang Ji
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Bateman-Horn Conjecture". Classifier rationale: The paper reports partial progress by providing an upper bound matching the conjectured order. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BatemanHornConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -66,7 +66,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-593-sweep-b2a19439
+    asserted_on: 2026-12-23
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "erdosproblems: Merge pull request #366 from SamPetkov/agent/record-lean-solution-593 Record Lean solution for Erdős Problem 593"
+      url: https://github.com/teorth/erdosproblems/commit/82bef968525f47a4134d5902a9883e03e0fab39f
+      kind: github
+      quote: Record Lean solution for Erdős Problem 593
+    authors:
+      - teorth
+    notes: 'Filed automatically by the erdosproblems commits sweep. Matched on "Erdős Problem 593". Classifier rationale: The commit message states that a Lean solution (proof) for the problem has been recorded. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-593-sweep-7d872ac1
+    asserted_on: 2026-12-23
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: Erdős 593: mark as solved and fill in the answer (#8045) Marks Erdős Problem 593 as solved and fills in `erdos_593.answer`. Changes (only `FormalConjectures/ErdosProblems/593.lean`): - Add `leviGraph`"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/0c64bfe5882575527f21eb93101bf1c885a1d8f8
+      kind: github
+      quote: Marks Erdős Problem 593 as solved and fills in `erdos_593.answer`.
+    authors:
+      - SamPetkov
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 593". Classifier rationale: The commit explicitly states the conjecture is solved and provides a formal proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/593.lean
     source: google-deepmind/formal-conjectures

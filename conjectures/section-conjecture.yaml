@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: section-conjecture-sweep-782a724e
+    asserted_on: 2026-12-23
+    type: partial
+    scope: projective Fermat curves $X^n+Y^n=Z^n$ with $n\ge 4$
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: The section conjecture for projective Fermat curves over the rational numbers
+      url: https://arxiv.org/abs/2612.37200
+      kind: arxiv
+      quote: We prove Grothendieck's section conjecture over $\mathbb Q$ for the projective Fermat curves $X^n+Y^n=Z^n$ of every degree $n\geq4$.
+    authors:
+      - Zhong-Peng Zhou
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "section conjecture". Classifier rationale: The paper claims a proof of the section conjecture for a specific family of curves, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7444680
     source: wikidata

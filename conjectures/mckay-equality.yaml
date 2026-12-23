@@ -41,6 +41,21 @@ claims:
       - Adele Maltempo
       - Carolina Vallejo
     notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "McKay conjecture". Classifier rationale: The paper proves a special case of the McKay conjecture, constituting partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: mckay-equality-sweep-2daba363
+    asserted_on: 2026-12-23
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures PR #11396: feat: formalize Alperin-McKay conjecture for odd primes"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11396
+      kind: github
+      quote: The case $p = 2$ was proved by Ruhstorfer; the conjecture remains open for odd primes $p$.
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "McKay conjecture". Classifier rationale: The document only formalizes the conjecture and notes it is still open, not claiming a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q28401746
     source: wikidata

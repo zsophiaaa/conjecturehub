@@ -10,7 +10,56 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: woodall-s-conjecture-sweep-7314b657
+    asserted_on: 2026-12-23
+    type: partial
+    scope: ⌊k/6⌋ dijoin bound and source‑sink connected case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures PR #11096: feat(Other/WoodallConjecture): link proofs of the ⌊k/6⌋ dijoin bound and of the source-sink connected case"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11096
+      kind: github
+      quote: link proofs of the ⌊k/6⌋ dijoin bound and of the source-sink connected case
+    authors:
+      - GurdjieffTrader
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Woodall's conjecture\". Classifier rationale: The PR reports that specific variants of Woodall's conjecture have been proved. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: woodall-s-conjecture-sweep-70cae37e
+    asserted_on: 2026-12-22
+    type: proved
+    scope: ⌊k/6⌋ dijoin bound and source‑sink connected case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: feat(Other/WoodallConjecture): link proofs of the ⌊k/6⌋ dijoin bound and of the source-sink connected case (#11096) Links two registered Palomar entries to three `research solved` statements in `Forma"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/2d74b9595fb891cca9e61b94b7d24c81b7fa51db
+      kind: github
+      quote: link proofs of the ⌊k/6⌋ dijoin bound and of the source-sink connected case
+    authors:
+      - GurdjieffTrader
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Woodall's conjecture\". Classifier rationale: The commit reports that these specific variants of Woodall's conjecture have been proved. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: woodall-s-conjecture-sweep-6da6c0b7
+    asserted_on: 2026-12-23
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: A proof of the H\"{a}ggkvist--Jackson conjecture on long cycles
+      url: https://arxiv.org/abs/2612.37165
+      kind: arxiv
+      quote: In 1985, H"aggkvist and Jackson proposed a strengthening of Woodall's conjecture on long cycles in 2-connected graphs. We prove their conjecture...
+    authors:
+      - Weihua He
+      - Xia Li
+      - Weihua Yang
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Woodall's conjecture\". Classifier rationale: The paper claims to prove a stronger statement that implies Woodall's conjecture, thus asserting its resolution. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q115806003
     source: wikidata
