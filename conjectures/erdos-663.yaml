@@ -17,7 +17,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-663-sweep-7923d097
+    asserted_on: 2026-12-22
+    type: disproved
+    scope: growing-k variant
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/663): mark the growing-k variant as disproved (#10878) While trying to solve [Erdős problem 663](https://www.erdosproblems.com/663) with AI, I stumbled upon a solution to the `growi"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/f7c94ead8e854bbbda427bf4d1238d3a6074a66a
+      kind: github
+      quote: mark the growing-k variant as disproved
+    authors:
+      - rolottr
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős problem 663". Classifier rationale: The document explicitly states that the growing‑k variant of Erdős Problem 663 has been disproved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
