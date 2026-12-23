@@ -38,7 +38,40 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-8681ef3f
+    asserted_on: 2026-12-23
+    type: partial
+    scope: speeds at most (2+ε)k for sufficiently large k
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: The lonely runner conjecture for speeds slightly above twice the number of runners
+      url: https://arxiv.org/abs/2612.35780
+      kind: arxiv
+      quote: We prove that there are absolute constants ε>0 and k_0 such that whenever k≥k_0 and every speed is at most (2+ε)k, a rational time satisfies the conjecture.
+    authors:
+      - Bogdan Dumitru
+      - Mihai Nacu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Lonely runner conjecture". Classifier rationale: The paper proves the conjecture only under a bounded‑speed condition, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-1c0534ea
+    asserted_on: 2026-12-23
+    type: partial
+    scope: cases of 8 to 13 runners
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: Loneliness time with particular denominator
+      url: https://arxiv.org/abs/2612.37624
+      kind: arxiv
+      quote: produced affirmative results for the conjecture in the case of 8 to 13 runners.
+    authors:
+      - Jose Capco
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Lonely runner conjecture". Classifier rationale: The paper reports partial progress for specific numbers of runners, not a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures

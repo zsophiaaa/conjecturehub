@@ -26,6 +26,21 @@ claims:
       url: https://en.wikipedia.org/wiki/Goldbach's_weak_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: goldbach-s-weak-conjecture-sweep-443ffad3
+    asserted_on: 2026-12-23
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures PR #11003: test(Wikipedia): characterize the three-prime multiset threshold"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11003
+      kind: github
+      quote: This PR preserves the research statement and its status.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "weak Goldbach conjecture". Classifier rationale: The document reports formalizing the existing proof of the weak Goldbach conjecture rather than presenting a new proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2272638
     source: wikidata

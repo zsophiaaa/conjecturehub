@@ -48,6 +48,22 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/139.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: erdos-139-sweep-f6b2ee64
+    asserted_on: 2026-12-22
+    type: partial
+    scope: k = 3
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-23
+    source:
+      title: "formal-conjectures: Add Behrend’s lower bound for Erdős #139 (#9918) Closes #9917. Adds the explicit all-`N` Behrend lower bound with constant 4 from Mathlib as a proved variant of Erdős #139. The main theorem is unchang"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/9a0845a3c674a980d43abfa6910e25130389aabb
+      kind: github
+      quote: "Adds the explicit all-`N` Behrend lower bound with constant 4 from Mathlib as a proved variant of Erdős #139."
+    authors:
+      - ewelinalubas
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős #139". Classifier rationale: The commit proves a lower‑bound variant for the three‑term case, which is partial progress on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/139.lean
     source: google-deepmind/formal-conjectures
