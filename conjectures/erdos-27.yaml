@@ -28,6 +28,36 @@ claims:
       title: erdosproblems.com records this problem as "disproved"
       url: https://www.erdosproblems.com/27
       kind: dataset
+  - id: erdos-27-sweep-6102e15d
+    asserted_on: 2026-12-23
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures PR #6593: feat(ErdosProblems/27): add Erdős Problem 27"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/6593
+      kind: github
+      quote: The answer is no by Filaseta–Ford–Konyagin–Pomerance–Yu.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 27". Classifier rationale: The PR states the conjecture is resolved as false based on existing literature. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-27-sweep-14200e00
+    asserted_on: 2026-12-23
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/27): add Erdős Problem 27 (#6593) ## What Adds `FormalConjectures/ErdosProblems/27.lean` ([erdosproblems.com/27](https://www.erdosproblems.com/27)). - `uncovered S a`: the naturals "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/940f58ac2473923677fac0d8b1697885b66da45f
+      kind: github
+      quote: The answer is no by Filaseta–Ford–Konyagin–Pomerance–Yu.
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 27". Classifier rationale: The commit records that Erdős Problem 27 has been resolved negatively by existing literature. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
