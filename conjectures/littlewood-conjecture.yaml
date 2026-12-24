@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: littlewood-conjecture-sweep-a74fb095
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: The Strong Littlewood Conjecture for Every N and a Simpler Inverse Theorem
+      url: https://arxiv.org/abs/2612.39753
+      kind: arxiv
+      quote: We prove the strong Littlewood conjecture for every $N$
+    authors:
+      - Abdulaziz E. Alsalem
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Littlewood conjecture". Classifier rationale: The abstract explicitly states a proof of the (strong) Littlewood conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q6653177
     source: wikidata

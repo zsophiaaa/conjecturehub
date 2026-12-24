@@ -31,7 +31,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-e6009dd2
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: 'The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alp\"oge and OpenAI'
+      url: https://arxiv.org/abs/2612.39031
+      kind: arxiv
+      quote: In OpenAI's proofs of this hypothesis, the abc conjecture, the Riemann hypothesis for elliptic curves, the Birch and Swinnerton-Dyer rank equality and Beal's conjecture, arithmetic tensor geometry supplies a product inequality...
+    authors:
+      - Tokuhiro Eto
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Beal's conjecture\". Classifier rationale: The abstract claims OpenAI has provided a proof of Beal's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures

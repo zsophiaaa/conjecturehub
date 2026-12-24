@@ -37,7 +37,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: goldbach-s-conjecture-sweep-af322d02
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier"
+      url: https://arxiv.org/abs/2612.38135
+      kind: arxiv
+      quote: For polynomials of large degree over the field with two elements, our community proved Goldbach's conjecture itself.
+    authors:
+      - Our Goldbach
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Goldbach's conjecture\". Classifier rationale: The abstract explicitly states the community proved Goldbach's conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/GoldbachConjecture.lean
     source: google-deepmind/formal-conjectures

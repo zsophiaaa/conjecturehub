@@ -31,7 +31,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: schanuel-s-conjecture-sweep-aa8062c6
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures PR #11728: feat(Wikipedia): mark five transcendence statements solved via OpenAI's Lean 4 proofs"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11728
+      kind: github
+      quote: OpenAI's December 2026 `openai/math` release contains Lean 4 proofs of **Schanuel's conjecture**
+    authors:
+      - vuhung16au
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Schanuel's Conjecture\". Classifier rationale: The document asserts that a formal Lean 4 proof of Schanuel's conjecture has been produced and verified. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Schanuel.lean
     source: google-deepmind/formal-conjectures

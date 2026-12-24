@@ -43,7 +43,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: agrawal-s-conjecture-sweep-373cfdfc
+    asserted_on: 2026-12-24
+    type: counterexample
+    scope: for any fixed finite set of primes r≡1 mod4
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: Infinitely many Williams numbers
+      url: https://arxiv.org/abs/2612.38104
+      kind: arxiv
+      quote: We can require all these integers to ... refute Agrawal's conjecture simultaneously for any fixed finite set of primes r≡1 mod4.
+    authors:
+      - Joseph M. Shunia
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Agrawal's conjecture\". Classifier rationale: The paper states it produces composite numbers satisfying the conjectured congruence, thereby refuting the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Agrawal.lean
     source: google-deepmind/formal-conjectures

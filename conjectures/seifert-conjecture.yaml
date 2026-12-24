@@ -23,6 +23,25 @@ claims:
       url: https://en.wikipedia.org/wiki/Seifert_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: seifert-conjecture-sweep-0075d29c
+    asserted_on: 2026-12-24
+    type: disproved
+    scope: dimension four
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: A smooth counterexample to the Hamiltonian Seifert conjecture in dimension four
+      url: https://arxiv.org/abs/2612.39742
+      kind: arxiv
+      quote: We disprove the smooth Hamiltonian Seifert conjecture in dimension four.
+    authors:
+      - Ángel González-Prieto
+      - Eva Miranda
+      - Daniel Peralta-Salas
+      - Isaac Ramos
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Seifert conjecture". Classifier rationale: The abstract explicitly states a disproof of the conjecture in the specified dimension. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q376443
     source: wikidata

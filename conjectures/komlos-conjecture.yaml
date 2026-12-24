@@ -43,7 +43,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: komlos-conjecture-sweep-e5ada4fc
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures PR #11214: feat(Wikipedia/BeckFialaConjecture): derive the Beck–Fiala conjecture from the Komlós conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11214
+      kind: github
+      quote: The Komlós conjecture is marked as solved in this repository.
+    authors:
+      - tictaqqn
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Komlós conjecture". Classifier rationale: The pull request claims the conjecture is solved, indicating a proof claim. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/KomlosConjecture.lean
     source: google-deepmind/formal-conjectures

@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: four-exponentials-conjecture-sweep-aa8062c6
+    asserted_on: 2026-12-24
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures PR #11728: feat(Wikipedia): mark five transcendence statements solved via OpenAI's Lean 4 proofs"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11728
+      kind: github
+      quote: mark five transcendence statements solved via OpenAI's Lean 4 proofs
+    authors:
+      - vuhung16au
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Four exponentials conjecture". Classifier rationale: The PR states the Four exponentials conjecture is marked solved via a Lean 4 formal proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5475668
     source: wikidata
