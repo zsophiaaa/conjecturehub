@@ -11,7 +11,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: hodge-conjecture-sweep-98caf5ab
+    asserted_on: 2026-12-24
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: The Lorentzian Hodge Conjecture
+      url: https://arxiv.org/abs/2612.39467
+      kind: arxiv
+      quote: prove that the Hodge Conjecture holds precisely when every Lorentzian current of rational class is a weak limit of rational algebraic cycles in that class.
+    authors:
+      - Farhad Babaee
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hodge conjecture". Classifier rationale: The paper claims an equivalence condition, i.e., a reformulation, rather than a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1143138
     source: wikidata

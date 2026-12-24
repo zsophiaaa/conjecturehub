@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: thrackle-sweep-03c9ed2f
+    asserted_on: 2026-12-24
+    type: partial
+    scope: all thrackleable graphs with n ≥ 6
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "Conway's thrackle conjecture: an upper bound of $6n/5$"
+      url: https://arxiv.org/abs/2612.39642
+      kind: arxiv
+      quote: A face-only discharging argument yields $m\le\lfloor 6(n-1)/5\rfloor$ for every thrackleable graph with $n\ge6$ vertices
+    authors:
+      - Ivan Filković
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Thrackle". Classifier rationale: The paper provides a new upper bound on edges, improving previous bounds but not proving the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5166684
     source: wikidata

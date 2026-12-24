@@ -63,6 +63,22 @@ claims:
       title: erdosproblems.com records this problem as "falsifiable"
       url: https://www.erdosproblems.com/617
       kind: dataset
+  - id: erdos-617-sweep-74273056
+    asserted_on: 2026-12-24
+    type: proved
+    scope: r = 12
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures PR #10943: feat(ErdosProblems/617): add r_eq_12 and link Qiankai Tong's Palomar proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10943
+      kind: github
+      quote: Qiankai Tong's Lean 4 proof ... establishes the fixed case.
+    authors:
+      - Icarus-K-Laplace
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #617". Classifier rationale: The document reports a proof for the conjecture when r=12. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/617.lean
     source: google-deepmind/formal-conjectures

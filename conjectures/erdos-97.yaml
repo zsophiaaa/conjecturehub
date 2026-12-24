@@ -65,6 +65,21 @@ claims:
       title: erdosproblems.com records this problem as "falsifiable"
       url: https://www.erdosproblems.com/97
       kind: dataset
+  - id: erdos-97-sweep-500ff3d5
+    asserted_on: 2026-12-24
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "erdosproblems PR #802: Problem 97: record Lean 4 formalization (PALOMAR-2026-12-24-000074)"
+      url: https://github.com/teorth/erdosproblems/pull/802
+      kind: github
+      quote: "formalization of the disproof of **Erdős Problem #97**"
+    authors:
+      - TWildberger
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #97". Classifier rationale: The document states that a disproof of the problem has been formalized. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/97.lean
     source: google-deepmind/formal-conjectures

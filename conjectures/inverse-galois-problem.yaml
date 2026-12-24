@@ -55,7 +55,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: inverse-galois-problem-sweep-8ac7d043
+    asserted_on: 2026-12-24
+    type: partial
+    scope: solvable groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: Solvable Descent and the Grunwald Problem for Solvable Groups
+      url: https://arxiv.org/abs/2604.18099
+      kind: arxiv
+      quote: providing a generalizion of Shafarevich's positive answer to the Inverse Galois Problem for solvable groups.
+    authors:
+      - Julian L. Demeio
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Inverse Galois problem". Classifier rationale: The paper claims a new result for the solvable case, which is a partial resolution of the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/InverseGalois.lean
     source: google-deepmind/formal-conjectures

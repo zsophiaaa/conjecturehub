@@ -12,7 +12,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: van-der-waerden-permanent-conjecture-sweep-59573df5
+    asserted_on: 2026-12-23
+    type: partial
+    scope: even orders
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-24
+    source:
+      title: "formal-conjectures: Formalize Vu’s zero-permanent conjecture for random sign matrices (#8575) Adds RA-16 from #6858. For an $n\\times n$ matrix of independent uniform signs, let $p_n$ be the probability that its permanent"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/2cb2ecb6af4ff8389fc8c961e8765c340fa91ab9
+      kind: github
+      quote: It also constructs a zero‑permanent matrix in each positive even order ... This gives $p_n\ge2^{-n^2}$ in those orders.
+    authors:
+      - frido22
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "permanent". Classifier rationale: The document reports new partial results (construction and lower bound) but does not claim a proof or disproof of Vu’s zero‑permanent conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q16636852
     source: wikidata
