@@ -11,7 +11,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: hadwiger-conjecture-sweep-670c74c6
+    asserted_on: 2026-12-25
+    type: proved
+    scope: non-uniform version of the coarse Hadwiger conjecture
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: On the coarse Hadwiger conjecture and Scott's conjecture
+      url: https://arxiv.org/abs/2612.40211
+      kind: arxiv
+      quote: This proves the non-uniform version of the coarse Hadwiger conjecture.
+    authors:
+      - Bartosz Walczak
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Hadwiger conjecture". Classifier rationale: The abstract explicitly claims a proof of a version of the Hadwiger conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1128435
     source: wikidata

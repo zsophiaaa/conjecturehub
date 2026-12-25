@@ -10,7 +10,24 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: section-conjecture-sweep-b6632393
+    asserted_on: 2026-12-25
+    type: proved
+    scope: over function fields k(X^n) with g even or Jacobian simple
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: The section conjecture over function fields of powers of curves
+      url: https://arxiv.org/abs/2612.41407
+      kind: arxiv
+      quote: we classify the geometric conjugacy classes of sections of the arithmetic fundamental group sequence of X over k(X^n) ... Each section class arises uniquely from a coordinate projection followed by a k-automorphism of X.
+    authors:
+      - Ma Luo
+      - Tatsunari Watanabe
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "section conjecture". Classifier rationale: The abstract states a full classification of sections, which resolves the section conjecture in the stated setting. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7444680
     source: wikidata

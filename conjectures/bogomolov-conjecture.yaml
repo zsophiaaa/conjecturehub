@@ -22,6 +22,24 @@ claims:
       url: https://en.wikipedia.org/wiki/Bogomolov_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: bogomolov-conjecture-sweep-aabd72e4
+    asserted_on: 2026-12-25
+    type: partial
+    scope: for the modular curve X_0(p^r)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: Semistable models of $X_0(p^r)$ over number fields
+      url: https://arxiv.org/abs/2612.40692
+      kind: arxiv
+      quote: effective version of the Bogomolov conjecture for $X_0(p^r)$
+    authors:
+      - Debargha Banerjee
+      - Chitrabhanu Chaudhuri
+      - Dhrubajyoti Das
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Bogomolov conjecture". Classifier rationale: The abstract states they obtain an effective version of the conjecture for this specific family of curves, indicating partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q4937703
     source: wikidata

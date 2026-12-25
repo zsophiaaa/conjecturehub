@@ -22,6 +22,21 @@ claims:
       url: https://en.wikipedia.org/wiki/Mizohata%E2%80%93Takeuchi_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: mizohata-takeuchi-conjecture-sweep-e50ff537
+    asserted_on: 2026-12-25
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: Weighted $L^2$ estimates with applications to $L^p$ problems
+      url: https://arxiv.org/abs/2506.02650
+      kind: arxiv
+      quote: and an $L^p$ analogue of the Mizohata-Takeuchi conjecture.
+    authors:
+      - Shukun Wu
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Mizohata–Takeuchi conjecture". Classifier rationale: The paper introduces an analogue rather than claiming a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q135915966
     source: wikidata

@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-643-sweep-11427848
+    asserted_on: 2026-12-25
+    type: proved
+    scope: n ≥ 2t+1 (with t ≥ 4)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures PR #11116: feat(ErdosProblems/643): add the exact formula for every n ≥ 2t+1 as a solved variant"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11116
+      kind: github
+      quote: add the exact formula for every n ≥ 2t+1 as a solved variant
+    authors:
+      - tunaovul
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős #643". Classifier rationale: The PR claims a Lean proof establishing the formula for all n ≥ 2t+1. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
