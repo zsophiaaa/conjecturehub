@@ -30,6 +30,36 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/1153
       kind: dataset
+  - id: erdos-1153-sweep-a4e15d80
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures PR #5478: feat(ErdosProblems): add solved problem 1153"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/5478
+      kind: github
+      quote: mark it `research solved` by [Tao, Theorem 1.10(i)]
+    authors:
+      - ethn-y
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Erdős problem 1153\". Classifier rationale: The PR states the problem is solved by Tao's theorem. Unreviewed: this records that a claim was made, not that it is correct."
+  - id: erdos-1153-sweep-e19f9f0e
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): add solved problem 1153 (#5478) ## Summary Add the statement of [Erdős problem 1153](https://www.erdosproblems.com/1153) and mark it `research solved` by [Tao, Theorem 1.10(i)](ht"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/b8e02458fd033b3475d4d8622ee924f94a700957
+      kind: github
+      quote: mark it `research solved` by [Tao, Theorem 1.10(i)]
+    authors:
+      - ethn-y
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Erdős problem 1153\". Classifier rationale: The commit explicitly marks Erdős problem 1153 as research solved by Tao's theorem. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

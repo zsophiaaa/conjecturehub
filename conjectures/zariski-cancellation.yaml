@@ -42,7 +42,24 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: zariski-cancellation-sweep-e587c96c
+    asserted_on: 2026-12-25
+    type: counterexample
+    scope: positive characteristic, dimensions ≥ 3
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: Birational equivalence of non-rectifiable lines
+      url: https://arxiv.org/abs/2612.41177
+      kind: arxiv
+      quote: there are moduli of arbitrarily large dimension of pairwise non-isomorphic $d$-dimensional Asanuma varieties which are counterexamples to the Zariski Cancellation problem.
+    authors:
+      - Jérémy Blanc
+      - Parnashree Ghosh
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Zariski Cancellation". Classifier rationale: The paper claims explicit counterexamples, indicating the conjecture is false in the stated setting. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Arxiv/2208.14736/ZariskiCancellation.lean
     source: google-deepmind/formal-conjectures
