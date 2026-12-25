@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: second-hardy-littlewood-conjecture-sweep-30e0a7ad
+    asserted_on: 2026-12-25
+    type: partial
+    scope: under the Riemann Hypothesis, for y ≥ (2+ε)x^{1/2}(log x)^2/(8π) and y ≤ x, with x sufficiently large
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/855): add RH-conditional variants (Chahal et al.) (#8223) This adds two conditional variants to Erdős Problem 855 (the second Hardy–Littlewood conjecture, π(x+y) ≤ π(x)+π(y)). Both "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/b15986e5c02a53e669942767bda69a3b08a81e1c
+      kind: github
+      quote: Under RH, for every ε > 0 there is x_ε such that π(x+y) ≤ π(x)+π(y) for all integers x ≥ x_ε and (2+ε)x^{1/2}(log x)^2/(8π) ≤ y ≤ x.
+    authors:
+      - mnn31
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Second Hardy–Littlewood conjecture". Classifier rationale: The document reports RH‑conditional partial results, not a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2920423
     source: wikidata

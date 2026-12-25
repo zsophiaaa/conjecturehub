@@ -12,7 +12,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: van-der-waerden-permanent-conjecture-sweep-fc1ad627
+    asserted_on: 2026-12-25
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures: Formalize the Lih–Wang permanent conjecture (#8535) Formalizes MI-17 from the numerical linear algebra collection in #6858. Lih and Wang conjectured an upper bound on the permanent along the segment f"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/3eb6469c1e6e3c49b85500136c37ea788afa8954
+      kind: github
+      quote: The general conjecture remains open.
+    authors:
+      - frido22
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "permanent". Classifier rationale: The document formalizes the conjecture and notes it is still open, indicating no resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q16636852
     source: wikidata

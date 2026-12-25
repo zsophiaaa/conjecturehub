@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: erdos-straus-conjecture-sweep-0470af1f
+    asserted_on: 2026-12-24
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-25
+    source:
+      title: "formal-conjectures PR #11430: Add erdos_242.variants.bloom_elsholtz"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11430
+      kind: github
+      quote: The Erdős–Straus conjecture, in the form of `erdos_242`, holds iff every prime lies in one of two families of congruence classes.
+    authors:
+      - ProjectThreefold
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős–Straus conjecture". Classifier rationale: The document presents an equivalence reformulating the conjecture, not a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1349651
     source: wikidata
