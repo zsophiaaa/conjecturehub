@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: birch-and-swinnerton-dyer-conjecture-sweep-6e602a9f
+    asserted_on: 2026-12-26
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: Here's the second of my post-millennium problems! This one replaces the Birch and Swinnerton-Dyer conjecture, which seems to have been proved recently. So, I start by explaining th
+      url: https://mathstodon.xyz/@johncarlosbaez/117852770355700131
+      kind: mastodon
+      quote: which seems to have been proved recently.
+    authors:
+      - John Carlos Baez
+    notes: 'Filed automatically by the Mathstodon sweep. Matched on "Birch and Swinnerton-Dyer conjecture". Classifier rationale: The post states that the BSD conjecture appears to have been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q527863
     source: wikidata

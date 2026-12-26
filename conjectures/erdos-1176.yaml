@@ -46,6 +46,22 @@ claims:
       title: erdosproblems.com records this problem as "not disprovable"
       url: https://www.erdosproblems.com/1176
       kind: dataset
+  - id: erdos-1176-sweep-91f93174
+    asserted_on: 2026-12-25
+    type: independence
+    scope: relative to ZFC and ZFC+GCH
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "erdosproblems PR #809: Problem 1176: record Lean 4 formalization (PALOMAR-2026-12-25-000081)"
+      url: https://github.com/teorth/erdosproblems/pull/809
+      kind: github
+      quote: "record Lean 4 formalization of the relative independence of **Erdős Problem #1176** over \\mathrm{ZFC} and \\mathrm{ZFC} + \\mathrm{GCH}"
+    authors:
+      - jrusakie
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #1176". Classifier rationale: The PR states that the problem is shown to be independent over ZFC and ZFC+GCH. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1176.lean
     source: google-deepmind/formal-conjectures
