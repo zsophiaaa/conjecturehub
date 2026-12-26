@@ -9,7 +9,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: redmond-sun-conjecture-sweep-a6184343
+    asserted_on: 2026-12-25
+    type: partial
+    scope: up to 10^8
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #10524: feat(OEIS/116086): add the Redmond-Sun conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10524
+      kind: github
+      quote: Up to $10^8$, the only consecutive perfect powers with no prime between them are the first nine exceptions. The tenth is above $10^8$.
+    authors:
+      - BenjaminLiuPenrose
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Redmond–Sun conjecture". Classifier rationale: The document reports computational verification of the conjecture up to 10^8, which is partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7306138
     source: wikidata
