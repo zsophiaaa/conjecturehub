@@ -26,7 +26,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-339137-sweep-4d5d0092
+    asserted_on: 2026-12-26
+    type: partial
+    scope: coefficients in [0,1]
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #10986: feat(Mathoverflow/339137): coefficients of monic nonnegative factors of a 0-1 product lie in [0, 1]"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10986
+      kind: github
+      quote: Proves ... that for monic polynomials P, Q ∈ ℝ[x] with nonnegative coefficients whose product R = P·Q has coefficients in {0,1}, every coefficient of P and Q lies in [0,1].
+    authors:
+      - andrw-r
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Mathoverflow 339137". Classifier rationale: The document claims a proof of a weaker statement than the original conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: mathoverflow-339137-sweep-1f0ed508
+    asserted_on: 2026-12-25
+    type: partial
+    scope: coefficients lie in [0,1]
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(Mathoverflow/339137): coefficients of monic nonnegative factors of a 0-1 product lie in [0, 1] (#10986) ### Summary Proves `mathoverflow_339137_coefficients_in_zero_one` (with minimal supporting "
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6cb7a5f6c6a09796d1690db9c2e06e7b3a7f403e
+      kind: github
+      quote: proving ... every coefficient of P and Q lies in [0, 1]
+    authors:
+      - andrw-r
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Mathoverflow 339137". Classifier rationale: The commit reports a formal proof of a weaker bound, not the full 0‑1 coefficient claim. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/339137.lean
     source: google-deepmind/formal-conjectures

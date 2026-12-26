@@ -17,7 +17,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-956-sweep-d01196bc
+    asserted_on: 2026-12-26
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #6939: feat(ErdosProblems/956): add Erdős Problem 956 and link the formal proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/6939
+      kind: github
+      quote: "`erdos_956` (`research solved`, `answer(True)`) "
+    authors:
+      - linrock
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 956". Classifier rationale: The PR declares the Erdős Problem 956 as research solved with a formal proof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-956-sweep-250e45da
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/956): add Erdős Problem 956 and link the formal proof (#6939) Fixes #1035. ### What changed Adds `FormalConjectures/ErdosProblems/956.lean` with `Plane`, `translateDistance`, `IsCon"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/5e47db66e9242c5c8dd3609973dafa0515898529
+      kind: github
+      quote: "`erdos_956` (`research solved`, `answer(True)`) "
+    authors:
+      - linrock
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 956". Classifier rationale: The commit states the conjecture is marked as research solved with a true answer. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

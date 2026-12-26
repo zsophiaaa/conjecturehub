@@ -24,6 +24,22 @@ claims:
       url: https://en.wikipedia.org/wiki/Property_P_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: property-p-conjecture-sweep-9bfcc5f9
+    asserted_on: 2026-12-25
+    type: partial
+    scope: n = 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(Wikipedia): add Aanderaa–Karp–Rosenberg conjecture (#11237) Formalizes the **Aanderaa–Karp–Rosenberg conjecture** (evasiveness conjecture) in `FormalConjectures/Wikipedia/AanderaaKarpRosenbergCon"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/50417f60cdb74547f159d9237a58f4b3f10bd001
+      kind: github
+      quote: "isEvasive_of_nontrivial_two: every nontrivial property on 2-vertex graphs is evasive."
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Property P". Classifier rationale: The commit proves the conjecture for the case of 2‑vertex graphs, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7250222
     source: wikidata

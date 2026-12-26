@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in computer science" on English Wikipedia.
-claims: []
+claims:
+  - id: aanderaa-karp-rosenberg-conjecture-sweep-9bfcc5f9
+    asserted_on: 2026-12-25
+    type: partial
+    scope: n = 2
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(Wikipedia): add Aanderaa–Karp–Rosenberg conjecture (#11237) Formalizes the **Aanderaa–Karp–Rosenberg conjecture** (evasiveness conjecture) in `FormalConjectures/Wikipedia/AanderaaKarpRosenbergCon"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/50417f60cdb74547f159d9237a58f4b3f10bd001
+      kind: github
+      quote: "isEvasive_of_nontrivial_two: every nontrivial property on 2-vertex graphs is evasive."
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Aanderaa–Karp–Rosenberg conjecture". Classifier rationale: The commit records partial progress (proved cases) but does not claim a full proof or disproof of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q4661558
     source: wikidata

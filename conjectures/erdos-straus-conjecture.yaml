@@ -11,7 +11,37 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: erdos-straus-conjecture-sweep-0470af1f
+    asserted_on: 2026-12-26
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #11430: Add erdos_242.variants.bloom_elsholtz"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11430
+      kind: github
+      quote: The Erdős–Straus conjecture, in the form of `erdos_242`, holds iff every prime lies in one of two families of congruence classes.
+    authors:
+      - ProjectThreefold
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős–Straus conjecture". Classifier rationale: The document states an equivalence condition, which is a reformulation rather than a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-straus-conjecture-sweep-e8b0a8df
+    asserted_on: 2026-12-25
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: Add erdos_242.variants.bloom_elsholtz (#11430) Adds `erdos_242.variants.bloom_elsholtz`: Theorem 1 of Bloom–Elsholtz (Nieuw Arch. Wiskd. 2022, arXiv:2210.04496). The Erdős–Straus conjecture, in the fo"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6aaf260e35d205fc449618a06f0399856de7e2e7
+      kind: github
+      quote: The Erdős–Straus conjecture, in the form of `erdos_242`, holds iff every prime lies in one of two families of congruence classes.
+    authors:
+      - ProjectThreefold
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős–Straus conjecture". Classifier rationale: The document states an equivalence reformulating the conjecture, not a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q1349651
     source: wikidata

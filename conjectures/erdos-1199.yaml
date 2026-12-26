@@ -38,7 +38,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-04-04
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-1199-sweep-170c8dce
+    asserted_on: 2026-12-26
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #9781: feat(ErdosProblems/1199): link formal proof of erdos_1199"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9781
+      kind: github
+      quote: link formal proof of Erdős Problem 1199 / Owings's Sumset Conjecture
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 1199". Classifier rationale: The document announces a formal Lean proof that settles the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-1199-sweep-d8116201
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/1199): link formal proof of erdos_1199 (#9781) Links a standalone Lean 4 (`v4.35.0-rc2`) proof of Erdős Problem 1199 / Owings's Sumset Conjecture (`Erdos1199.erdos_1199`), formalizi"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/753a3e3fa728b369d9b9d86fb0bb9a4168697b90
+      kind: github
+      quote: Update `Erdos1199.erdos_1199` ... from `research open` to `research solved`
+    authors:
+      - miraleung
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 1199". Classifier rationale: The commit announces a formal Lean proof and changes the status to solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/1199.lean
     source: google-deepmind/formal-conjectures

@@ -27,7 +27,37 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: erdos-943-sweep-9ee46bea
+    asserted_on: 2026-12-26
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures PR #10746: feat(ErdosProblems/943): link the Palomar proof of the subpower bound"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10746
+      kind: github
+      quote: registers an affirmative answer to Erdős Problem 943. For every ε>0, the number of ordered representations of n as a sum of two powerful numbers is at most n^ε for all sufficiently large n.
+    authors:
+      - royvanrijn
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 943". Classifier rationale: The pull request announces a proof (Palomar verification) that resolves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-943-sweep-6be41eec
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/943): link the Palomar proof of the subpower bound (#10746) Fixes #10521 [Palomar v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1) registers an af"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/d8be65134141e94e4fb0f5f9457d453dd701a961
+      kind: github
+      quote: registers an affirmative answer to Erdős Problem 943 ... For every ε>0, the number of ordered representations of n as a sum of two powerful numbers is at most n^ε for all sufficiently large n.
+    authors:
+      - royvanrijn
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 943". Classifier rationale: The document announces a proof that settles the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/943.lean
     source: google-deepmind/formal-conjectures
