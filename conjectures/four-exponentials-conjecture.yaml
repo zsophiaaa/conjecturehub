@@ -11,7 +11,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: four-exponentials-conjecture-sweep-9abd6962
+    asserted_on: 2026-12-26
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: Four exponentials conjecture
+      url: https://en.wikipedia.org/wiki/Four_exponentials_conjecture
+      kind: wikipedia
+      quote: update category to Theorems in number theory.
+    authors:
+      - ~2026-66761-50
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Four exponentials conjecture". Classifier rationale: The edit summary reclassifies the conjecture as a theorem, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5475668
     source: wikidata
