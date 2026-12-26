@@ -16,7 +16,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-643-sweep-9130aeb0
+    asserted_on: 2026-12-25
+    type: partial
+    scope: n ≥ 2t+1 (with t ≥ 4)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/643): add the exact formula for every n ≥ 2t+1 as a solved variant (#11116) This PR adds a solved variant to Erdős #643. The formula was known for large values of n, but here it hol"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/cae27b2d5ae760c940a05cbd05f765bd64977a39
+      kind: github
+      quote: add the exact formula for every n ≥ 2t+1 as a solved variant
+    authors:
+      - tunaovul
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős #643". Classifier rationale: The document claims a proof for a restricted case of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

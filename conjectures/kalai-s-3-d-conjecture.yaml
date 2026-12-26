@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: kalai-s-3-d-conjecture-sweep-6a626375
+    asserted_on: 2026-12-26
+    type: partial
+    scope: d = 5
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: Double progress on Kalai's 3^d conjecture (claiming that every centrally symmetric d-polytopes has at least 3^d faces). The case 3^5 resolved by De Loera, Fang, Guo, Lu, Morales, Y
+      url: https://mathstodon.xyz/@MWinter/117849782498570593
+      kind: mastodon
+      quote: The case 3^5 resolved by De Loera, Fang, Guo, Lu, Morales, Yao and Zheng
+    authors:
+      - Martin Winter
+    notes: "Filed automatically by the Mathstodon sweep. Matched on \"Kalai's 3^d conjecture\". Classifier rationale: The document states that the d=5 case of Kalai's 3^d conjecture has been resolved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q17077841
     source: wikidata

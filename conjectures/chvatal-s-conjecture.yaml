@@ -26,7 +26,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: chvatal-s-conjecture-sweep-d1bc1638
+    asserted_on: 2026-12-25
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/701): link an additional Lean proof of Chvátal’s conjecture (#11191) Refs #11056. Add another Lean proof of Chvátal’s conjecture. The [theorem](https://github.com/dawncx0825/JSP0005"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/3994fe53c05bea77da8c18e242db77b882585986
+      kind: github
+      quote: Add another Lean proof of Chvátal’s conjecture.
+    authors:
+      - dawncx0825
+    notes: "Filed automatically by the formal-conjectures commits sweep. Matched on \"Chvátal's Conjecture\". Classifier rationale: The commit states that a new Lean formal proof of the conjecture has been added, indicating a claimed proof. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Paper/Chvatal.lean
     source: google-deepmind/formal-conjectures
