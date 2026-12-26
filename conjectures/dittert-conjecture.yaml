@@ -10,7 +10,22 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: dittert-conjecture-sweep-1ce743c7
+    asserted_on: 2026-12-26
+    type: partial
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-26
+    source:
+      title: Dittert conjecture
+      url: https://en.wikipedia.org/wiki/Dittert_conjecture
+      kind: wikipedia
+      quote: Lean proof..
+    authors:
+      - RhoTsak
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Dittert conjecture". Classifier rationale: The edit summary mentions a Lean proof, implying a claimed (partial) result on the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q55609730
     source: wikidata
