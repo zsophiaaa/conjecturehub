@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in graph theory" on English Wikipedia.
-claims: []
+claims:
+  - id: cycle-double-cover-conjecture-sweep-a29f8eac
+    asserted_on: 2026-12-27
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-27
+    source:
+      title: "formal-conjectures PR #11336: feat(Wikipedia/StrongEmbeddingConjecture): formalize the strong embedding conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11336
+      kind: github
+      quote: the cycle double cover conjecture (proved by OpenAI in 2026)
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "cycle double cover conjecture". Classifier rationale: The document states that the CDC has been proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q18217946
     source: wikidata
