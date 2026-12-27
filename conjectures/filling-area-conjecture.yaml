@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: filling-area-conjecture-sweep-451d004a
+    asserted_on: 2026-12-27
+    type: partial
+    scope: genus 0 and 1
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-27
+    source:
+      title: "formal-conjectures PR #11425: Formalize Gromov's Filling Area Conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11425
+      kind: github
+      quote: Proved for genus $0$ by Gromov (1983) and genus $1$ by Bangert–Croke–Ivanov–Katz (2005); open in general for genus $\ge 2$.
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Filling area conjecture". Classifier rationale: The PR reports that the conjecture is proved only for genus 0 and 1, indicating partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5448828
     source: wikidata
