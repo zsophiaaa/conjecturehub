@@ -3,9 +3,12 @@ title: 1/3–2/3 conjecture
 ids:
   wikidata: Q4545863
   wikipedia: https://en.wikipedia.org/wiki/1/3%E2%80%932/3_conjecture
+  external:
+    - label: VibeMathed
+      url: https://vibemathed.com/problem/the-1-3-2-3-conjecture
 notability:
-  wikipedia_language_editions: 3
-  measured_on: 2026-08-03
+  wikipedia_language_editions: 4
+  measured_on: 2026-12-27
 openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
@@ -21,10 +24,17 @@ provenance:
       - ids.mathworld
       - notability.wikipedia_language_editions
     license: CC0-1.0
-    retrieved: 2026-08-03
+    retrieved: 2026-12-27
   - url: https://en.wikipedia.org/wiki/1%2F3%E2%80%932%2F3_conjecture
     source: wikipedia
     fields:
       - openness_basis
     license: CC-BY-SA-4.0
     retrieved: 2026-08-03
+  - url: https://vibemathed.com/api/dataset
+    source: vibemathed
+    fields:
+      - ids.external
+    license: CC-BY-4.0
+    retrieved: 2026-12-27
+    upstream_version: 2026-12-27T13:27:53.159Z
