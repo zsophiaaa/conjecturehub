@@ -43,7 +43,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: abc-conjecture-sweep-24db6754
+    asserted_on: 2026-12-28
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-28
+    source:
+      title: Abc conjecture
+      url: https://en.wikipedia.org/wiki/Abc_conjecture
+      kind: wikipedia
+      quote: Andrew Sutherland's GitHub repo ... implies that the "classical" abc conjecture proof is indeed a proof of the conjecture statement.
+    authors:
+      - DestroyerOfSense
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "*abc* conjecture". Classifier rationale: The edit summary asserts that a proof of the abc conjecture exists. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/ABC.lean
     source: google-deepmind/formal-conjectures
