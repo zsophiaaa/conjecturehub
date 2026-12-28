@@ -17,7 +17,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-161-sweep-e2f84091
+    asserted_on: 2026-12-27
+    type: partial
+    scope: part (ii) (α > 0) and all t ≠ 3 of part (i)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-28
+    source:
+      title: "erdosproblems PR #813: Problem 161: note Lean 4 formalization of part (ii) and t != 3 (PALOMAR-2026-12-21-000075)"
+      url: https://github.com/teorth/erdosproblems/pull/813
+      kind: github
+      quote: "Records the registered Lean 4 formalization of part (ii) (`α > 0`) and all uniformities `t ≠ 3` of part (i) for **Erdős Problem #161**"
+    authors:
+      - patators-commits
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős Problem #161". Classifier rationale: The document announces a formalization of part of the problem but states the remaining case (t = 3) is still open. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
