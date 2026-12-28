@@ -31,7 +31,37 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-c81f6034
+    asserted_on: 2026-12-28
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-28
+    source:
+      title: "formal-conjectures PR #10589: feat(Wikipedia/BealConjecture): mark beal_conjecture solved with Palomar proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10589
+      kind: github
+      quote: mark beal_conjecture solved with Palomar proof
+    authors:
+      - markprizmic1-source
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Beal conjecture". Classifier rationale: The PR declares the Beal Conjecture is solved via a Palomar proof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: beal-conjecture-sweep-2ea3bce2
+    asserted_on: 2026-12-28
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-28
+    source:
+      title: "formal-conjectures: feat(Wikipedia/BealConjecture): mark beal_conjecture solved with Palomar proof (#10589) Marks `BealConjecture.beal_conjecture` as `research solved` and adds a `formal_proof` link to PALOMAR-2026-12-19"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/8f4cd9f0f5308d0d59ad3101692af9075065d59c
+      kind: github
+      quote: mark beal_conjecture solved with Palomar proof
+    authors:
+      - markprizmic1-source
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Beal conjecture". Classifier rationale: The commit explicitly states the conjecture is marked as solved via a Palomar proof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures
