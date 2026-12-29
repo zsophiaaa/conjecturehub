@@ -33,6 +33,22 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/986
       kind: dataset
+  - id: erdos-986-sweep-e1961673
+    asserted_on: 2026-12-28
+    type: proved
+    scope: for each fixed s ≥ 5 and every ε > 0 (all large k)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: "formal-conjectures: feat(ErdosProblems/986): add sharp log-exponent variants for s ≥ 5 (#7752) Add two variants to Erdős Problem 986, which the OpenAI math release proves in Lean: - comparator challenge `RamseyFive` (`OA"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/9be4b719bade178359983e765bd9a915d2d1c0aa
+      kind: github
+      quote: "Add two variants to Erdős Problem 986, which the OpenAI math release proves in Lean: ... For each fixed s ≥ 5 and every ε > 0, R(s,k) ≥ k^(s-1) / (log k)^(s-2+ε) for all large k."
+    authors:
+      - Sanexxxx777
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 986". Classifier rationale: The commit states that Lean proofs resolve the stated variants of Erdős Problem 986. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

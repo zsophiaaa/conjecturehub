@@ -26,7 +26,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: mathoverflow-339137-sweep-9de58a78
+    asserted_on: 2026-12-29
+    type: partial
+    scope: palindromic case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: "formal-conjectures PR #12739: feat(Mathoverflow/339137): add palindromic and Krasner-Ranulac solved variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/12739
+      kind: github
+      quote: Adds the palindromic case of MO 339137 (settled by Luca Ghidelli)
+    authors:
+      - andrw-r
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Mathoverflow 339137". Classifier rationale: The document reports that the palindromic case of the conjecture has been solved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Mathoverflow/339137.lean
     source: google-deepmind/formal-conjectures
