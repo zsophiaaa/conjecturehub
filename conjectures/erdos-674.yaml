@@ -42,6 +42,21 @@ claims:
     authors:
       - williamjblair
     notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős problem 674". Classifier rationale: The pull request claims a formal Lean proof establishes both existence and infinitude of solutions, i.e., resolves the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-674-sweep-4911b55d
+    asserted_on: 2026-12-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: "formal-conjectures: feat(Mathoverflow/512367): formalize the equation for products of iterated powers (#12305) ## Summary Formalizes the question of whether there exist integers $n\\ge 2$ and $x,y,z\\ge 2$ such that $x^{x^"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/6043b32b9f0886756053fd4cf90ed663475a402d
+      kind: github
+      quote: Erdős Problem 674 concerns the case $n=1$, which is known to have solutions
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 674". Classifier rationale: The document explicitly says the conjecture is known to have solutions, indicating it is already proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

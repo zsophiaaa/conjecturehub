@@ -26,6 +26,21 @@ claims:
       Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
 
       Retracted 2026-08-03 after review: Wikipedia's 'Milnor conjecture' is a disambiguation page. The K-theory version (Voevodsky) and the knot-theory version on the slice genus of torus knots (Kronheimer–Mrowka 1993) are proved; the Ricci-curvature version is disproved only in dimension >= 6 (Bruè–Naber–Semola) and open in dimensions 4 and 5. A bare 'disproved' under the bare name is wrong for two of the three. Needs splitting into separate records before any status can be filed. See https://en.wikipedia.org/wiki/Milnor_conjecture.
+  - id: milnor-conjecture-sweep-515552d3
+    asserted_on: 2026-12-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: Dimension and irrationality in Chowla--Milnor spaces
+      url: https://arxiv.org/abs/2612.44802
+      kind: arxiv
+      quote: In a separate appendix we deduce the full Chowla--Milnor conjecture using the Dirichlet $L$-value theorem of arithmetic tensor geometry as an external input.
+    authors:
+      - Jia Li
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Milnor conjecture". Classifier rationale: The abstract states that the authors claim to deduce (prove) the full Chowla‑Milnor conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q126193031
     source: wikidata
