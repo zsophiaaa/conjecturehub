@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: lindelof-hypothesis-sweep-7d28701d
+    asserted_on: 2026-12-29
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: Lindelöf hypothesis
+      url: https://en.wikipedia.org/wiki/Lindel%C3%B6f_hypothesis
+      kind: wikipedia
+      quote: RH was proven, so this statement is true.
+    authors:
+      - Replibreach
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Lindelöf hypothesis". Classifier rationale: The edit summary asserts that the Lindelöf hypothesis is true because RH was proven. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q911528
     source: wikidata

@@ -48,7 +48,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: congruent-number-sweep-61befa8e
+    asserted_on: 2026-12-29
+    type: partial
+    scope: odd primes
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: Right Triangles in Polynomial Orbits
+      url: https://arxiv.org/abs/2612.43192
+      kind: arxiv
+      quote: For an odd prime $p$, we show that a right triangle whose area is $p$ times a perfect square can occur in an orbit of a congruence-preserving map if and only if $p=5$ or $p=29$.
+    authors:
+      - Hayato Matsumoto
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Congruent Number". Classifier rationale: The paper gives a conditional result for odd prime areas, which is a partial advance on the congruent number problem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/CongruentNumber.lean
     source: google-deepmind/formal-conjectures

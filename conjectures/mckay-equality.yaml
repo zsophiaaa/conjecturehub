@@ -41,6 +41,23 @@ claims:
       - Adele Maltempo
       - Carolina Vallejo
     notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "McKay conjecture". Classifier rationale: The paper proves a special case of the McKay conjecture, constituting partial progress. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: mckay-equality-sweep-a6f8b6ab
+    asserted_on: 2026-12-29
+    type: partial
+    scope: Lie type A and C groups
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: Local aspects of the inductive McKay--Navarro condition for groups of Lie types A and C
+      url: https://arxiv.org/abs/2612.44612
+      kind: arxiv
+      quote: We obtain a character correspondence that is compatible with those Galois automorphisms.
+    authors:
+      - Sonia Petschick
+      - Britta Späth
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "McKay conjecture". Classifier rationale: The paper reports partial progress toward the inductive McKay–Navarro condition, not a full proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q28401746
     source: wikidata

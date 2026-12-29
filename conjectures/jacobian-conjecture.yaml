@@ -83,6 +83,22 @@ claims:
       - David Barros Hulak
       - Ruy Jose Guerra Barretto de Queiroz
     notes: Isabelle/HOL formalisation accepted into the Archive of Formal Proofs. This is the one completed machine check of the counterexample; the Lean route remains an open Mathlib pull request. Not tagged machine_verified here because that tier is reserved for proofs checked by ConjectureHub CI against our own canonical statement.
+  - id: jacobian-conjecture-sweep-585e04d5
+    asserted_on: 2026-12-29
+    type: partial
+    scope: two-dimensional case up to degree 107
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: From degree 104 to degree 107 in the two-dimensional complex Jacobian conjecture
+      url: https://arxiv.org/abs/2612.42914
+      kind: arxiv
+      quote: We prove that JC_2(100), JC_2(104) and JC_2(107) are equivalent... Moh's degree‑100 theorem now yields JC_2(107) as a corollary.
+    authors:
+      - Thuy Nguyen
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Jacobian conjecture". Classifier rationale: The paper claims to settle the Jacobian conjecture for the 2‑dimensional complex case up to degree 107, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/JacobianConjecture.lean
     source: google-deepmind/formal-conjectures

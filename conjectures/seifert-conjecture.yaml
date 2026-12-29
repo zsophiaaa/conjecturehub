@@ -23,6 +23,23 @@ claims:
       url: https://en.wikipedia.org/wiki/Seifert_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: seifert-conjecture-sweep-0073bf8c
+    asserted_on: 2026-12-29
+    type: proved
+    scope: ambient dimension six
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-29
+    source:
+      title: "Multiplicity and Stability of Brake Orbits: A Floer-Theoretic Approach via Localization"
+      url: https://arxiv.org/abs/2612.40456
+      kind: arxiv
+      quote: In ambient dimension six, this establishes the lower bound predicted by the Seifert conjecture.
+    authors:
+      - Ruiliang Gao
+      - Xiaorui Li
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Seifert conjecture". Classifier rationale: The abstract explicitly states that the result proves the lower bound predicted by the Seifert conjecture in that dimension. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q376443
     source: wikidata
