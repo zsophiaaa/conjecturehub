@@ -31,7 +31,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: beal-conjecture-sweep-f33fccd8
+    asserted_on: 2026-12-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: The generalized Fermat equation $x^4+y^5=z^p$
+      url: https://arxiv.org/abs/2612.45399
+      kind: arxiv
+      quote: OpenAI released a Lean proof of Beal's conjecture, which implies that $x^4+y^5=z^p$ has no such solution for any prime $p\ge3$
+    authors:
+      - Fumito Chiba
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Beal's conjecture\". Classifier rationale: The document states that an external Lean proof of Beal's conjecture has been released, asserting the conjecture is proved. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/BealConjecture.lean
     source: google-deepmind/formal-conjectures

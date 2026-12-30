@@ -38,7 +38,39 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-71656538
+    asserted_on: 2026-12-30
+    type: partial
+    scope: n ≤ 9
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: "formal-conjectures PR #10839: feat(Wikipedia/LonelyRunnerConjecture): up to ten runners (n <= 9)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10839
+      kind: github
+      quote: up to ten runners (n <= 9). ... proved in the literature by Trakulthongchai, Electron. J. Combin. 33 (2) (2026), P2.46; arXiv:2511.22427, 2025
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document claims the Lonely Runner Conjecture has been proved for the case n ≤ 9. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: lonely-runner-conjecture-sweep-713a554c
+    asserted_on: 2026-12-29
+    type: partial
+    scope: n ≤ 9 (up to ten runners)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: "formal-conjectures: feat(Wikipedia/LonelyRunnerConjecture): up to ten runners (n <= 9) (#10839) ## Summary Adds `lonely_runner_conjecture.variants.up_to_ten_runners` (`1 ≤ n ≤ 9` nonzero speeds, i.e. up to ten total runn"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/de33c7b414d6dd6d286456c61bdf18c7fe99ac77
+      kind: github
+      quote: proved in the literature by Trakulthongchai, *Electron. J. Combin.* 33 (2) (2026), P2.46; arXiv:2511.22427, 2025, following Rosenfeld 2025 for `n = 7, 8`
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Lonely runner conjecture". Classifier rationale: The document reports a proof of the conjecture for the case of up to ten runners, which is a partial resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures
