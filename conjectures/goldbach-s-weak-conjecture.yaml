@@ -26,6 +26,22 @@ claims:
       url: https://en.wikipedia.org/wiki/Goldbach's_weak_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as proved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: goldbach-s-weak-conjecture-sweep-627e477f
+    asserted_on: 2026-12-29
+    type: partial
+    scope: cases n=3,5
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: "formal-conjectures: test(OEIS): relate A101779 to prime tuples and A103151 to weak Goldbach (#10997) | OEIS | Lean 4 | | --- | --- | | [A101779](https://oeis.org/A101779) | `a_5`, `admissible`, `conjecture_of_prime_tuple"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/53841f2d323f80ce0df7791e2462271084acc89e
+      kind: github
+      quote: "The existing lemma from #10751 handles 3 and 5. Both OEIS conjectures stay open."
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "weak Goldbach conjecture". Classifier rationale: The commit notes a lemma covering small cases but states the weak Goldbach conjecture remains unresolved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q2272638
     source: wikidata

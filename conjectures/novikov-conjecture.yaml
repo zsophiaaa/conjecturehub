@@ -24,6 +24,22 @@ claims:
     authors:
       - Liang Guo
     notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Novikov conjecture". Classifier rationale: The paper proves the equivariant coarse Novikov conjecture under a specific geometric hypothesis, which is a partial result for the Novikov conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: novikov-conjecture-sweep-586c2457
+    asserted_on: 2026-12-30
+    type: counterexample
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: Notes on a Counterexample to the Coarse Novikov Conjecture
+      url: https://arxiv.org/abs/2612.46773
+      kind: arxiv
+      quote: We survey OpenAI's counterexample to the coarse Novikov conjecture.
+    authors:
+      - Chenxi Wang
+      - Lily Zhang
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Novikov conjecture". Classifier rationale: The paper asserts a counterexample to the coarse Novikov conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q7064908
     source: wikidata

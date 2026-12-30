@@ -14,7 +14,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in number theory" on English Wikipedia.
-claims: []
+claims:
+  - id: riemann-hypothesis-sweep-f270d0d4
+    asserted_on: 2026-12-30
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-30
+    source:
+      title: On Goldbach numbers in short intervals
+      url: https://arxiv.org/abs/2612.46954
+      kind: arxiv
+      quote: the recent proof of the Riemann Hypothesis for the zeta function
+    authors:
+      - János Pintz
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Riemann hypothesis". Classifier rationale: The paper asserts that a recent proof of RH exists, thereby claiming the conjecture is proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q205966
     source: wikidata
