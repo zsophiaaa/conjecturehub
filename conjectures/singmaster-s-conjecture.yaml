@@ -28,7 +28,22 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: singmaster-s-conjecture-sweep-f18f41b4
+    asserted_on: 2026-12-31
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-31
+    source:
+      title: "formal-conjectures PR #13240: feat(Wikipedia/Singmaster): mark Singmaster's conjecture as solved"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/13240
+      kind: github
+      quote: "feat(Wikipedia/Singmaster): mark Singmaster's conjecture as solved. ... proves `Singmaster.singmaster` exactly as stated in this repository, with the explicit bound $C = 2^{10^{98}}$."
+    authors:
+      - chreia
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Singmaster's conjecture\". Classifier rationale: The PR claims a formal proof that resolves the conjecture. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Singmaster.lean
     source: google-deepmind/formal-conjectures
