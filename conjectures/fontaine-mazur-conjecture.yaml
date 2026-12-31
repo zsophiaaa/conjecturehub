@@ -10,7 +10,23 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: fontaine-mazur-conjecture-sweep-837a501c
+    asserted_on: 2026-12-31
+    type: partial
+    scope: dimensions two and three
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-31
+    source:
+      title: New cases of the unramified Fontaine-Mazur conjecture in dimension three
+      url: https://arxiv.org/abs/2612.48116
+      kind: arxiv
+      quote: We prove new cases of the unramified Fontaine-Mazur conjecture in dimensions two and three
+    authors:
+      - Shun Ohkubo
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Fontaine–Mazur conjecture". Classifier rationale: The paper claims to prove new cases, which is a partial resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5465120
     source: wikidata
