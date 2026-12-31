@@ -34,6 +34,36 @@ claims:
       title: erdosproblems.com records this problem as "proved"
       url: https://www.erdosproblems.com/380
       kind: dataset
+  - id: erdos-380-sweep-f7116c8e
+    asserted_on: 2026-12-31
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-31
+    source:
+      title: "formal-conjectures PR #6890: feat(ErdosProblems): formalize problem 380 and structural results"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/6890
+      kind: github
+      quote: Mark the problem solved and cite Tao, arXiv:2603.27990v3, Theorem 1.7
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 380". Classifier rationale: The PR explicitly declares the conjecture solved and cites a theorem as proof. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: erdos-380-sweep-0a333a89
+    asserted_on: 2026-12-31
+    type: resolved_by_prior_literature
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-31
+    source:
+      title: "formal-conjectures: feat(ErdosProblems): formalize problem 380 and structural results (#6890) Formalize Erdős Problem 380 as the asymptotic equivalence between the count of integers in bad intervals and the count of inte"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/73631a2cdba3391a04060121e308f49a0bacce40
+      kind: github
+      quote: Mark the problem solved and cite Tao, arXiv:2603.27990v3, Theorem 1.7
+    authors:
+      - AItoBit
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Erdős Problem 380". Classifier rationale: The commit declares the conjecture solved by referencing an existing theorem. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

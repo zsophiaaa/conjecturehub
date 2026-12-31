@@ -10,7 +10,23 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: borel-conjecture-sweep-3f7a060e
+    asserted_on: 2026-12-31
+    type: partial
+    scope: in the iterations of increasing Sacks amoeba forcing, the Miller square, and Zapletal's club-shooting forcing
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2026-12-31
+    source:
+      title: On several questions concerning the Borel conjecture and its dual
+      url: https://arxiv.org/abs/2612.48073
+      kind: arxiv
+      quote: We prove the Borel conjecture in the iterations of increasing Sacks amoeba forcing, the Miller square, and Zapletal's club-shooting forcing.
+    authors:
+      - Tatsuya Goto
+    notes: 'Filed automatically by the arXiv new submissions sweep. Matched on "Borel conjecture". Classifier rationale: The abstract claims a proof of the Borel conjecture within specific forcing extensions, which is a partial consistency result. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q4138792
     source: wikidata
