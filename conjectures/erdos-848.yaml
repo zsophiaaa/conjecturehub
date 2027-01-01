@@ -66,6 +66,22 @@ claims:
       title: erdosproblems.com records this problem as "decidable"
       url: https://www.erdosproblems.com/848
       kind: dataset
+  - id: erdos-848-sweep-831d2dc3
+    asserted_on: 2027-01-01
+    type: proved
+    scope: for all sufficiently large N
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #9125: feat(Erdos848): add solved variant le_307 with external Lean 4 proof"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9125
+      kind: github
+      quote: This was solved for all sufficiently large N by Sawhney in this note.
+    authors:
+      - keremakir
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem #848". Classifier rationale: The document explicitly states that the conjecture has been solved for large N. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/848.lean
     source: google-deepmind/formal-conjectures

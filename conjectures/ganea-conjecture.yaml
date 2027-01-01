@@ -22,6 +22,21 @@ claims:
       url: https://en.wikipedia.org/wiki/Ganea_conjecture
       kind: wikipedia
     notes: Standing taken from English Wikipedia's categorisation (Wikipedia categorises this as disproved). Nobody here has read the paper that settled it, which is what the secondary attestation says; replace this claim with one citing that paper when someone has it to hand.
+  - id: ganea-conjecture-sweep-e4275cb0
+    asserted_on: 2027-01-01
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #13368: feat(Wikipedia/EilenbergGaneaConjecture): formalize the Eilenberg-Ganea conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/13368
+      kind: github
+      quote: "Status (`research solved`, negated): Bestvina and Brady (1997, *Invent. Math.* **129**, 445–470) constructed a finitely generated group $G$ with $\\operatorname{cd}(G) = 2$ that is a counterexample to the Eilenberg–Ganea conjecture."
+    authors:
+      - raidwaleed
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Ganea conjecture". Classifier rationale: The document states the conjecture has been negated by a known counterexample. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5520800
     source: wikidata
