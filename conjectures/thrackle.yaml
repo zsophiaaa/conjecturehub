@@ -10,7 +10,37 @@ openness_basis:
   meaning: unknown
   asserted_by: wikidata
   note: Identity record only. No statement or status has been ingested for this conjecture yet.
-claims: []
+claims:
+  - id: thrackle-sweep-083af6bc
+    asserted_on: 2027-01-01
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #11103: feat(Wikipedia/ThrackleConjecture): formalize Conway's thrackle conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/11103
+      kind: github
+      quote: the open conjecture (`@[category research open, AMS 5 52]`).
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Thrackle". Classifier rationale: The document only formalizes the conjecture and states it remains open. Unreviewed: this records that a claim was made, not that it is correct.'
+  - id: thrackle-sweep-ab95a199
+    asserted_on: 2026-12-31
+    type: reformulation
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures: feat(Wikipedia/ThrackleConjecture): formalize Conway's thrackle conjecture (#11103) Formalizes Conway's thrackle conjecture. A *thrackle* is a drawing of a graph in the plane in which every pair of ed"
+      url: https://github.com/google-deepmind/formal-conjectures/commit/e4c2fc890e9a30a720571ca38af928d71c9afdbd
+      kind: github
+      quote: Conway conjectured that a thrackle has at most as many edges as vertices... it remains open.
+    authors:
+      - AIandLabor
+    notes: 'Filed automatically by the formal-conjectures commits sweep. Matched on "Thrackle". Classifier rationale: The document formalizes the conjecture and states it is still open, without claiming a proof or disproof. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q5166684
     source: wikidata

@@ -65,6 +65,22 @@ claims:
       url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/888.lean
       kind: dataset
     notes: Imported from the upstream `research solved` category. The statement is formalized; the proof has not been machine-checked by ConjectureHub.
+  - id: erdos-888-sweep-aab11a66
+    asserted_on: 2027-01-01
+    type: partial
+    scope: extremal size lower bound
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #9078: feat(ErdosProblems/888): prove `erdos_888.variants.primes`"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/9078
+      kind: github
+      quote: "Proves `erdos_888.variants.primes` in Erdős Problem 888: the extremal size satisfies $|A| \\gg n / \\log n$."
+    authors:
+      - brandonyee-cs
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 888". Classifier rationale: The document claims a new lower bound but does not resolve the full conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/ErdosProblems/888.lean
     source: google-deepmind/formal-conjectures

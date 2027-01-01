@@ -18,7 +18,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2025-08-31
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-78-sweep-270278dd
+    asserted_on: 2027-01-01
+    type: proved
+    scope: the three solved explicit Ramsey graph variants (Cohen 2015, Li 2023 weakly explicit, Li 2023 strongly explicit)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #13341: Add @[formal_proof] links for Erdős Problem 78 (cohen, li, li_strongly_explicit)"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/13341
+      kind: github
+      quote: Only these three solved polylogarithmic / super-polylogarithmic variants are linked.
+    authors:
+      - ztian9959-cmd
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Erdős Problem 78". Classifier rationale: The PR states that three specific variants of Erdős Problem 78 have been formally proved. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems

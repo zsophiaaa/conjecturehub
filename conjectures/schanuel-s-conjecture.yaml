@@ -31,7 +31,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: schanuel-s-conjecture-sweep-16793b04
+    asserted_on: 2027-01-01
+    type: partial
+    scope: power series case
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: The exponential connection and Schanuel's conjecture for power series
+      url: https://arxiv.org/abs/2612.50980
+      kind: arxiv
+      quote: we give two proofs of Schanuel's conjecture for power series
+    authors:
+      - Piotr Kowalski
+    notes: "Filed automatically by the arXiv new submissions sweep. Matched on \"Schanuel's Conjecture\". Classifier rationale: The paper claims to prove the conjecture in the restricted setting of power series, which is a partial result. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/Schanuel.lean
     source: google-deepmind/formal-conjectures

@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in mathematics" on English Wikipedia.
-claims: []
+claims:
+  - id: eilenberg-ganea-conjecture-sweep-e4275cb0
+    asserted_on: 2027-01-01
+    type: disproved
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-01
+    source:
+      title: "formal-conjectures PR #13368: feat(Wikipedia/EilenbergGaneaConjecture): formalize the Eilenberg-Ganea conjecture"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/13368
+      kind: github
+      quote: negation of the claim that every group $G$ with \operatorname{cd}(G) = 2 admits a $2$-dimensional $K(G, 1)$.
+    authors:
+      - raidwaleed
+    notes: "Filed automatically by the formal-conjectures pull requests sweep. Matched on \"Eilenberg–Ganea conjecture\". Classifier rationale: The PR description explicitly formalizes the conjecture's negation and cites the Bestvina‑Brady counterexample. Unreviewed: this records that a claim was made, not that it is correct."
 provenance:
   - url: https://www.wikidata.org/wiki/Q5349489
     source: wikidata
