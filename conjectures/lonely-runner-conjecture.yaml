@@ -38,7 +38,23 @@ openness_basis:
   meaning: no_published_solution_known_to_curator
   asserted_by: google-deepmind/formal-conjectures
   note: Categorized upstream as "research open" at v4.32.0.
-claims: []
+claims:
+  - id: lonely-runner-conjecture-sweep-05545089
+    asserted_on: 2027-01-02
+    type: partial
+    scope: cases where 2n+3 is prime and velocities lie in specific bounded sets
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-02
+    source:
+      title: "formal-conjectures PR #10840: feat(Wikipedia/LonelyRunnerConjecture): crossing-2n Palomar theorems and general-n variants"
+      url: https://github.com/google-deepmind/formal-conjectures/pull/10840
+      kind: github
+      quote: formally proved in Lean 4 at PALOMAR-2026-12-19-000153, `LonelyRunner.hasLR_of_two_mul_add_three_prime`
+    authors:
+      - silverdavi
+    notes: 'Filed automatically by the formal-conjectures pull requests sweep. Matched on "Lonely runner conjecture". Classifier rationale: The PR reports new formal proofs for restricted families of speed sets, not a full resolution of the conjecture. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/google-deepmind/formal-conjectures/blob/v4.32.0/FormalConjectures/Wikipedia/LonelyRunnerConjecture.lean
     source: google-deepmind/formal-conjectures
