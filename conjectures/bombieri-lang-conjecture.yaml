@@ -10,7 +10,22 @@ openness_basis:
   meaning: no_solution_known_to_community
   asserted_by: wikipedia
   note: Listed under "Unsolved problems in geometry" on English Wikipedia.
-claims: []
+claims:
+  - id: bombieri-lang-conjecture-sweep-d9145d9f
+    asserted_on: 2027-01-02
+    type: proved
+    evidence_tier: unverified_claim
+    attestation: secondary
+    state: active
+    recorded_on: 2027-01-02
+    source:
+      title: Bombieri–Lang conjecture
+      url: https://en.wikipedia.org/wiki/Bombieri%E2%80%93Lang_conjecture
+      kind: wikipedia
+      quote: since it is proven to be true
+    authors:
+      - ~2027-17281
+    notes: 'Filed automatically by the Wikipedia edits sweep. Matched on "Bombieri–Lang conjecture". Classifier rationale: The edit summary explicitly says the conjecture is now proven. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://www.wikidata.org/wiki/Q65088644
     source: wikidata
