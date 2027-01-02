@@ -15,7 +15,23 @@ openness_basis:
   asserted_by: erdosproblems.com
   asserted_on: 2026-03-14
   note: No formalization is indexed for this problem yet; read the statement upstream.
-claims: []
+claims:
+  - id: erdos-1045-sweep-8708b8d2
+    asserted_on: 2027-01-01
+    type: partial
+    scope: all n (excluding even-order geometry uniqueness)
+    evidence_tier: unverified_claim
+    attestation: primary
+    state: active
+    recorded_on: 2027-01-02
+    source:
+      title: "erdosproblems PR #829: Problem 1045: link the Lean solution for all orders"
+      url: https://github.com/teorth/erdosproblems/pull/829
+      kind: github
+      quote: This changes only `formal_status` for Erdős problem 1045 to `Lean`. The informal status stays `open`.
+    authors:
+      - spiderduckpig
+    notes: 'Filed automatically by the erdosproblems pull requests sweep. Matched on "Erdős problem 1045". Classifier rationale: The document links a Lean formalization but notes the informal status remains open, indicating partial progress rather than a full resolution. Unreviewed: this records that a claim was made, not that it is correct.'
 provenance:
   - url: https://github.com/teorth/erdosproblems/blob/d031865128a7ddccd85e8099f0f818211cfc9a41/data/problems.yaml
     source: teorth/erdosproblems
